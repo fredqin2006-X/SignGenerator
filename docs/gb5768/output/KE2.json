@@ -1,0 +1,322 @@
+{
+  "task": "KE2",
+  "page_log": [
+    {
+      "page": 290,
+      "kind": "continuation",
+      "summary": "E.189 对应路26制作图例续 d、e，属 KE1",
+      "record_ids": []
+    },
+    {
+      "page": 291,
+      "kind": "mixed",
+      "summary": "E.189 续 f；E.190 路27、E.191 方向标志、E.192 路28 开始",
+      "record_ids": ["KE2-001", "KE2-002", "KE2-003"]
+    },
+    {
+      "page": 292,
+      "kind": "drawing",
+      "summary": "E.193 对应地名信息制作图例 a、b",
+      "record_ids": ["KE2-004"]
+    },
+    {
+      "page": 293,
+      "kind": "drawing",
+      "summary": "E.194 对应路29制作图例 a、b 开始",
+      "record_ids": ["KE2-005"]
+    },
+    {
+      "page": 294,
+      "kind": "mixed",
+      "summary": "E.194 续 c；E.195 对应路30制作图例 a 开始",
+      "record_ids": ["KE2-005", "KE2-006"]
+    },
+    {
+      "page": 295,
+      "kind": "continuation",
+      "summary": "E.195 对应路30制作图例续 b、c",
+      "record_ids": ["KE2-006"]
+    },
+    {
+      "page": 296,
+      "kind": "drawing",
+      "summary": "E.196 对应路31制作图例 a、b 开始",
+      "record_ids": ["KE2-007"]
+    },
+    {
+      "page": 297,
+      "kind": "mixed",
+      "summary": "E.196 续 c；E.197 对应路32制作图例 a 开始",
+      "record_ids": ["KE2-007", "KE2-008"]
+    },
+    {
+      "page": 298,
+      "kind": "continuation",
+      "summary": "E.197 对应路32制作图例续 b、c",
+      "record_ids": ["KE2-008"]
+    },
+    {
+      "page": 299,
+      "kind": "continuation",
+      "summary": "E.197 对应路32制作图例续 d、e",
+      "record_ids": ["KE2-008"]
+    },
+    {
+      "page": 300,
+      "kind": "mixed",
+      "summary": "E.197 续 f；E.198 对应路33制作图例 a 开始",
+      "record_ids": ["KE2-008", "KE2-009"]
+    },
+    {
+      "page": 301,
+      "kind": "mixed",
+      "summary": "E.198 续 b；E.199 对应路34制作图例 a、b",
+      "record_ids": ["KE2-009", "KE2-010"]
+    },
+    {
+      "page": 302,
+      "kind": "drawing",
+      "summary": "E.200 对应路35制作图例 a、b",
+      "record_ids": ["KE2-011"]
+    },
+    {
+      "page": 303,
+      "kind": "drawing",
+      "summary": "E.201 对应高速公路编号制作图例 a～d",
+      "record_ids": ["KE2-012"]
+    },
+    {
+      "page": 304,
+      "kind": "drawing",
+      "summary": "E.202 对应路36制作图例 a、b",
+      "record_ids": ["KE2-013"]
+    },
+    {
+      "page": 305,
+      "kind": "drawing",
+      "summary": "E.203 对应路37；E.204 对应路38制作图例 a、b",
+      "record_ids": ["KE2-014", "KE2-015"]
+    }
+  ],
+  "records": [
+    {
+      "id": "KE2-001",
+      "type": "drawing_entry",
+      "page": 291,
+      "printed_page": 279,
+      "figure": "E.190",
+      "subs": [],
+      "caption": "对应路27的制作图例",
+      "sign_codes": ["路27"],
+      "pages": [291],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KE2-002",
+      "type": "drawing_entry",
+      "page": 291,
+      "printed_page": 279,
+      "figure": "E.191",
+      "subs": [],
+      "caption": "对应设置在指路标志版面中的方向标志制作图例",
+      "sign_codes": [],
+      "pages": [291],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KE2-003",
+      "type": "drawing_entry",
+      "page": 291,
+      "printed_page": 279,
+      "figure": "E.192",
+      "subs": [],
+      "caption": "对应路28的制作图例",
+      "sign_codes": ["路28"],
+      "pages": [291],
+      "unit": "cm",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面标注“单位为厘米”，尺寸为 1020、480、400、320、210、130、220、150 等无 h 后缀的厘米数。"
+    },
+    {
+      "id": "KE2-004",
+      "type": "drawing_entry",
+      "page": 292,
+      "printed_page": 280,
+      "figure": "E.193",
+      "subs": ["a", "b"],
+      "caption": "对应地名信息的制作图例",
+      "sign_codes": [],
+      "pages": [292],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面标注“单位为厘米”，但尺寸链为 0.2h、1.2h、0.3h、1h 等 h 单位，编号牌 125(85)、100(70) 为厘米。"
+    },
+    {
+      "id": "KE2-005",
+      "type": "drawing_entry",
+      "page": 293,
+      "printed_page": 281,
+      "figure": "E.194",
+      "subs": ["a", "b", "c"],
+      "caption": "对应路29的制作图例",
+      "sign_codes": ["路29"],
+      "pages": [293, 294],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "a、b 在第 293 页，c 为第 294 页的“续”。"
+    },
+    {
+      "id": "KE2-006",
+      "type": "drawing_entry",
+      "page": 294,
+      "printed_page": 282,
+      "figure": "E.195",
+      "subs": ["a", "b", "c"],
+      "caption": "对应路30的制作图例",
+      "sign_codes": ["路30"],
+      "pages": [294, 295],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "a 在第 294 页，b、c 为第 295 页的“续”。"
+    },
+    {
+      "id": "KE2-007",
+      "type": "drawing_entry",
+      "page": 296,
+      "printed_page": 284,
+      "figure": "E.196",
+      "subs": ["a", "b", "c"],
+      "caption": "对应路31的制作图例",
+      "sign_codes": ["路31"],
+      "pages": [296, 297],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "a、b 在第 296 页，c 为第 297 页的“续”。"
+    },
+    {
+      "id": "KE2-008",
+      "type": "drawing_entry",
+      "page": 297,
+      "printed_page": 285,
+      "figure": "E.197",
+      "subs": ["a", "b", "c", "d", "e", "f"],
+      "caption": "对应路32的制作图例",
+      "sign_codes": ["路32"],
+      "pages": [297, 298, 299, 300],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "a 在第 297 页，b、c 在第 298 页续，d、e 在第 299 页续，f 在第 300 页续。"
+    },
+    {
+      "id": "KE2-009",
+      "type": "drawing_entry",
+      "page": 300,
+      "printed_page": 288,
+      "figure": "E.198",
+      "subs": ["a", "b"],
+      "caption": "对应路33的制作图例",
+      "sign_codes": ["路33"],
+      "pages": [300, 301],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "a 在第 300 页，b 为第 301 页的“续”。"
+    },
+    {
+      "id": "KE2-010",
+      "type": "drawing_entry",
+      "page": 301,
+      "printed_page": 289,
+      "figure": "E.199",
+      "subs": ["a", "b"],
+      "caption": "对应路34的制作图例",
+      "sign_codes": ["路34"],
+      "pages": [301],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KE2-011",
+      "type": "drawing_entry",
+      "page": 302,
+      "printed_page": 290,
+      "figure": "E.200",
+      "subs": ["a", "b"],
+      "caption": "对应路35的制作图例",
+      "sign_codes": ["路35"],
+      "pages": [302],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KE2-012",
+      "type": "drawing_entry",
+      "page": 303,
+      "printed_page": 291,
+      "figure": "E.201",
+      "subs": ["a", "b", "c", "d"],
+      "caption": "对应高速公路编号的制作图例",
+      "sign_codes": [],
+      "pages": [303],
+      "unit": "cm",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面标注“单位为厘米”，尺寸为 100、45、12、10、8 等无 h 后缀的厘米数。"
+    },
+    {
+      "id": "KE2-013",
+      "type": "drawing_entry",
+      "page": 304,
+      "printed_page": 292,
+      "figure": "E.202",
+      "subs": ["a", "b"],
+      "caption": "对应路36的制作图例",
+      "sign_codes": ["路36"],
+      "pages": [304],
+      "unit": "cm",
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面标注“单位为厘米”，尺寸为 125、21.5、10、6、5、8 等无 h 后缀的厘米数。"
+    },
+    {
+      "id": "KE2-014",
+      "type": "drawing_entry",
+      "page": 305,
+      "printed_page": 293,
+      "figure": "E.203",
+      "subs": [],
+      "caption": "对应路37的制作图例",
+      "sign_codes": ["路37"],
+      "pages": [305],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KE2-015",
+      "type": "drawing_entry",
+      "page": 305,
+      "printed_page": 293,
+      "figure": "E.204",
+      "subs": ["a", "b"],
+      "caption": "对应路38的制作图例",
+      "sign_codes": ["路38"],
+      "pages": [305],
+      "unit": "h",
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
