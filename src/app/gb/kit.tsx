@@ -261,19 +261,23 @@ const ARROW_ROTATION: Record<ArrowDirection, number> = {
 }
 
 /**
- * E.166 a)–c)：头部宽 1a、长 1a，尖角 81°，倒刺后缘与前缘平行；杆宽 0.28a。
- * 返回指向上方、尖端在原点的轮廓点（单位 a），杆长 shaft（a）。
+ * E.166 a)–c)：头部宽 1a、长 1a，尖角 81°；头部两侧竖直，倒刺后缘与前缘平行（向杆身内收成缺口）；
+ * 杆宽 0.28a。返回指向上方、尖端在原点的轮廓点（单位 a），杆长 shaft（a，从头部底边算起）。
  */
 export function arrowOutline(shaft: number): Array<[number, number]> {
-  const shoulder = 0.5 / Math.tan(40.5 * Math.PI / 180) // ≈ 0.585a，倒刺外角到尖端
+  const shoulder = 0.5 / Math.tan(40.5 * Math.PI / 180) // ≈ 0.585a，尖端到头部外角
   const half = 0.14
+  // 后缘从头部底角 (0.5, 1) 平行于前缘向内上方收到杆边。
+  const notch = 1 - (0.5 - half) * shoulder / 0.5
   return [
     [0, 0],
     [0.5, shoulder],
-    [half, 1],
+    [0.5, 1],
+    [half, notch],
     [half, 1 + shaft],
     [-half, 1 + shaft],
-    [-half, 1],
+    [-half, notch],
+    [-0.5, 1],
     [-0.5, shoulder],
   ]
 }

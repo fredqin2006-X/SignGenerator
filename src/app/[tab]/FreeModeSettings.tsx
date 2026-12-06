@@ -223,8 +223,8 @@ export function FreeModeSettings({
   }
 
   return (
-    <aside className="h-full overflow-y-auto border-l bg-background max-lg:border-l-0 max-lg:border-t">
-      <div className="space-y-5 p-4">
+    <div>
+      <div className="space-y-5">
         <section className="space-y-3">
           <div className="space-y-1.5">
             <Label htmlFor="free-sign-name">标志名称</Label>
@@ -242,7 +242,7 @@ export function FreeModeSettings({
             <div className="grid grid-cols-2 gap-1 rounded-md bg-muted p-1">
               {VARIANTS.map(variant => <Button
                 key={variant.value}
-                variant={config.variant === variant.value ? 'default' : 'ghost'}
+                variant={config.variant === variant.value ? 'segmentOn' : 'segmentOff'}
                 className="h-8 px-2 text-xs"
                 onClick={() => updateConfig({
                   variant: variant.value,
@@ -257,7 +257,7 @@ export function FreeModeSettings({
             <div className="grid grid-cols-3 gap-1 rounded-md bg-muted p-1">
               {BACKGROUNDS.map(background => <Button
                 key={background.value}
-                variant={config.background === background.value ? 'default' : 'ghost'}
+                variant={config.background === background.value ? 'segmentOn' : 'segmentOff'}
                 className="h-8 px-2 text-xs"
                 onClick={() => updateConfig({
                   background: background.value,
@@ -584,6 +584,6 @@ export function FreeModeSettings({
           </Button>
         </section>
       </div>
-    </aside>
+    </div>
   )
 }

@@ -4,5 +4,7 @@
     "destination-distance": "地点距离标识",
     "interchange-guidance": "立交枢纽指引",
     "entrance-exit-guidance": "出入口指引",
+    "route-markers": "起终点与里程",
+    "facilities": "服务设施",
     "free-mode": "自由模式"
 }

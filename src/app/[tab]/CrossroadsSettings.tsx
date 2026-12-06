@@ -94,11 +94,8 @@ export function CrossroadsSettings({
     [key]: roads,
   })
 
-  return <aside className="h-full overflow-y-auto border-l bg-background max-lg:border-l-0 max-lg:border-t">
-    <div className="space-y-4 p-4">
-      <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide">
-        十字路口图形式设置
-      </h2>
+  return <div>
+    <div className="space-y-4">
       <div className="space-y-1.5">
         <Label htmlFor="crossroads-direction">左上角方位</Label>
         <Select value={config.cardinalDirection || 'none'} onValueChange={value => update({
@@ -294,5 +291,5 @@ export function CrossroadsSettings({
         </div>
       </section>)}
     </div>
-  </aside>
+  </div>
 }

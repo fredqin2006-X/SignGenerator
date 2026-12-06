@@ -426,55 +426,30 @@ export function SignSettings({
     })
   }
 
-  let settingName: string
-  switch (sign.template) {
-    case 'entrance-preview-two-directions':
-    case 'standard-exit-sign':
-    case 'ordinary-road-exit':
-      settingName = '出入口指引设置'
-      break
-    case 'direction-guidance':
-    case 'road-fork-preview':
-    case 'two-lane-interchange-exit':
-    case 'dual-exit-interchange-preview':
-    case 'dual-direction-exit-preview':
-      settingName = '立交枢纽指引设置'
-      break
-    case 'urban-expressway-exit-preview':
-    case 'urban-expressway-entrance-preview':
-      settingName = '出入口指引设置'
-      break
-    default:
-      settingName = '道路名称标识设置'
-      break
-  }
   return (
-    <aside className="h-full overflow-y-auto border-l bg-background max-lg:border-l-0 max-lg:border-t">
-      <div className="p-4">
-        <h2 className="mb-4 text-sm font-semibold text-muted-foreground uppercase tracking-wide">
-          {settingName}
-        </h2>
+    <div>
+      <div>
         <div className="flex flex-col gap-4">
           {sign.template === 'expressway' ? <>
             <div className="space-y-1.5">
               <Label>高速类型</Label>
               <div className="grid grid-cols-2 gap-1 rounded-md bg-muted p-1">
                 <Button
-                  variant={sign.kind === 'national' ? 'default' : 'ghost'}
+                  variant={sign.kind === 'national' ? 'segmentOn' : 'segmentOff'}
                   className="h-8 rounded-sm"
                   onClick={() => updateExpresswayKind('national')}
                 >
                   国家高速
                 </Button>
                 <Button
-                  variant={sign.kind === 'provincial' ? 'default' : 'ghost'}
+                  variant={sign.kind === 'provincial' ? 'segmentOn' : 'segmentOff'}
                   className="h-8 rounded-sm"
                   onClick={() => updateExpresswayKind('provincial')}
                 >
                   省高速
                 </Button>
                 <Button
-                  variant={sign.kind === 'beijing-tianjin-hebei' ? 'default' : 'ghost'}
+                  variant={sign.kind === 'beijing-tianjin-hebei' ? 'segmentOn' : 'segmentOff'}
                   className="col-span-2 h-8 rounded-sm px-1 text-xs whitespace-nowrap"
                   onClick={() => updateExpresswayKind('beijing-tianjin-hebei')}
                 >
@@ -673,7 +648,7 @@ export function SignSettings({
               <div className="grid grid-cols-2 gap-1 rounded-md bg-muted p-1">
                 {ORDINARY_KIND_OPTIONS.map(option => <Button
                   key={option.value}
-                  variant={sign.kind === option.value ? 'default' : 'ghost'}
+                  variant={sign.kind === option.value ? 'segmentOn' : 'segmentOff'}
                   className="h-8 rounded-sm"
                   onClick={() => onChange({
                     kind: option.value,
@@ -837,7 +812,7 @@ export function SignSettings({
               <div className="grid grid-cols-3 gap-1 rounded-md bg-muted p-1">
                 {ENTRANCE_ARROW_DIRECTION_OPTIONS.map(option => <Button
                   key={option.value}
-                  variant={sign.entranceArrowDirection === option.value ? 'default' : 'ghost'}
+                  variant={sign.entranceArrowDirection === option.value ? 'segmentOn' : 'segmentOff'}
                   className="h-8 rounded-sm"
                   onClick={() => onChange({
                     entranceArrowDirection: option.value,
@@ -910,12 +885,12 @@ export function SignSettings({
             <div className="space-y-1.5">
               <Label>内容类型</Label>
               <div className="grid grid-cols-2 gap-1 rounded-md bg-muted p-1">
-                <Button variant={sign.ordinaryExitContentMode === 'text' ? 'default' : 'ghost'} className="h-8 rounded-sm" onClick={() => onChange({
+                <Button variant={sign.ordinaryExitContentMode === 'text' ? 'segmentOn' : 'segmentOff'} className="h-8 rounded-sm" onClick={() => onChange({
                   ordinaryExitContentMode: 'text',
                 })}>
                   纯文字
                 </Button>
-                <Button variant={sign.ordinaryExitContentMode === 'road-code' ? 'default' : 'ghost'} className="h-8 rounded-sm" onClick={() => onChange({
+                <Button variant={sign.ordinaryExitContentMode === 'road-code' ? 'segmentOn' : 'segmentOff'} className="h-8 rounded-sm" onClick={() => onChange({
                   ordinaryExitContentMode: 'road-code',
                 })}>
                   普通道路编号
@@ -952,7 +927,7 @@ export function SignSettings({
                 <div className="grid grid-cols-3 gap-1 rounded-md bg-muted p-1">
                   {ORDINARY_KIND_OPTIONS.map(option => <Button
                     key={option.value}
-                    variant={sign.kind === option.value ? 'default' : 'ghost'}
+                    variant={sign.kind === option.value ? 'segmentOn' : 'segmentOff'}
                     className="h-8 rounded-sm"
                     onClick={() => onChange({
                       kind: option.value,
@@ -963,21 +938,21 @@ export function SignSettings({
                   </Button>,
                   )}
                   <Button
-                    variant={sign.kind === 'national' || sign.kind === 'provincial' || sign.kind === 'beijing-tianjin-hebei' ? 'default' : 'ghost'}
+                    variant={sign.kind === 'national' || sign.kind === 'provincial' || sign.kind === 'beijing-tianjin-hebei' ? 'segmentOn' : 'segmentOff'}
                     className="h-8 rounded-sm"
                     onClick={() => selectOrdinaryExitRouteKind('expressway')}
                   >
                     高速
                   </Button>
                   <Button
-                    variant={sign.kind === 'urban-expressway' ? 'default' : 'ghost'}
+                    variant={sign.kind === 'urban-expressway' ? 'segmentOn' : 'segmentOff'}
                     className="h-8 rounded-sm"
                     onClick={() => selectOrdinaryExitRouteKind('urban-expressway')}
                   >
                     快速路
                   </Button>
                   <Button
-                    variant={sign.kind === 'urban-road' ? 'default' : 'ghost'}
+                    variant={sign.kind === 'urban-road' ? 'segmentOn' : 'segmentOff'}
                     className="h-8 rounded-sm"
                     onClick={() => selectOrdinaryExitRouteKind('urban-road')}
                   >
@@ -1013,12 +988,12 @@ export function SignSettings({
             <div className="space-y-1.5">
               <Label>背景颜色</Label>
               <div className="grid grid-cols-2 gap-1 rounded-md bg-muted p-1">
-                <Button variant={sign.ordinaryExitBackground === 'blue' ? 'default' : 'ghost'} className="h-8 rounded-sm" onClick={() => onChange({
+                <Button variant={sign.ordinaryExitBackground === 'blue' ? 'segmentOn' : 'segmentOff'} className="h-8 rounded-sm" onClick={() => onChange({
                   ordinaryExitBackground: 'blue',
                 })}>
                   蓝色
                 </Button>
-                <Button variant={sign.ordinaryExitBackground === 'green' ? 'default' : 'ghost'} className="h-8 rounded-sm" onClick={() => onChange({
+                <Button variant={sign.ordinaryExitBackground === 'green' ? 'segmentOn' : 'segmentOff'} className="h-8 rounded-sm" onClick={() => onChange({
                   ordinaryExitBackground: 'green',
                 })}>
                   绿色
@@ -1030,7 +1005,7 @@ export function SignSettings({
               <div className="grid grid-cols-3 gap-1 rounded-md bg-muted p-1">
                 {ENTRANCE_ARROW_DIRECTION_OPTIONS.map(option => <Button
                   key={option.value}
-                  variant={sign.entranceArrowDirection === option.value ? 'default' : 'ghost'}
+                  variant={sign.entranceArrowDirection === option.value ? 'segmentOn' : 'segmentOff'}
                   className="h-8 rounded-sm"
                   onClick={() => onChange({
                     entranceArrowDirection: option.value,
@@ -1105,7 +1080,7 @@ export function SignSettings({
               <div className="grid grid-cols-3 gap-1 rounded-md bg-muted p-1">
                 {ENTRANCE_ARROW_DIRECTION_OPTIONS.map(option => <Button
                   key={option.value}
-                  variant={sign.entranceArrowDirection === option.value ? 'default' : 'ghost'}
+                  variant={sign.entranceArrowDirection === option.value ? 'segmentOn' : 'segmentOff'}
                   className="h-8 rounded-sm"
                   onClick={() => onChange({
                     entranceArrowDirection: option.value,
@@ -1232,7 +1207,7 @@ export function SignSettings({
               <div className="grid grid-cols-3 gap-1 rounded-md bg-muted p-1">
                 {ENTRANCE_ARROW_DIRECTION_OPTIONS.map(option => <Button
                   key={option.value}
-                  variant={sign.entranceArrowDirection === option.value ? 'default' : 'ghost'}
+                  variant={sign.entranceArrowDirection === option.value ? 'segmentOn' : 'segmentOff'}
                   className="h-8 rounded-sm"
                   onClick={() => onChange({
                     entranceArrowDirection: option.value,
@@ -1482,6 +1457,6 @@ export function SignSettings({
           }
         </div>
       </div>
-    </aside>
+    </div>
   )
 }

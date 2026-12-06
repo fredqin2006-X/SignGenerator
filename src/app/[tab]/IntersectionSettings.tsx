@@ -72,11 +72,8 @@ export function IntersectionSettings({
     })
   }
 
-  return <aside className="h-full overflow-y-auto border-l bg-background max-lg:border-l-0 max-lg:border-t">
-    <div className="space-y-4 p-4">
-      <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide">
-        交叉路口设置
-      </h2>
+  return <div>
+    <div className="space-y-4">
       <div className="space-y-1.5">
         <Label htmlFor="intersection-center-road">交叉道路名称</Label>
         <Input
@@ -221,5 +218,5 @@ export function IntersectionSettings({
         </p>}
       </section>)}
     </div>
-  </aside>
+  </div>
 }

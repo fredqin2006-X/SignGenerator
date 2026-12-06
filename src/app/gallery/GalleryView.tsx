@@ -8,7 +8,7 @@ import {
 } from 'next/navigation'
 
 import {
-  specDefinitions,
+  prefillRoutes, specDefinitions,
 } from '@/gb/registry'
 import {
   SignSvg,
@@ -76,12 +76,12 @@ function Gallery() {
         definition,
         sign: createSign({
           template: definition.template,
-          specConfig: {
-            ...definition.defaults, ...overrides,
-          },
+          specConfig: prefillRoutes(definition.template, {
+            ...structuredClone(definition.defaults), ...overrides,
+          }, roadSignList),
         }),
       }
-    }), [only, configParam])
+    }), [only, configParam, roadSignList])
 
   return <main className="min-h-0 flex-1 overflow-auto p-6">
     <h1 className="mb-4 text-lg font-semibold">模板图库（{signs.length}）</h1>

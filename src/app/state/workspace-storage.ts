@@ -114,6 +114,7 @@ const DEFAULT_URBAN_EXPRESSWAY_ENTRANCE_PREVIEW_SIGN = {
 
 export interface WorkspaceState {
   signs: Sign[]
+  /** 没有标志时为空串。 */
   selectedId: string
 }
 
@@ -121,87 +122,113 @@ interface SavedWorkspace extends WorkspaceState {
   version: typeof WORKSPACE_STORAGE_VERSION
 }
 
-export function useCreateInitialWorkspace() {
-  const fallbackSigns = useCreateInitialSigns()
-  return normalizeWorkspace(fallbackSigns, fallbackSigns[0].id)
+export type LoadResult =
+  | { status: 'empty' }
+  | { status: 'ok'; workspace: WorkspaceState }
+  /** 有数据但读不出来（版本不对或已损坏）。这时不要自动保存，免得把用户的数据覆盖掉。 */
+  | { status: 'error'; raw: string; message: string }
+
+/**
+ * 第一次打开（本地没有任何数据）时的示例标志。网址参数 ?template=…&code=… 可以指定示例内容。
+ * 返回工厂函数，只在真正需要时才创建。
+ */
+export function useInitialWorkspaceFactory() {
+  const params = useSearchParams()
+  return (): WorkspaceState => {
+    const signs = withStarterSigns(createInitialSigns(params))
+    return {
+      signs,
+      selectedId: signs[0].id,
+    }
+  }
 }
 
-export function loadSavedWorkspace() {
-  if (typeof window === 'undefined') {return null}
+export function loadSavedWorkspace(): LoadResult {
+  if (typeof window === 'undefined') {return {
+    status: 'empty',
+  }}
+  let raw: string | null
   try {
-    const raw = window.localStorage.getItem(WORKSPACE_STORAGE_KEY)
-    if (!raw) {return null}
-
-    const parsed = JSON.parse(raw) as Partial<SavedWorkspace>
-    if (parsed.version !== WORKSPACE_STORAGE_VERSION || !Array.isArray(parsed.signs)) {return null}
-
-    const restoredSigns = parsed.signs
-      .map(restoreSign)
-      .filter((sign): sign is Sign => Boolean(sign))
-    if (restoredSigns.length === 0) {return null}
-
-    return normalizeWorkspace(
-      restoredSigns,
-      typeof parsed.selectedId === 'string' ? parsed.selectedId : restoredSigns[0].id,
-    )
+    raw = window.localStorage.getItem(WORKSPACE_STORAGE_KEY)
   } catch {
-    return null
+    // 隐私模式等环境下 localStorage 不可用，当作没有数据。
+    return {
+      status: 'empty',
+    }
   }
+  if (!raw) {return {
+    status: 'empty',
+  }}
+  try {
+    const workspace = parseWorkspace(JSON.parse(raw))
+    return {
+      status: 'ok',
+      workspace,
+    }
+  } catch (error) {
+    return {
+      status: 'error',
+      raw,
+      message: error instanceof Error ? error.message : String(error),
+    }
+  }
+}
+
+/** 解析保存的或导入的工作区数据；不认识的格式抛出错误。 */
+export function parseWorkspace(value: unknown): WorkspaceState {
+  const parsed = value as Partial<SavedWorkspace> | null
+  if (!parsed || typeof parsed !== 'object') {throw new Error('不是有效的工作区数据')}
+  if (parsed.version !== WORKSPACE_STORAGE_VERSION) {throw new Error(`不支持的数据版本：${String(parsed.version)}`)}
+  if (!Array.isArray(parsed.signs)) {throw new Error('缺少标志列表')}
+  const signs = parsed.signs
+    .map(restoreSign)
+    .filter((sign): sign is Sign => Boolean(sign))
+  const selectedId = typeof parsed.selectedId === 'string' && signs.some(sign => sign.id === parsed.selectedId)
+    ? parsed.selectedId
+    : signs[0]?.id ?? ''
+  return {
+    signs,
+    selectedId,
+  }
+}
+
+export function serializeWorkspace(workspace: WorkspaceState) {
+  const saved: SavedWorkspace = {
+    version: WORKSPACE_STORAGE_VERSION,
+    ...workspace,
+  }
+  return JSON.stringify(saved)
 }
 
 export function saveWorkspace(workspace: WorkspaceState) {
   if (typeof window === 'undefined') {return}
-
   try {
-    const savedWorkspace: SavedWorkspace = {
-      version: WORKSPACE_STORAGE_VERSION,
-      ...workspace,
-    }
-    window.localStorage.setItem(WORKSPACE_STORAGE_KEY, JSON.stringify(savedWorkspace))
+    window.localStorage.setItem(WORKSPACE_STORAGE_KEY, serializeWorkspace(workspace))
   } catch {
     // localStorage may be unavailable in private or restricted browser contexts.
   }
 }
 
-export function normalizeWorkspace(
-  signs: Sign[],
-  selectedId: string,
-) {
-  const normalizedSigns = [...signs]
-  if (!normalizedSigns.some(sign => sign.template === 'free-mode')) {
-    normalizedSigns.push(createSign({
-      template: 'free-mode',
-    }))
-  }
-  if (!normalizedSigns.some(sign => sign.template === 'intersection-guidance')) {
-    normalizedSigns.push(createSign({
-      template: 'intersection-guidance',
-    }))
-  }
-  if (!normalizedSigns.some(sign => sign.template === 'crossroads-guidance')) {
-    normalizedSigns.push(createSign({
-      template: 'crossroads-guidance',
-    }))
-  }
-  if (!normalizedSigns.some(sign => sign.template === 'roundabout-guidance')) {
-    normalizedSigns.push(createSign({
-      template: 'roundabout-guidance',
-    }))
-  }
-  if (!normalizedSigns.some(sign => sign.template === 'destination-distance')) {
-    normalizedSigns.push(createSign({
-      template: 'destination-distance',
-    }))
-  }
-  const selectedSign = normalizedSigns.find(sign => sign.id === selectedId) ?? normalizedSigns[0]
-  return {
-    signs: normalizedSigns,
-    selectedId: selectedSign.id,
-  }
+/** 示例里补上各类专用编辑器的标志，让第一次打开就能看到它们。只在没有任何数据时用。 */
+function withStarterSigns(signs: Sign[]) {
+  const starters: SignTemplate[] = [
+    'intersection-guidance',
+    'crossroads-guidance',
+    'roundabout-guidance',
+    'destination-distance',
+    'free-mode',
+  ]
+  return [
+    ...signs,
+    ...starters
+      .filter(template => !signs.some(sign => sign.template === template))
+      .map(template => createSign({
+        template,
+      })),
+  ]
 }
 
-function useCreateInitialSigns() {
-  const params = useSearchParams()
+function createInitialSigns(params: Pick<URLSearchParams, 'get'>) {
   const requestedTemplate = params.get('template')
   const template: SignTemplate = isTemplateParam(requestedTemplate) ? requestedTemplate : requestedTemplate === 'exit-location' ? 'direction-guidance' : 'expressway'
   const code = params.get('code') ?? 'G15'

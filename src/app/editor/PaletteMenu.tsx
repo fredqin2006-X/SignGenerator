@@ -60,20 +60,20 @@ export default function PaletteMenu() {
       <Button
         variant="ghost"
         size="icon"
-        className="relative"
+        className="relative size-8"
         aria-expanded={open}
         aria-haspopup="dialog"
         onClick={() => setOpen(value => !value)}
         title={changedCount > 0 ? `色板（已改 ${changedCount} 种颜色）` : '色板'}
       >
-        <Palette className="h-[1.2rem] w-[1.2rem]" />
+        <Palette className="size-4" />
         <span className="sr-only">色板设置</span>
         {changedCount > 0 && <span className="absolute right-1 top-1 size-1.5 rounded-full bg-primary" />}
       </Button>
       {open && <div
         role="dialog"
         aria-label="色板设置"
-        className="absolute right-0 top-full z-50 mt-1.5 w-[min(22rem,calc(100vw-2rem))] rounded-md border bg-background p-2.5 text-foreground shadow-lg"
+        className="absolute right-0 top-full z-50 mt-1.5 w-[min(22rem,calc(100vw-2rem))] rounded-lg border bg-background p-2.5 text-foreground shadow-lg"
       >
         <div className="flex items-baseline justify-between gap-2 px-0.5 pb-2">
           <div>

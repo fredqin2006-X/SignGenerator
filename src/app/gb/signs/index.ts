@@ -8,6 +8,9 @@ import {
   GENERAL_SIGNS,
 } from './general'
 import {
+  GUIDANCE_SIGNS,
+} from './guidance'
+import {
   ROUTE_MARKER_SIGNS,
 } from './route-markers'
 
@@ -25,4 +28,5 @@ export const SPEC_SIGNS: SpecDefinition<any>[] = [
   ...GENERAL_SIGNS,
   ...ROUTE_MARKER_SIGNS,
   ...FACILITY_SIGNS,
+  ...GUIDANCE_SIGNS,
 ]

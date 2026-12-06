@@ -9,10 +9,15 @@ import {
 const variants = {
   default: 'bg-primary text-primary-foreground shadow-xs hover:bg-primary/90',
   ghost: 'hover:bg-accent hover:text-accent-foreground dark:hover:bg-accent/50',
+  outline: 'border bg-background hover:bg-muted',
+  /** 分段选择器里选中 / 未选中的一项（放在 bg-muted 的容器里）。 */
+  segmentOn: 'bg-background font-medium text-foreground shadow-xs',
+  segmentOff: 'font-normal text-muted-foreground hover:text-foreground',
 } as const
 
 const sizes = {
   default: 'h-9 px-4 py-2',
+  sm: 'h-8 px-3 text-[13px]',
   icon: 'size-9',
 } as const
 

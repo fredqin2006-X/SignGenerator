@@ -24,13 +24,6 @@ import type {
   SignTemplate, UrbanRoadStyle,
 } from './types'
 
-type SignWorkspaceTab =
-  | 'signs'
-  | 'intersection-guidance'
-  | 'destination-distance'
-  | 'interchange-guidance'
-  | 'entrance-exit-guidance'
-  | 'free-mode'
 type ForkTemplate = Extract<
   SignTemplate,
   | 'direction-guidance'
@@ -45,23 +38,6 @@ type ForkTemplate = Extract<
   | 'ordinary-road-exit'
   | 'urban-expressway-road-name'
 >
-type InterchangeTemplate = Extract<
-  SignTemplate,
-  | 'direction-guidance'
-  | 'road-fork-preview'
-  | 'two-lane-interchange-exit'
-  | 'dual-exit-interchange-preview'
-  | 'dual-direction-exit-preview'
->
-type EntranceExitTemplate = Extract<
-  SignTemplate,
-  | 'entrance-preview-two-directions'
-  | 'urban-expressway-exit-preview'
-  | 'urban-expressway-entrance-preview'
-  | 'standard-exit-sign'
-  | 'ordinary-road-exit'
->
-
 const ORDINARY_ROAD_PREFIX: Record<OrdinaryRoadKind, string> = {
   'ordinary-national': 'G',
   'ordinary-provincial': 'S',
@@ -82,100 +58,6 @@ const FORK_SIGN_NAME: Record<ForkTemplate, string> = {
   'ordinary-road-exit': '普通道路出口',
   'urban-expressway-road-name': '无编号快速路道路标识',
 }
-
-export const INTERCHANGE_ADD_CHOICES = [
-  {
-    value: 'direction-guidance',
-    label: '分向指路标志',
-  },
-  {
-    value: 'road-fork-preview',
-    label: '道路分岔预告',
-  },
-  {
-    value: 'two-lane-interchange-exit',
-    label: '2车道立交枢纽出口',
-  },
-  {
-    value: 'dual-exit-interchange-preview',
-    label: '双出口枢纽式互通立体交叉出口预告',
-  },
-  {
-    value: 'dual-direction-exit-preview',
-    label: '双向出口预告',
-  },
-] satisfies { value: InterchangeTemplate; label: string }[]
-
-export const ENTRANCE_EXIT_ADD_CHOICES = [
-  {
-    value: 'standard-exit-sign',
-    label: '国标出口标识',
-  },
-  {
-    value: 'ordinary-road-exit',
-    label: '普通道路出口',
-  },
-  {
-    value: 'urban-expressway-exit-preview',
-    label: '无编号城市快速路出口预告',
-  },
-  {
-    value: 'urban-expressway-entrance-preview',
-    label: '无编号城市快速路入口预告',
-  },
-  {
-    value: 'entrance-preview-two-directions',
-    label: '入口预告-2方向',
-  },
-] satisfies { value: EntranceExitTemplate; label: string }[]
-
-export const SIGN_ADD_CHOICES = [
-  {
-    value: 'expressway',
-    label: '高速道路名称标识',
-  },
-  {
-    value: 'urban-road-name',
-    label: '城市道路名称标识',
-  },
-  {
-    value: 'urban-expressway-road-name',
-    label: '无编号快速路道路标识',
-  },
-  {
-    value: 'ordinary-road',
-    label: '普通道路名称标识',
-  },
-] satisfies { value: SignTemplate; label: string }[]
-
-export const INTERSECTION_ADD_CHOICES = [
-  {
-    value: 'intersection-guidance',
-    label: '交叉路口指路标志',
-  },
-  {
-    value: 'crossroads-guidance',
-    label: '十字路口图形式',
-  },
-  {
-    value: 'roundabout-guidance',
-    label: '环岛图形式',
-  },
-] satisfies { value: SignTemplate; label: string }[]
-
-export const DESTINATION_DISTANCE_ADD_CHOICES = [
-  {
-    value: 'destination-distance',
-    label: '地点距离标识',
-  },
-] satisfies { value: SignTemplate; label: string }[]
-
-export const FREE_MODE_ADD_CHOICES = [
-  {
-    value: 'free-mode',
-    label: '自由标志',
-  },
-] satisfies { value: SignTemplate; label: string }[]
 
 export function isExpresswayKind(value: SignKind | undefined): value is ExpresswayKind {
   switch (value) {
@@ -254,54 +136,6 @@ export function isTemplateParam(value: string | null): value is SignTemplate {
       return true
     default:
       return isSpecTemplate(value)
-  }
-}
-
-export function templateForTab(tab: SignWorkspaceTab) {
-  switch (tab) {
-    case 'interchange-guidance':
-      return 'direction-guidance'
-    case 'intersection-guidance':
-      return 'intersection-guidance'
-    case 'destination-distance':
-      return 'destination-distance'
-    case 'entrance-exit-guidance':
-      return 'entrance-preview-two-directions'
-    case 'free-mode':
-      return 'free-mode'
-    default:
-      return 'expressway'
-  }
-}
-
-export function visibleSignsForTab(signs: Sign[], tab: SignWorkspaceTab) {
-  switch (tab) {
-    case 'intersection-guidance':
-      return signs.filter(sign => sign.template === 'intersection-guidance'
-        || sign.template === 'crossroads-guidance'
-        || sign.template === 'roundabout-guidance')
-    case 'destination-distance':
-      return signs.filter(sign => sign.template === 'destination-distance')
-    case 'interchange-guidance':
-      return signs.filter(
-        sign => sign.template === 'direction-guidance'
-          || sign.template === 'road-fork-preview'
-          || sign.template === 'two-lane-interchange-exit'
-          || sign.template === 'dual-exit-interchange-preview'
-          || sign.template === 'dual-direction-exit-preview',
-      )
-    case 'entrance-exit-guidance':
-      return signs.filter(
-        sign => sign.template === 'standard-exit-sign'
-          || sign.template === 'ordinary-road-exit'
-          || sign.template === 'entrance-preview-two-directions'
-          || sign.template === 'urban-expressway-exit-preview'
-          || sign.template === 'urban-expressway-entrance-preview',
-      )
-    case 'free-mode':
-      return signs.filter(sign => sign.template === 'free-mode')
-    default:
-      return signs.filter(sign => isRoadSignTemplate(sign.template))
   }
 }
 

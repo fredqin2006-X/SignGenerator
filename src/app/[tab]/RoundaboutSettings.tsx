@@ -91,17 +91,14 @@ export function RoundaboutSettings({
     })
   }
 
-  return <aside className="h-full overflow-y-auto border-l bg-background max-lg:border-l-0 max-lg:border-t">
-    <div className="space-y-4 p-4">
-      <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide">
-        环岛图形式设置
-      </h2>
+  return <div>
+    <div className="space-y-4">
 
       <div className="space-y-1.5">
         <Label>版面形式</Label>
         <div className="grid grid-cols-2 gap-1 rounded-md bg-muted p-1">
           <Button
-            variant={config.layout === 'square' ? 'default' : 'ghost'}
+            variant={config.layout === 'square' ? 'segmentOn' : 'segmentOff'}
             className="h-8 rounded-sm"
             onClick={() => updateConfig({
               layout: 'square',
@@ -110,7 +107,7 @@ export function RoundaboutSettings({
             方形版面
           </Button>
           <Button
-            variant={config.layout === 'wide' ? 'default' : 'ghost'}
+            variant={config.layout === 'wide' ? 'segmentOn' : 'segmentOff'}
             className="h-8 rounded-sm"
             onClick={() => updateConfig({
               layout: 'wide',
@@ -242,5 +239,5 @@ export function RoundaboutSettings({
         </p>
       </section>
     </div>
-  </aside>
+  </div>
 }

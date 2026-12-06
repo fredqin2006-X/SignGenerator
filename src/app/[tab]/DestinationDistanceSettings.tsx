@@ -79,17 +79,14 @@ export function DestinationDistanceSettings({
     } : item))
   }
 
-  return <aside className="h-full overflow-y-auto border-l bg-background max-lg:border-l-0 max-lg:border-t">
-    <div className="space-y-4 p-4">
-      <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wide">
-        地点距离标识设置
-      </h2>
+  return <div>
+    <div className="space-y-4">
       <div className="space-y-1.5">
         <Label>标牌底色</Label>
         <div className="grid grid-cols-3 gap-1 rounded-md bg-muted p-1">
           {BACKGROUNDS.map(background => <Button
             key={background.value}
-            variant={config.background === background.value ? 'default' : 'ghost'}
+            variant={config.background === background.value ? 'segmentOn' : 'segmentOff'}
             className="h-8 rounded-sm"
             onClick={() => onChange({
               destinationDistanceConfig: {
@@ -248,5 +245,5 @@ export function DestinationDistanceSettings({
         </p>
       </section>
     </div>
-  </aside>
+  </div>
 }
