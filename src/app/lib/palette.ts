@@ -10,6 +10,10 @@
  * 项目里用过的历史色值，用户还能在设置面板里继续往某个颜色下加自己的色值），方便快速套用。
  *
  * 注意：标准只规定色品坐标（引用 GB/T 8416），PDF 里没有直接给色值，这里的 hex 是项目实现值。
+ *
+ * GB 5768.2—2022 第 1 号修改单（2026-01-01 实施）把表 1、表 2 和 7.35 中的「粉红色 / 荧光粉红色」
+ * 统一改为「荧光火红色」，用于交通事故管理区的警告标志底色。原来的 pink、fluorescentPink 两个颜色
+ * 已合并为 fluorescentFireRed；旧键名见 LEGACY_COLOR_KEYS，读取本地存储时会自动迁移。
  */
 
 /** 反光标牌上更鲜艳的那版蓝色（城市道路名称牌默认用它）。 */
@@ -28,8 +32,8 @@ export const SIGN_COLORS = {
   yellowGreen: '#CCFF33',
   orange: '#FF7F00',
   fluorescentOrange: '#FF5C00',
-  pink: '#FF6699',
-  fluorescentPink: '#FF2E88',
+  /** 取自第 1 号修改单图 187（交通事故管理标志）印刷色块的主色，标准本身不给色值。 */
+  fluorescentFireRed: '#EE3D5B',
 } as const
 
 export type SignColorKey = keyof typeof SIGN_COLORS
@@ -88,13 +92,8 @@ export const SIGN_PALETTE: readonly PaletteEntry[] = [
     usage: '表示因作业引起的道路或车道使用发生变化',
   },
   {
-    key: 'pink',
-    name: '粉红色',
-    usage: '表示因交通事故处理引起的道路或车道使用发生变化',
-  },
-  {
-    key: 'fluorescentPink',
-    name: '荧光粉红色',
+    key: 'fluorescentFireRed',
+    name: '荧光火红色',
     usage: '表示因交通事故处理引起的道路或车道使用发生变化',
   },
   {
@@ -123,10 +122,19 @@ export const DEFAULT_COLOR_SWATCHES: Record<SignColorKey, readonly string[]> = {
   brown: ['#8A5A32', '#8A5A36'],
   orange: ['#FF7F00'],
   fluorescentOrange: ['#FF5C00'],
-  pink: ['#FF6699'],
-  fluorescentPink: ['#FF2E88'],
+  // 后两个是修改单之前「粉红色 / 荧光粉红色」的色值，保留为备选
+  fluorescentFireRed: ['#EE3D5B', '#FF6699', '#FF2E88'],
   black: ['#000000'],
   white: ['#FFFFFF'],
+}
+
+/**
+ * 已停用的颜色键名 → 现在的键名。用户的本地存储里可能还留着旧键名，
+ * palette-store 读取时按这里迁移。
+ */
+export const LEGACY_COLOR_KEYS: Readonly<Record<string, SignColorKey>> = {
+  fluorescentPink: 'fluorescentFireRed',
+  pink: 'fluorescentFireRed',
 }
 
 export const signColorHex = (key: SignColorKey) => SIGN_COLORS[key]

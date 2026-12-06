@@ -1,5 +1,6 @@
 import {
   DEFAULT_COLOR_SWATCHES,
+  LEGACY_COLOR_KEYS,
   SIGN_COLORS,
   SIGN_PALETTE,
   type SignColorKey,
@@ -26,6 +27,15 @@ export const normalizeHex = (value: unknown) => {
   return HEX_COLOR.test(hex) ? hex : null
 }
 
+/**
+ * 本地存储里可能代表某个颜色的键名：现在的键名排第一，其后是迁移过来的旧键名
+ * （按 LEGACY_COLOR_KEYS 的顺序）。下次保存时只写现在的键名，旧键名随之消失。
+ */
+const storedKeysOf = (key: SignColorKey) => [
+  key,
+  ...Object.keys(LEGACY_COLOR_KEYS).filter(legacy => LEGACY_COLOR_KEYS[legacy] === key),
+]
+
 /** 默认色板：直接用 GB 5768.2—2022 的那套基准色值。 */
 export function defaultPalette(): SignPalette {
   return Object.fromEntries(
@@ -49,7 +59,9 @@ export function loadPalette(): SignPalette {
     if (!raw) {return palette}
     const parsed = JSON.parse(raw) as Record<string, unknown>
     for (const entry of SIGN_PALETTE) {
-      const hex = normalizeHex(parsed?.[entry.key])
+      const hex = storedKeysOf(entry.key)
+        .map(key => normalizeHex(parsed?.[key]))
+        .find(Boolean)
       if (hex) {palette[entry.key] = hex}
     }
   } catch {
@@ -88,11 +100,13 @@ export function loadSwatches(): ColorSwatches {
     if (!raw) {return swatches}
     const parsed = JSON.parse(raw) as Partial<Record<string, unknown>>
     for (const entry of SIGN_PALETTE) {
-      const saved = parsed?.[entry.key]
-      if (!Array.isArray(saved)) {continue}
-      for (const value of saved) {
-        const hex = normalizeHex(value)
-        if (hex && !swatches[entry.key].includes(hex)) {swatches[entry.key].push(hex)}
+      for (const key of storedKeysOf(entry.key)) {
+        const saved = parsed?.[key]
+        if (!Array.isArray(saved)) {continue}
+        for (const value of saved) {
+          const hex = normalizeHex(value)
+          if (hex && !swatches[entry.key].includes(hex)) {swatches[entry.key].push(hex)}
+        }
       }
     }
   } catch {
