@@ -10,6 +10,7 @@
     spec/figures.json    正文与附录示例图的描述
     spec/drawings.json   附录 E 制作图例的尺寸
     spec/REVIEW.md       需要人工 / 强模型复核的条目：低置信、不确定项、求和不符、重复冲突
+修改单记录（带 amendment 字段）会替换正文中同号的条款、表、图，原记录标注 superseded_by。
 只依赖 Python 标准库。
 """
 
@@ -60,6 +61,14 @@ def main():
                 label = r.get("clause") or r.get("number") or r.get("figure") or r.get("name")
                 review.append(f"- `{r['id']}` {r['type']} {label}（PDF {r['page']}）：{what}")
 
+    # 修改单（带 amendment 字段）替换正文中同号的条款 / 表 / 图：原记录保留，标注 superseded_by
+    for rtype, field in (("clause", "clause"), ("table", "number"), ("figure", "number")):
+        newer = {r[field]: r["id"] for r in buckets[rtype] if r.get("amendment")}
+        for r in buckets[rtype]:
+            if not r.get("amendment") and r.get(field) in newer:
+                r["superseded_by"] = newer[r[field]]
+                review.append(f"- `{r['id']}` {rtype} {r[field]} 已被修改单 `{newer[r[field]]}` 替换")
+
     os.makedirs(SPEC, exist_ok=True)
 
     def dump(name, rows):
@@ -68,7 +77,8 @@ def main():
             f.write("\n")
 
     clauses = sorted(buckets["clause"], key=lambda r: (clause_key(r["clause"]), r["page"]))
-    for c, group in _dupes(clauses, "clause").items():
+    for c, group in _dupes([r for r in clauses if not r.get("amendment")
+                            and not r.get("superseded_by")], "clause").items():
         review.append(f"- 条款 {c} 被多个任务重复提取：{', '.join(r['id'] for r in group)}")
     dump("clauses.json", clauses)
     dump("tables.json", sorted(buckets["table"], key=lambda r: fig_key(r["number"])))

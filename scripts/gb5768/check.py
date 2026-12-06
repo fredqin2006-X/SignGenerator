@@ -29,7 +29,7 @@ CONFIDENCE = {"high", "medium", "low"}
 LEVELS = {"应", "不应", "宜", "不宜", "可", "不可", "必须", "信息"}
 TOPICS = {"color", "shape", "size", "char-height", "spacing", "layout", "border", "arrow",
           "route-shield", "symbol", "font", "info", "placement", "material", "other"}
-UNITS = {"h", "cm", "mm"}
+UNITS = {"h", "a", "cm", "mm"}
 SIDES = {"top", "bottom", "left", "right", "inner-h", "inner-v"}
 SIGN_CODE = re.compile(r"^(禁|示|警|路|旅|辅|告)\d+(-\d+)?$")
 CLAUSE_NO = re.compile(r"^((\d+|[A-J])(\.\d+)*|前言|引言)$")
@@ -57,7 +57,7 @@ def load_cfg():
 
 
 def owned_clause(clause, owns):
-    return any(clause == p or clause.startswith(p + ".") for p in owns)
+    return "*" in owns or any(clause == p or clause.startswith(p + ".") for p in owns)
 
 
 def num(v):
@@ -74,22 +74,30 @@ def need(rec, rep, where, fields):
     return ok
 
 
-def check_chain(chain, rep, where):
+def check_chain(chain, rep, where, unit):
+    """校验一条尺寸链，返回各段之和（无法解析时返回 None）。"""
     if chain.get("side") not in SIDES:
         rep.err(where, f"chain.side 必须是 {sorted(SIDES)} 之一")
     vals = chain.get("values")
     if not isinstance(vals, list) or not vals:
         rep.err(where, "chain.values 必须是非空数组，按从左到右 / 从上到下的顺序抄录每个标注")
-        return
+        return None
+    if unit == "h":
+        stray = [v for v in vals if v != "?" and not str(v).strip().endswith("h")]
+        if stray:
+            rep.err(where, f"h 单位的尺寸链里出现不带 h 的数值 {stray}：不带 h 的标注（如 100(70)）是厘米，"
+                           "通常量的是单独的元素（如编号牌宽度），不属于这条链。请把它移到 dims 并写明 unit，"
+                           "再按尺寸线上的刻度重新核对这条链")
+    nums = [num(v) for v in vals]
+    s = round(sum(nums), 4) if all(n is not None for n in nums) else None
     total = chain.get("total")
     if total in (None, ""):
-        return
-    nums = [num(v) for v in vals]
+        return s
     t = num(total)
-    if t is None or any(n is None for n in nums):
+    if t is None or s is None:
         bad = [v for v, n in zip(vals, nums) if n is None]
         rep.warn(where, f"无法解析的数值 {bad or total}，未做求和校验（分数请写成小数，如 1/10h→0.1h）")
-        return
+        return s
     s = round(sum(nums), 4)
     if abs(s - t) > 0.011:
         msg = (f"分段之和 {s:g} ≠ 总长 {t:g}（{chain.get('side')}：{' + '.join(map(str, vals))}）。"
@@ -98,6 +106,7 @@ def check_chain(chain, rep, where):
             rep.warn(where, msg + f"；已说明：{chain['sum_note']}")
         else:
             rep.err(where, msg)
+    return s
 
 
 def check_record(rec, task, cfg, rep, ids):
@@ -174,11 +183,29 @@ def check_record(rec, task, cfg, rep, ids):
         dims = rec.get("dims") or []
         if not chains and not dims:
             rep.err(where, "drawing 必须至少有 chains 或 dims 之一（把图上所有尺寸标注抄下来）")
+        outline = rec.get("outline") or {}
+        width, height = num(outline.get("width") or ""), num(outline.get("height") or "")
+        unc_text = "".join(rec.get("uncertain") or [])
+        if rec.get("unit") == "h" and outline.get("shape") == "rect":
+            for key in ("width", "height"):
+                if outline.get(key) in (None, "") and "总长" not in unc_text:
+                    rep.err(where, f"outline.{key} 为空：矩形版面的外侧通常有总长标注（如上方 9h、左侧 7.7h），"
+                                   "请找到并填写，同时填进对应链的 total；确实没有总长标注时，"
+                                   "在 uncertain 写“无总长标注”")
         for i, ch in enumerate(chains):
-            check_chain(ch, rep, f"{where}.chains[{i}]")
+            w = f"{where}.chains[{i}]"
+            s = check_chain(ch, rep, w, rec.get("unit"))
+            side = ch.get("side")
+            limit = width if side in ("top", "bottom", "inner-h") else height
+            if s is not None and limit and s > limit + 0.011 and not ch.get("sum_note"):
+                rep.err(w, f"这条链各段之和 {s:g} 超过了版面{'宽度' if limit == width else '高度'} {limit:g}，"
+                           "不可能成立。多半是添加了图上没有的段（例如不存在的 0.1h）：请数尺寸线上的刻度，"
+                           "段数 = 刻度数 − 1，每一段都必须对应图上一个标注")
         for i, d in enumerate(dims):
             if not isinstance(d, dict) or not d.get("label") or d.get("value") in (None, ""):
                 rep.err(f"{where}.dims[{i}]", "dims 每项必须有 label 和 value")
+            elif "°" in str(d.get("value")) and not d.get("where"):
+                rep.err(f"{where}.dims[{i}]", "角度必须写明 where（标在图上哪个位置），只抄图上印着的角度")
         for code in rec.get("sign_codes") or []:
             if not SIGN_CODE.match(code):
                 rep.warn(where, f"sign_codes 中 “{code}” 不像标志编号（如 路3、禁39、警1-1）")
