@@ -1,0 +1,99 @@
+{
+  "task": "L25",
+  "page_log": [
+    {
+      "page": 118,
+      "kind": "mixed",
+      "summary": "8.6.2 条款及图239；上方图237、238 属路24，8.6.3 属路26",
+      "record_ids": ["L25-001", "L25-002", "L25-004"]
+    },
+    {
+      "page": 288,
+      "kind": "drawing",
+      "summary": "下半图 E.188 对应路25制作图例；上半 E.187（续）属路23/24",
+      "record_ids": ["L25-003"]
+    }
+  ],
+  "records": [
+    {
+      "id": "L25-001",
+      "type": "clause",
+      "page": 118,
+      "printed_page": 106,
+      "clause": "8.6.2",
+      "title": "此路不通标志（路 25）",
+      "quote": "用以表明前方道路无出口，不能通行，见图 239。标志为蓝底、白色街区、红色图形。该标志可与其他指路标志配合使用。",
+      "level": "信息",
+      "topics": ["info", "color", "shape", "symbol"],
+      "signs": ["路25"],
+      "refs": ["图239"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L25-002",
+      "type": "figure",
+      "page": 118,
+      "printed_page": 106,
+      "number": "图239",
+      "sub": null,
+      "caption": "此路不通（路 25）",
+      "signs": ["路25"],
+      "description": "近似方形的竖向圆角矩形版面，蓝底、白色衬边与白色边框；版面上方中央一条红色横矩形条，其下中央一条白色竖矩形条，两形构成 T 形，表示前方道路无出口。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L25-003",
+      "type": "drawing",
+      "page": 288,
+      "printed_page": 276,
+      "figure": "E.188",
+      "sub": null,
+      "caption": "对应路 25 的制作图例",
+      "sign_codes": ["路25"],
+      "unit": "cm",
+      "size_variants": ["80", "(60)"],
+      "outline": {"shape": "rect", "width": null, "height": "80, (60)", "corner_radius": null},
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "80, (60)",
+          "unit": "cm",
+          "where": "版面左侧竖直尺寸线，跨整个方格网，文字竖排"
+        },
+        {
+          "label": "方格边长",
+          "value": "4, (3)",
+          "unit": "cm",
+          "where": "版面右下角水平尺寸线，跨一个方格，两端相向箭头"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形方格网，方格边长 4, (3) cm",
+        "版面为三层同心圆角方框：最外层衬边、中间白边框、内层版面，四角圆角均未标注半径",
+        "上部中央一条水平粗矩形条（对应彩色版面的红色横条），其下中央一条竖直粗矩形条（对应白色竖条），两形组成 T 形",
+        "版面内无文字、字格、编号牌或箭头"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": ["无横向总长标注，outline.width 为 null"],
+      "notes": "图右上方印有“单位为厘米”；图上仅左侧一条总尺寸线（80, (60)），右下角 4, (3) 为方格边长。"
+    },
+    {
+      "id": "L25-004",
+      "type": "usage",
+      "page": 118,
+      "printed_page": 106,
+      "sign_code": "路25",
+      "fit": "none",
+      "template": null,
+      "proposed_workspace": null,
+      "reason": "路25 此路不通标志版面为固定的红横条加白竖条 T 形图形，没有地名、编号牌、方向箭头等可编辑字段；现有模板均为文字/编号/箭头组合或固定图形标志，不适合套用。",
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
