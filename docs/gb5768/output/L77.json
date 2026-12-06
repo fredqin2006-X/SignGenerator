@@ -1,0 +1,314 @@
+{
+  "task": "L77",
+  "page_log": [
+    {
+      "page": 149,
+      "kind": "mixed",
+      "summary": "9.5.8 条款、图300四个分图、图301设置示例",
+      "record_ids": ["L77-001", "L77-002", "L77-003", "L77-004", "L77-005", "L77-006"]
+    },
+    {
+      "page": 150,
+      "kind": "text",
+      "summary": "本页为第10章旅游区标志，无9.5.8爬坡车道内容",
+      "record_ids": []
+    },
+    {
+      "page": 335,
+      "kind": "mixed",
+      "summary": "上方为路76图例续页；下方图E.244 a) 路77制作图例",
+      "record_ids": ["L77-007"]
+    },
+    {
+      "page": 336,
+      "kind": "drawing",
+      "summary": "图E.244（续）b)c)d) 路77制作图例",
+      "record_ids": ["L77-008", "L77-009", "L77-010"]
+    }
+  ],
+  "records": [
+    {
+      "id": "L77-001",
+      "type": "clause",
+      "page": 149,
+      "printed_page": 137,
+      "clause": "9.5.8",
+      "title": "爬坡车道标志（路77）",
+      "quote": "用以指示前方最右侧车道是大型重载车辆爬坡专用的车道。图 300a)设在爬坡车道渐变段起点前 200 m 处；图 300b)设在爬坡车道渐变段起点附近；图 300c)设在较长爬坡车道中间适当位置，如爬坡车道很长，可在适当位置加设一块；图 300d)设在爬坡车道结束前适当位置。示例见图 301。",
+      "level": "信息",
+      "topics": ["info", "placement"],
+      "signs": ["路77"],
+      "refs": ["图300", "图301"],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "该条款在第 149 页写完，第 150 页起为第 10 章旅游区标志。"
+    },
+    {
+      "id": "L77-002",
+      "type": "figure",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图300",
+      "sub": "a",
+      "caption": "爬坡车道（路77）",
+      "signs": ["路77"],
+      "description": "绿底白字矩形标志，白边框、四角圆角；版面两行文字，上行为“大型车辆”，下行为“爬坡车道”，无箭头或图形符号。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L77-003",
+      "type": "figure",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图300",
+      "sub": "b",
+      "caption": "爬坡车道（路77）",
+      "signs": ["路77"],
+      "description": "绿底白字矩形标志，白边框、四角圆角；左侧为一个白色的爬坡车道图形符号（向上箭头与斜线组合），右侧两行文字，上行为“大型车辆”，下行为“爬坡车道”。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L77-004",
+      "type": "figure",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图300",
+      "sub": "c",
+      "caption": "爬坡车道（路77）",
+      "signs": ["路77"],
+      "description": "绿底白字矩形标志，白边框、四角圆角；上排为“爬坡车道”四个字，下方中央为一个白色向下箭头（V 形）。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L77-005",
+      "type": "figure",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图300",
+      "sub": "d",
+      "caption": "爬坡车道（路77）",
+      "signs": ["路77"],
+      "description": "绿底白字矩形标志，白边框、四角圆角；上排为“爬坡车道”四个字，右下角为“结束”两个字。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L77-006",
+      "type": "figure",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图301",
+      "sub": null,
+      "caption": "爬坡车道标志设置示例",
+      "signs": ["路77"],
+      "description": "道路纵断面示意：路面先上坡后下坡，坡顶附近为爬坡车道终点。沿路自左至右依次设置五块标志：绿底的“爬坡车道/结束”标志、黄底黑图案的警告标志、绿底“爬坡车道”加向下箭头的标志、绿底“大型车辆/爬坡车道”加图形符号的标志、绿底“大型车辆/爬坡车道”标志。",
+      "dims": [],
+      "confidence": "medium",
+      "uncertain": ["图中黄底警告标志内部的黑色图案较小，未能完全辨认；仅按可见轮廓描述为黄底黑图案。"]
+    },
+    {
+      "id": "L77-007",
+      "type": "drawing",
+      "page": 335,
+      "printed_page": 323,
+      "figure": "E.244",
+      "sub": "a",
+      "caption": "对应路77的制作图例",
+      "sign_codes": ["路77"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "5.8h", "height": "3.5h", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": ["0.6h", "0.6h", "0.2h", "0.6h", "0.2h", "0.6h", "0.2h", "0.6h", "2.2h"],
+          "note": "上方一排：左端 0.6h 边距；四个小字格各 0.6h、格间 0.2h（0.2h 标注写在尺寸线下方）；右端到版面外缘 2.2h。各段之和 5.8h，上方没有单独的总长标注。"
+        },
+        {
+          "side": "bottom",
+          "total": "5.8h",
+          "values": ["0.6h", "1h", "0.2h", "1h", "0.2h", "1h", "0.2h", "1h", "0.6h"],
+          "note": "下方一排：0.6h 边距 → 四个字格各 1h、格间 0.2h → 0.6h 边距；其下另有一条总长线标 5.8h。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.6h", "0.6h", "0.7h", "1h", "0.6h"],
+          "note": "左侧竖向从上到下：0.6h + 0.6h + 0.7h + 1h + 0.6h = 3.5h；左侧无单独总长标注。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，衬边与白边框，四角圆角（未标注半径）",
+        "上排四个小字格（0.6h×0.6h，格间 0.2h）",
+        "下排四个大字格（1h×1h，格间 0.2h）",
+        "右侧总长线标注 3.5h（已写入 outline.height），上方标注 2.2h 为右侧留白"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图 E.244 在本页开始，b)c)d) 分图续至第 336 页。"
+    },
+    {
+      "id": "L77-008",
+      "type": "drawing",
+      "page": 336,
+      "printed_page": 324,
+      "figure": "E.244",
+      "sub": "b",
+      "caption": "对应路77的制作图例（续）",
+      "sign_codes": ["路77"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "7.8h", "height": "3.5h", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": ["0.6h", "1.5h", "2.1h", "0.6h", "0.2h", "0.6h", "0.2h", "0.6h", "0.2h", "0.6h", "0.6h"],
+          "note": "上方一排：0.6h 边距 → 左侧图形符号宽 1.5h → 间隔 2.1h → 四个小字格各 0.6h、格间 0.2h（0.2h 标注写在尺寸线上方）→ 0.6h 边距；之和 7.8h，上方无单独总长标注。"
+        },
+        {
+          "side": "bottom",
+          "total": "7.8h",
+          "values": ["2.6h", "1h", "0.2h", "1h", "0.2h", "1h", "0.2h", "1h", "0.6h"],
+          "note": "下方一排：2.6h → 四个大字格各 1h、格间 0.2h → 0.6h 边距；其下另有一条总长线标 7.8h。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.5h", "2.5h", "0.5h"],
+          "note": "左侧竖向：0.5h + 2.5h + 0.5h = 3.5h。"
+        },
+        {
+          "side": "right",
+          "total": "3.5h",
+          "values": ["0.6h", "0.6h", "0.7h", "1h", "0.6h"],
+          "note": "右侧竖向从上到下：0.6h + 0.6h + 0.7h + 1h + 0.6h = 3.5h；最外侧另有一条总长线标 3.5h。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，衬边与白边框，四角圆角（未标注半径）",
+        "左侧一个大的爬坡车道图形符号（白色向上箭头与斜线组合，高 2.5h）",
+        "右上四个小字格（0.6h×0.6h，格间 0.2h）",
+        "下方四个大字格（1h×1h，格间 0.2h）"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L77-009",
+      "type": "drawing",
+      "page": 336,
+      "printed_page": 324,
+      "figure": "E.244",
+      "sub": "c",
+      "caption": "对应路77的制作图例（续）",
+      "sign_codes": ["路77"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "5.8h", "height": "3.5h", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": ["0.6h", "1h", "0.2h", "1h", "0.2h", "1h", "0.2h", "1h", "0.6h"],
+          "note": "上方一排：0.6h 边距 → 四个字格各 1h、格间 0.2h → 0.6h 边距；之和 5.8h。"
+        },
+        {
+          "side": "bottom",
+          "total": "5.8h",
+          "values": ["2.4h", "1h", "2.4h"],
+          "note": "下方一排：2.4h → 中间一个 1h 的方框（内含向下箭头）→ 2.4h；其下另有一条总长线标 5.8h。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.6h", "1h", "0.3h", "1h", "0.6h"],
+          "note": "左侧竖向从上到下：0.6h + 1h + 0.3h + 1h + 0.6h = 3.5h。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，衬边与白边框，四角圆角（未标注半径）",
+        "上排四个字格（1h×1h，格间 0.2h）",
+        "下排中央一个 1h 见方的方框，框内为白色向下 V 形箭头",
+        "右侧仅有一条总长线标注 3.5h（已写入 outline.height）"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L77-010",
+      "type": "drawing",
+      "page": 336,
+      "printed_page": 324,
+      "figure": "E.244",
+      "sub": "d",
+      "caption": "对应路77的制作图例（续）",
+      "sign_codes": ["路77"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "5.8h", "height": "3.5h", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": ["0.6h", "1h", "0.2h", "1h", "0.2h", "1h", "0.2h", "1h", "0.6h"],
+          "note": "上方一排：0.6h 边距 → 四个字格各 1h、格间 0.2h → 0.6h 边距；之和 5.8h。"
+        },
+        {
+          "side": "bottom",
+          "total": "5.8h",
+          "values": ["3.8h", "0.6h", "0.2h", "0.6h", "0.6h"],
+          "note": "下方一排：3.8h → 两个小字格各 0.6h、格间 0.2h → 0.6h 边距；其下另有一条总长线标 5.8h。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.6h", "1h", "0.7h", "0.6h", "0.6h"],
+          "note": "左侧竖向从上到下：0.6h + 1h + 0.7h + 0.6h + 0.6h = 3.5h。"
+        },
+        {
+          "side": "right",
+          "total": "3.5h",
+          "values": ["0.6h", "1h", "0.7h", "0.6h", "0.6h"],
+          "note": "右侧竖向从上到下：0.6h + 1h + 0.7h + 0.6h + 0.6h = 3.5h；最外侧另有一条总长线标 3.5h。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，衬边与白边框，四角圆角（未标注半径）",
+        "上排四个字格（1h×1h，格间 0.2h）",
+        "右下两个小字格（0.6h×0.6h，格间 0.2h）"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L77-011",
+      "type": "usage",
+      "page": 149,
+      "printed_page": 137,
+      "sign_code": "路77",
+      "fit": "partial",
+      "template": "free-mode",
+      "proposed_workspace": null,
+      "reason": "爬坡车道标志为绿底白字矩形版面，由文字字格、向下箭头和爬坡车道图形符号组合而成；free-mode 可自由排布文字与箭头并使用绿底，但没有专用的爬坡车道图形符号和本标志的固定文字组合，故只能部分覆盖。",
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
