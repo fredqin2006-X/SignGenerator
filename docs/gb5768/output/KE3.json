@@ -1,0 +1,143 @@
+{
+  "task": "KE3",
+  "page_log": [
+    {"page": 306, "kind": "drawing", "summary": "E.205 对应路39制作图例 a、b", "record_ids": ["KE3-001"]},
+    {"page": 307, "kind": "drawing", "summary": "E.206 对应路40制作图例 a、b", "record_ids": ["KE3-002"]},
+    {"page": 308, "kind": "drawing", "summary": "E.207 对应路41制作图例 a、b、c", "record_ids": ["KE3-003"]},
+    {"page": 309, "kind": "drawing", "summary": "E.208 对应路42制作图例 a、b", "record_ids": ["KE3-004"]},
+    {"page": 310, "kind": "drawing", "summary": "E.209 路43；E.210 路44 a)", "record_ids": ["KE3-005", "KE3-006"]},
+    {"page": 311, "kind": "mixed", "summary": "E.210 b) 续；E.211 对应路45制作图例", "record_ids": ["KE3-006", "KE3-007"]},
+    {"page": 312, "kind": "drawing", "summary": "E.212 对应路46制作图例 a、b", "record_ids": ["KE3-008"]},
+    {"page": 313, "kind": "drawing", "summary": "E.213 对应路47制作图例 a、b", "record_ids": ["KE3-009"]},
+    {"page": 314, "kind": "mixed", "summary": "E.213 c) 续；E.214 主线方向指引 a)", "record_ids": ["KE3-009", "KE3-010"]},
+    {"page": 315, "kind": "mixed", "summary": "E.214 b) 续；E.215 对应路48 a)", "record_ids": ["KE3-010", "KE3-011"]},
+    {"page": 316, "kind": "mixed", "summary": "E.215 b) 续；E.216 对应路49制作图例", "record_ids": ["KE3-011", "KE3-012"]},
+    {"page": 317, "kind": "drawing", "summary": "E.217 路50；E.218 路51制作图例", "record_ids": ["KE3-013", "KE3-014"]},
+    {"page": 318, "kind": "drawing", "summary": "E.219 对应路52制作图例 a、b", "record_ids": ["KE3-015"]},
+    {"page": 319, "kind": "drawing", "summary": "E.220 路53 a、b；E.221 路54 a)", "record_ids": ["KE3-016", "KE3-017"]},
+    {"page": 320, "kind": "mixed", "summary": "E.221 b) 续；E.222 对应路55 a)", "record_ids": ["KE3-017", "KE3-018"]},
+    {"page": 321, "kind": "mixed", "summary": "E.222 b) 续；E.223 对应路56制作图例", "record_ids": ["KE3-018", "KE3-019"]}
+  ],
+  "records": [
+    {
+      "id": "KE3-001", "type": "drawing_entry", "page": 306, "printed_page": 294,
+      "figure": "E.205", "subs": ["a", "b"], "caption": "对应路39的制作图例",
+      "sign_codes": ["路39"], "pages": [306], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-002", "type": "drawing_entry", "page": 307, "printed_page": 295,
+      "figure": "E.206", "subs": ["a", "b"], "caption": "对应路40的制作图例",
+      "sign_codes": ["路40"], "pages": [307], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-003", "type": "drawing_entry", "page": 308, "printed_page": 296,
+      "figure": "E.207", "subs": ["a", "b", "c"], "caption": "对应路41的制作图例",
+      "sign_codes": ["路41"], "pages": [308], "unit": "cm",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-004", "type": "drawing_entry", "page": 309, "printed_page": 297,
+      "figure": "E.208", "subs": ["a", "b"], "caption": "对应路42的制作图例",
+      "sign_codes": ["路42"], "pages": [309], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-005", "type": "drawing_entry", "page": 310, "printed_page": 298,
+      "figure": "E.209", "subs": [], "caption": "对应路43的制作图例",
+      "sign_codes": ["路43"], "pages": [310], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-006", "type": "drawing_entry", "page": 310, "printed_page": 298,
+      "figure": "E.210", "subs": ["a", "b"], "caption": "对应路44的制作图例",
+      "sign_codes": ["路44"], "pages": [310, 311], "unit": "h",
+      "confidence": "high", "uncertain": [],
+      "notes": "b) 在第311页，图题带“（续）”。"
+    },
+    {
+      "id": "KE3-007", "type": "drawing_entry", "page": 311, "printed_page": 299,
+      "figure": "E.211", "subs": [], "caption": "对应路45的制作图例",
+      "sign_codes": ["路45"], "pages": [311], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-008", "type": "drawing_entry", "page": 312, "printed_page": 300,
+      "figure": "E.212", "subs": ["a", "b"], "caption": "对应路46的制作图例",
+      "sign_codes": ["路46"], "pages": [312], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-009", "type": "drawing_entry", "page": 313, "printed_page": 301,
+      "figure": "E.213", "subs": ["a", "b", "c"], "caption": "对应路47的制作图例",
+      "sign_codes": ["路47"], "pages": [313, 314], "unit": "h",
+      "confidence": "high", "uncertain": [],
+      "notes": "c) 在第314页，图题带“（续）”。"
+    },
+    {
+      "id": "KE3-010", "type": "drawing_entry", "page": 314, "printed_page": 302,
+      "figure": "E.214", "subs": ["a", "b"], "caption": "对应枢纽互通式立体交叉主线方向信息指引的制作图例",
+      "sign_codes": [], "pages": [314, 315], "unit": "h",
+      "confidence": "high", "uncertain": [],
+      "notes": "b) 在第315页，图题带“（续）”。"
+    },
+    {
+      "id": "KE3-011", "type": "drawing_entry", "page": 315, "printed_page": 303,
+      "figure": "E.215", "subs": ["a", "b"], "caption": "对应路48的制作图例",
+      "sign_codes": ["路48"], "pages": [315, 316], "unit": "h",
+      "confidence": "high", "uncertain": [],
+      "notes": "b) 在第316页，图题带“（续）”。"
+    },
+    {
+      "id": "KE3-012", "type": "drawing_entry", "page": 316, "printed_page": 304,
+      "figure": "E.216", "subs": [], "caption": "对应路49的制作图例",
+      "sign_codes": ["路49"], "pages": [316], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-013", "type": "drawing_entry", "page": 317, "printed_page": 305,
+      "figure": "E.217", "subs": [], "caption": "对应路50的制作图例",
+      "sign_codes": ["路50"], "pages": [317], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-014", "type": "drawing_entry", "page": 317, "printed_page": 305,
+      "figure": "E.218", "subs": [], "caption": "对应路51的制作图例",
+      "sign_codes": ["路51"], "pages": [317], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-015", "type": "drawing_entry", "page": 318, "printed_page": 306,
+      "figure": "E.219", "subs": ["a", "b"], "caption": "对应路52的制作图例",
+      "sign_codes": ["路52"], "pages": [318], "unit": "cm",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-016", "type": "drawing_entry", "page": 319, "printed_page": 307,
+      "figure": "E.220", "subs": ["a", "b"], "caption": "对应路53的制作图例",
+      "sign_codes": ["路53"], "pages": [319], "unit": "h",
+      "confidence": "high", "uncertain": []
+    },
+    {
+      "id": "KE3-017", "type": "drawing_entry", "page": 319, "printed_page": 307,
+      "figure": "E.221", "subs": ["a", "b"], "caption": "对应路54的制作图例",
+      "sign_codes": ["路54"], "pages": [319, 320], "unit": "h",
+      "confidence": "high", "uncertain": [],
+      "notes": "b) 在第320页，图题带“（续）”。"
+    },
+    {
+      "id": "KE3-018", "type": "drawing_entry", "page": 320, "printed_page": 308,
+      "figure": "E.222", "subs": ["a", "b"], "caption": "对应路55的制作图例",
+      "sign_codes": ["路55"], "pages": [320, 321], "unit": "h",
+      "confidence": "high", "uncertain": [],
+      "notes": "b) 在第321页，图题带“（续）”。"
+    },
+    {
+      "id": "KE3-019", "type": "drawing_entry", "page": 321, "printed_page": 309,
+      "figure": "E.223", "subs": [], "caption": "对应路56的制作图例",
+      "sign_codes": ["路56"], "pages": [321], "unit": "h",
+      "confidence": "high", "uncertain": []
+    }
+  ]
+}
