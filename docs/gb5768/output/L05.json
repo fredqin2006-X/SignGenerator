@@ -1,0 +1,250 @@
+{
+  "task": "L05",
+  "page_log": [
+    {
+      "page": 109,
+      "kind": "mixed",
+      "summary": "8.3.3 标题及 8.3.3.1～8.3.3.6；图210 道路编号（路5）四个分图",
+      "record_ids": [
+        "L05-001",
+        "L05-002",
+        "L05-003",
+        "L05-004",
+        "L05-005",
+        "L05-006",
+        "L05-007",
+        "L05-008",
+        "L05-009",
+        "L05-010",
+        "L05-011",
+        "L05-013"
+      ]
+    },
+    {
+      "page": 110,
+      "kind": "text",
+      "summary": "8.3.4 确认标志、图211/212/213 均属其他标志，本任务无内容",
+      "record_ids": []
+    },
+    {
+      "page": 277,
+      "kind": "drawing",
+      "summary": "E.171 对应路5的制作图例；E.172、E.173 属其他标志",
+      "record_ids": [
+        "L05-012"
+      ]
+    }
+  ],
+  "records": [
+    {
+      "id": "L05-001",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.3",
+      "title": "交叉路口告知标志",
+      "quote": "交叉路口告知标志（路5、路6、路7）",
+      "level": "信息",
+      "topics": ["info"],
+      "signs": ["路5", "路6", "路7"],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-002",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.3.1",
+      "title": null,
+      "quote": "用以告知交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+      "level": "信息",
+      "topics": ["info"],
+      "signs": [],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-003",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.3.2",
+      "title": null,
+      "quote": "设在交叉路口前的交叉路口告知标志，形式同 8.3.2.2。",
+      "level": "信息",
+      "topics": ["info", "layout"],
+      "signs": [],
+      "refs": ["8.3.2.2"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-004",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.3.3",
+      "title": null,
+      "quote": "设在交叉路口处的交叉路口告知标志应为道路编号、路名、道路名称方向标志，可与路口公共设施的杆件共杆设置。",
+      "level": "应",
+      "topics": ["layout", "placement"],
+      "signs": [],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-005",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.3.4",
+      "title": null,
+      "quote": "道路编号标志见图 210，图 210a)为国道编号标志，颜色应为红底白字白边框；图 210b)为省道编号标志，颜色应为黄底黑字黑边框；图 210c)为县道编号标志，颜色应为白底黑字黑边框；图 210d)为乡道编号标志，颜色应为白底黑字黑边框。",
+      "level": "应",
+      "topics": ["color", "route-shield"],
+      "signs": [],
+      "refs": ["图210"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-006",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.3.5",
+      "title": null,
+      "quote": "路名标志见图 211，颜色应为蓝底白字白边框；道路名称方向标志见图 212，颜色应为蓝底白字白边框。",
+      "level": "应",
+      "topics": ["color"],
+      "signs": [],
+      "refs": ["图211", "图212"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-007",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.3.6",
+      "title": null,
+      "quote": "表示被交道路编号或道路名称时，见图 210、图 211、图 212a)和图 212b)。表示直行方向道路编号或道路名称时，在道路编号或名称左侧加直行箭头，见图 212c)、图 212d)。通常设在路口信号灯杆下，设置示例见附录 H。",
+      "level": "信息",
+      "topics": ["info", "arrow", "placement"],
+      "signs": [],
+      "refs": ["图210", "图211", "图212", "附录H"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-008",
+      "type": "figure",
+      "page": 109,
+      "printed_page": 97,
+      "number": "图210",
+      "sub": "a",
+      "caption": "道路编号（路5）",
+      "signs": ["路5"],
+      "description": "国道编号标志：红底白字白边框的圆角矩形编号牌，牌内白色文字“G105”，红色外边框内有一道白色细边。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-009",
+      "type": "figure",
+      "page": 109,
+      "printed_page": 97,
+      "number": "图210",
+      "sub": "b",
+      "caption": "道路编号（路5）",
+      "signs": ["路5"],
+      "description": "省道编号标志：黄底黑字黑边框的圆角矩形编号牌，牌内黑色文字“S203”，外围一道黑色粗边框。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-010",
+      "type": "figure",
+      "page": 109,
+      "printed_page": 97,
+      "number": "图210",
+      "sub": "c",
+      "caption": "道路编号（路5）",
+      "signs": ["路5"],
+      "description": "县道编号标志：白底黑字黑边框的圆角矩形编号牌，牌内黑色文字“X008”，外围一道黑色粗边框和灰色细边。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-011",
+      "type": "figure",
+      "page": 109,
+      "printed_page": 97,
+      "number": "图210",
+      "sub": "d",
+      "caption": "道路编号（路5）",
+      "signs": ["路5"],
+      "description": "乡道编号标志：白底黑字黑边框的圆角矩形编号牌，牌内黑色文字“Y002”，外围一道黑色粗边框和灰色细边。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-012",
+      "type": "drawing",
+      "page": 277,
+      "printed_page": 265,
+      "figure": "E.171",
+      "sub": null,
+      "caption": "对应路5的制作图例",
+      "sign_codes": ["路5"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "4h", "height": "2h", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": "4h",
+          "values": ["0.1h", "0.1h", "0.3h", "3h", "0.3h", "0.1h", "0.1h"],
+          "note": "最外侧横线总长 4h；其下一排连续的分段尺寸线从左到右：衬边 0.1h、白边框 0.1h、到内框 0.3h、内框宽 3h、内框到白边框 0.3h、白边框 0.1h、衬边 0.1h。两端的第二个 0.1h 因太窄标在尺寸线外侧并用箭头指入。之和 4h。"
+        },
+        {
+          "side": "left",
+          "total": "2h",
+          "values": ["0.1h", "0.1h", "0.3h", "1h", "0.3h", "0.1h", "0.1h"],
+          "note": "最外侧竖线总长 2h；其右侧一排连续的分段尺寸线从上到下：衬边 0.1h、白边框 0.1h、到内框 0.3h、内框高 1h、内框到白边框 0.3h、白边框 0.1h、衬边 0.1h。两端的第二个 0.1h 标在尺寸线外侧并用箭头指入。之和 2h。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "圆角矩形版面，外缘为衬边和白边框（各 0.1h），四角圆角未标注半径",
+        "版面中央一个空白的横向矩形框（宽 3h、高 1h），用于填写道路编号，未印具体字符",
+        "无方位框、无字格、无箭头、无分隔线；右侧和下方没有尺寸线，图中也无角度、半径或厘米标注"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L05-013",
+      "type": "usage",
+      "page": 109,
+      "printed_page": 97,
+      "sign_code": "路5",
+      "fit": "exact",
+      "template": "ordinary-road",
+      "proposed_workspace": null,
+      "reason": "路5 为道路编号标志，图210 给出国道 G、省道 S、县道 X、乡道 Y 四种编号牌，制作图例 E.171 为单个圆角矩形编号版面，与 ordinary-road 模板（国道、省道、县道、乡道的道路编号牌）完全对应。",
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
