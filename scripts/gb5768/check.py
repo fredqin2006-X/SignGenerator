@@ -1,0 +1,333 @@
+"""校验小模型写出的提取结果（docs/gb5768/output/<任务ID>.json）。
+
+用法（在项目根目录运行）：
+    python scripts/gb5768/check.py T30      校验单个任务，打印全部错误和警告
+    python scripts/gb5768/check.py --all    校验全部已有输出，并打印进度总表
+
+退出码：有 ERROR 时为 1。ERROR 必须修掉；WARNING 需要确认无误或在记录里说明。
+只依赖 Python 标准库。字段定义见 docs/gb5768/SCHEMA.md。
+"""
+
+import argparse
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+WF = os.path.join(ROOT, "docs", "gb5768")
+OUT = os.path.join(WF, "output")
+
+RECORD_TYPES = {
+    "text": {"clause", "table", "figure"},
+    "index": {"sign"},
+    "drawing": {"drawing", "figure"},
+}
+PAGE_KINDS = {"text", "table", "figure", "drawing", "mixed", "blank", "continuation", "glyphs",
+              "index"}
+CONFIDENCE = {"high", "medium", "low"}
+LEVELS = {"应", "不应", "宜", "不宜", "可", "不可", "必须", "信息"}
+TOPICS = {"color", "shape", "size", "char-height", "spacing", "layout", "border", "arrow",
+          "route-shield", "symbol", "font", "info", "placement", "material", "other"}
+UNITS = {"h", "cm", "mm"}
+SIDES = {"top", "bottom", "left", "right", "inner-h", "inner-v"}
+SIGN_CODE = re.compile(r"^(禁|示|警|路|旅|辅|告)\d+(-\d+)?$")
+CLAUSE_NO = re.compile(r"^((\d+|[A-J])(\.\d+)*|前言|引言)$")
+FIGURE_NO = re.compile(r"^(图|表)\s?([A-J]\.)?\d+[a-z]?$")
+DRAWING_NO = re.compile(r"^E\.\d+$")
+NUM = re.compile(r"^\(?(\d+(?:\.\d+)?)\)?\s*(h|cm|mm)?$")
+
+
+class Report:
+    def __init__(self, task_id):
+        self.task_id = task_id
+        self.errors = []
+        self.warnings = []
+
+    def err(self, where, msg):
+        self.errors.append(f"ERROR   [{where}] {msg}")
+
+    def warn(self, where, msg):
+        self.warnings.append(f"WARNING [{where}] {msg}")
+
+
+def load_cfg():
+    with open(os.path.join(WF, "tasks.json"), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def owned_clause(clause, owns):
+    return any(clause == p or clause.startswith(p + ".") for p in owns)
+
+
+def num(v):
+    m = NUM.match(str(v).strip())
+    return float(m.group(1)) if m else None
+
+
+def need(rec, rep, where, fields):
+    ok = True
+    for f in fields:
+        if f not in rec or rec[f] in (None, "", []):
+            rep.err(where, f"缺少必填字段 {f}")
+            ok = False
+    return ok
+
+
+def check_chain(chain, rep, where):
+    if chain.get("side") not in SIDES:
+        rep.err(where, f"chain.side 必须是 {sorted(SIDES)} 之一")
+    vals = chain.get("values")
+    if not isinstance(vals, list) or not vals:
+        rep.err(where, "chain.values 必须是非空数组，按从左到右 / 从上到下的顺序抄录每个标注")
+        return
+    total = chain.get("total")
+    if total in (None, ""):
+        return
+    nums = [num(v) for v in vals]
+    t = num(total)
+    if t is None or any(n is None for n in nums):
+        bad = [v for v, n in zip(vals, nums) if n is None]
+        rep.warn(where, f"无法解析的数值 {bad or total}，未做求和校验（分数请写成小数，如 1/10h→0.1h）")
+        return
+    s = round(sum(nums), 4)
+    if abs(s - t) > 0.011:
+        msg = (f"分段之和 {s:g} ≠ 总长 {t:g}（{chain.get('side')}：{' + '.join(map(str, vals))}）。"
+               "请回到图片逐个核对标注，必要时用 zoom 放大；确认原图如此时填写 chain.sum_note 说明")
+        if chain.get("sum_note"):
+            rep.warn(where, msg + f"；已说明：{chain['sum_note']}")
+        else:
+            rep.err(where, msg)
+
+
+def check_record(rec, task, cfg, rep, ids):
+    rid = rec.get("id", "?")
+    where = rid
+    if not isinstance(rec.get("id"), str) or not rec["id"].startswith(task["id"] + "-"):
+        rep.err(where, f"id 必须以 “{task['id']}-” 开头，如 {task['id']}-001")
+    elif rid in ids:
+        rep.err(where, "id 重复")
+    ids.add(rid)
+
+    rtype = rec.get("type")
+    allowed = RECORD_TYPES[task["kind"]]
+    if rtype not in allowed:
+        rep.err(where, f"type 必须是 {sorted(allowed)} 之一（本任务 kind={task['kind']}）")
+        return
+
+    a, b = task["pages"]
+    last = b + cfg["context_pages_after"]
+    page = rec.get("page")
+    if not isinstance(page, int) or not (a <= page <= last):
+        rep.err(where, f"page 必须是 {a}–{last} 之间的整数（记录起始的 PDF 页码）")
+    elif page > b:
+        rep.err(where, f"page {page} 是上下文页：记录必须起始于归属页 {a}–{b}")
+    pp = rec.get("printed_page")
+    if isinstance(page, int) and pp is not None and page > cfg["printed_page_offset"]:
+        if pp != page - cfg["printed_page_offset"]:
+            rep.warn(where, f"printed_page {pp} 与 PDF 页 {page} 不符（应为 "
+                            f"{page - cfg['printed_page_offset']}）")
+
+    if rec.get("confidence") not in CONFIDENCE:
+        rep.err(where, "confidence 必须是 high / medium / low")
+    unc = rec.get("uncertain")
+    if not isinstance(unc, list):
+        rep.err(where, "uncertain 必须是数组（没有不确定项就写 []）")
+    elif rec.get("confidence") == "low" and not unc:
+        rep.err(where, "confidence 为 low 时 uncertain 里必须写明哪里看不清")
+
+    if rtype == "clause":
+        if need(rec, rep, where, ["clause", "quote", "level", "topics"]):
+            c = str(rec["clause"])
+            if not CLAUSE_NO.match(c):
+                rep.err(where, f"clause “{c}” 格式不对，应为 4.6.5 / C.2.1 这样的条款号")
+            elif task["kind"] == "text" and not owned_clause(c, task["owns"]):
+                rep.err(where, f"条款 {c} 不属于本任务（owns={task['owns']}），请删除")
+            if rec["level"] not in LEVELS:
+                rep.err(where, f"level 必须是 {sorted(LEVELS)} 之一")
+            bad = set(rec["topics"]) - TOPICS
+            if bad:
+                rep.err(where, f"topics 含未定义的值 {sorted(bad)}，可选：{sorted(TOPICS)}")
+            if len(rec["quote"]) < 6:
+                rep.warn(where, "quote 太短，应完整照录整条原文")
+    elif rtype == "table":
+        if need(rec, rep, where, ["number", "title", "header", "rows"]):
+            if not re.match(r"^表\s?([A-J]\.)?\d+$", str(rec["number"])):
+                rep.err(where, "table.number 应为 “表3” / “表A.1” 这样的格式")
+            if not isinstance(rec["rows"], list) or not all(isinstance(r, list) for r in rec["rows"]):
+                rep.err(where, "rows 必须是二维数组，每格一个字符串")
+            else:
+                widths = {len(r) for r in rec["rows"]}
+                if len(widths) > 1 or (widths and widths.pop() != len(rec["header"])):
+                    rep.warn(where, "各行列数与表头不一致：合并单元格请重复填写，并在 notes 说明")
+    elif rtype == "figure":
+        if need(rec, rep, where, ["number", "caption", "description"]):
+            if not FIGURE_NO.match(str(rec["number"])):
+                rep.err(where, "figure.number 应为 “图205” / “图271c” / “图H.1” 这样的格式")
+    elif rtype == "drawing":
+        if need(rec, rep, where, ["figure", "caption", "unit"]):
+            if not DRAWING_NO.match(str(rec["figure"])):
+                rep.err(where, "drawing.figure 应为 “E.169” 这样的格式（分图写在 sub 里）")
+            if rec["unit"] not in UNITS:
+                rep.err(where, f"unit 必须是 {sorted(UNITS)} 之一")
+        chains = rec.get("chains") or []
+        dims = rec.get("dims") or []
+        if not chains and not dims:
+            rep.err(where, "drawing 必须至少有 chains 或 dims 之一（把图上所有尺寸标注抄下来）")
+        for i, ch in enumerate(chains):
+            check_chain(ch, rep, f"{where}.chains[{i}]")
+        for i, d in enumerate(dims):
+            if not isinstance(d, dict) or not d.get("label") or d.get("value") in (None, ""):
+                rep.err(f"{where}.dims[{i}]", "dims 每项必须有 label 和 value")
+        for code in rec.get("sign_codes") or []:
+            if not SIGN_CODE.match(code):
+                rep.warn(where, f"sign_codes 中 “{code}” 不像标志编号（如 路3、禁39、警1-1）")
+    elif rtype == "sign":
+        if need(rec, rep, where, ["name"]):
+            code = rec.get("code")
+            if code is not None and not SIGN_CODE.match(code):
+                rep.err(where, f"code “{code}” 格式不对，应为 路64 / 警1-1，没有编号写 null")
+            if not rec.get("clause") and not rec.get("figure"):
+                rep.err(where, "sign 至少要有 clause 或 figure 之一")
+
+
+def check_task(task, cfg):
+    rep = Report(task["id"])
+    path = os.path.join(OUT, f"{task['id']}.json")
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except (json.JSONDecodeError, UnicodeDecodeError) as e:
+        rep.err("文件", f"不是合法的 UTF-8 JSON：{e}")
+        return rep, None
+    if not isinstance(data, dict):
+        rep.err("文件", "顶层必须是对象 {task, page_log, records}")
+        return rep, None
+    if data.get("task") != task["id"]:
+        rep.err("文件", f"task 字段必须是 “{task['id']}”")
+    records = data.get("records")
+    log = data.get("page_log")
+    if not isinstance(records, list):
+        rep.err("文件", "records 必须是数组")
+        records = []
+    if not isinstance(log, list):
+        rep.err("文件", "page_log 必须是数组")
+        log = []
+
+    a, b = task["pages"]
+    seen = {}
+    for i, entry in enumerate(log):
+        w = f"page_log[{i}]"
+        if not isinstance(entry, dict):
+            rep.err(w, "必须是对象")
+            continue
+        p = entry.get("page")
+        if not isinstance(p, int):
+            rep.err(w, "page 必须是整数")
+            continue
+        seen[p] = entry
+        if entry.get("kind") not in PAGE_KINDS:
+            rep.err(w, f"kind 必须是 {sorted(PAGE_KINDS)} 之一")
+        if not entry.get("summary"):
+            rep.err(w, "summary 不能为空（一句话说明这页有什么）")
+    missing = [p for p in range(a, b + 1) if p not in seen]
+    if missing:
+        rep.err("page_log", f"缺少归属页 {missing}：每个归属页都要写一条，空白页也要写")
+
+    ids = set()
+    for rec in records:
+        if not isinstance(rec, dict):
+            rep.err("records", "每条记录必须是对象")
+            continue
+        check_record(rec, task, cfg, rep, ids)
+
+    for p, entry in seen.items():
+        for rid in entry.get("record_ids") or []:
+            if rid not in ids:
+                rep.warn(f"page_log[{p}]", f"record_ids 引用了不存在的记录 {rid}")
+        if a <= p <= b and entry.get("kind") not in ("blank", "continuation", "glyphs") \
+                and not entry.get("record_ids"):
+            rep.warn(f"page_log[{p}]", "该页有内容但没有关联任何记录，确认是否漏抽")
+    if not records:
+        rep.err("records", "没有任何记录")
+    return rep, records
+
+
+def check_examples(cfg, by_id):
+    """样例文件只有 records（没有 page_log），按记录 id 前缀找到对应任务逐条校验。"""
+    folder = os.path.join(WF, "examples")
+    bad = 0
+    for name in sorted(os.listdir(folder)):
+        if not name.endswith(".json"):
+            continue
+        with open(os.path.join(folder, name), encoding="utf-8") as f:
+            data = json.load(f)
+        for rec in data.get("records", []):
+            task = by_id.get(str(rec.get("id", "")).split("-")[0])
+            rep = Report(name)
+            if task is None:
+                rep.err(rec.get("id", "?"), "id 前缀不是已知任务")
+            else:
+                check_record(rec, task, cfg, rep, set())
+            for line in rep.errors + rep.warnings:
+                print(f"{name}: {line}")
+            bad += bool(rep.errors)
+        print(f"{name}: {len(data.get('records', []))} 条记录")
+    return 1 if bad else 0
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
+    ap.add_argument("task", nargs="?", help="任务 ID")
+    ap.add_argument("--all", action="store_true", help="校验全部并打印进度表")
+    ap.add_argument("--examples", action="store_true", help="校验 docs/gb5768/examples/ 里的样例记录")
+    args = ap.parse_args()
+    cfg = load_cfg()
+    by_id = {t["id"]: t for t in cfg["tasks"]}
+
+    if args.examples:
+        sys.exit(check_examples(cfg, by_id))
+
+    if not args.all:
+        if args.task not in by_id:
+            sys.exit(f"未知任务 {args.task}；可用 --all 查看全部")
+        res = check_task(by_id[args.task], cfg)
+        if res is None:
+            sys.exit(f"还没有输出文件 docs/gb5768/output/{args.task}.json")
+        rep, records = res
+        for line in rep.errors + rep.warnings:
+            print(line)
+        n = len(records or [])
+        print(f"\n{args.task}: {n} 条记录，{len(rep.errors)} 个错误，{len(rep.warnings)} 个警告")
+        print("通过" if not rep.errors else "未通过：请修改后重新运行本命令")
+        sys.exit(1 if rep.errors else 0)
+
+    print("| 任务 | P | 页 | 状态 | 记录 | 低置信 | 错误 | 警告 |")
+    print("| --- | --- | --- | --- | --- | --- | --- | --- |")
+    failed = 0
+    totals = {"todo": 0, "pass": 0, "fail": 0}
+    for t in cfg["tasks"]:
+        res = check_task(t, cfg)
+        pages = f"{t['pages'][0]}–{t['pages'][1]}"
+        if res is None:
+            totals["todo"] += 1
+            print(f"| {t['id']} | {t['priority']} | {pages} | 待做 | | | | |")
+            continue
+        rep, records = res
+        records = records or []
+        low = sum(1 for r in records if isinstance(r, dict) and r.get("confidence") == "low")
+        state = "通过" if not rep.errors else "未通过"
+        totals["pass" if not rep.errors else "fail"] += 1
+        failed += bool(rep.errors)
+        print(f"| {t['id']} | {t['priority']} | {pages} | {state} | {len(records)} | {low} | "
+              f"{len(rep.errors)} | {len(rep.warnings)} |")
+    print(f"\n通过 {totals['pass']}，未通过 {totals['fail']}，待做 {totals['todo']}，"
+          f"共 {len(cfg['tasks'])}")
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()

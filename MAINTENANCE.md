@@ -36,7 +36,8 @@ src/app/
   fonts/                 字体文件与静态字体路由（/fonts/a 等）
 server.mjs               离线包使用的静态服务器
 tests/server.test.mjs    离线服务器测试（需要先 build）
-scripts/                 rebuild.ps1 / clean.ps1
+scripts/                 rebuild.ps1 / clean.ps1；gb5768/ 为国标提取脚本
+docs/gb5768/             GB 5768.2 国标提取工作流（任务、提示词、提取结果），见其中 README.md
 ```
 
 ## 3. 常用命令

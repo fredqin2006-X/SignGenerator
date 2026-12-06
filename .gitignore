@@ -45,3 +45,7 @@ next-env.d.ts
 .kagent
 # reference documents such as the GB 5768.2 PDF
 *.pdf
+
+# GB 5768.2 extraction: rendered page images (regenerate with scripts/gb5768/prepare.py)
+/docs/gb5768/pages/
+__pycache__/
