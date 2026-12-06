@@ -1,0 +1,230 @@
+{
+  "task": "L38",
+  "page_log": [
+    {
+      "page": 129,
+      "kind": "mixed",
+      "summary": "9.3.6.1–9.3.6.3、图260、9.3.6.4 开头",
+      "record_ids": ["L38-001", "L38-002", "L38-003", "L38-004", "L38-006", "L38-007", "L38-010"]
+    },
+    {
+      "page": 130,
+      "kind": "text",
+      "summary": "9.3.6.4 续完及注1注2、9.3.6.5",
+      "record_ids": ["L38-004", "L38-005"]
+    },
+    {
+      "page": 305,
+      "kind": "drawing",
+      "summary": "制作图例 E.204 a)、b)（对应路38）",
+      "record_ids": ["L38-008", "L38-009"]
+    }
+  ],
+  "records": [
+    {
+      "id": "L38-001",
+      "type": "clause",
+      "page": 129,
+      "printed_page": 117,
+      "clause": "9.3.6.1",
+      "title": null,
+      "quote": "用以预告前方要经过的重要地点、道路名称或编号以及距离，设在互通式立体交叉加速车道的渐变段终点后 1 km 附近适当位置作为确认标志。互通式立体交叉间距大于 5 km 时应设置该标志，互通式立体交叉间距大于 10 km 时，可重复设置。",
+      "level": "应",
+      "topics": ["placement", "info"],
+      "signs": [],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L38-002",
+      "type": "clause",
+      "page": 129,
+      "printed_page": 117,
+      "clause": "9.3.6.2",
+      "title": null,
+      "quote": "地点距离标志上地点距离信息不宜超过三行，地点、道路信息由近及远按自上而下的顺序排列。地点距离标志的信息应与入口指引标志、出口指引标志信息相呼应，重复设置的地点距离标志应保持信息的一致性。",
+      "level": "应",
+      "topics": ["info", "layout"],
+      "signs": [],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L38-003",
+      "type": "clause",
+      "page": 129,
+      "printed_page": 117,
+      "clause": "9.3.6.3",
+      "title": null,
+      "quote": "地点距离标志见图 260。第一行地点距离信息应为经由前方互通式立体交叉的目的地信息，第二行与第三行地点距离信息宜分别为前方互通式立体交叉后路线前进方向上最近的 B 层信息及 A 层信息。城市区域多个出口时，宜表明前方城市的出口数量及相应的地点距离信息。图 261a) 设置在该城市第一个互通式立体交叉的第一块出口预告标志前，表明前方城市出口数量；图 261b) 设置在图 261a) 标志后。如互通式立体交叉间距较近，可不设图 261a) 标志。",
+      "level": "应",
+      "topics": ["info", "layout", "placement"],
+      "signs": ["路38"],
+      "refs": ["图260", "图261"],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图260 下方另有一段未编号文字（关于图261），按原文一并照录在图260 所属条款 9.3.6.3 内；图261 属于路39，未单独抽图。"
+    },
+    {
+      "id": "L38-004",
+      "type": "clause",
+      "page": 129,
+      "printed_page": 117,
+      "clause": "9.3.6.4",
+      "title": null,
+      "quote": "除了当前高速公路到达的地点距离信息外，还需同时指引前方到达道路上的地点距离信息时，地点距离标志见图 262。当前道路上的地点距离信息、前方到达道路上地点距离信息以横线分开，当前道路地点距离信息在上，前方到达道路上地点距离信息在下，并应给出道路编号。注 1：图中横线表示当前道路地点距离信息和前方到达道路上地点距离信息的分隔。注 2：图 262a) 表示当前道路为 S10 与 S52 重合路段，前方到洋后 8 km；前方到达 G3，通过 G3 到衢州 112 km、福州 215 km。图 262b) 表示当前道路为 G15，前方到南通 25 km；前方到达 G25，通过 G25 到扬州 92 km、南京 115 km。",
+      "level": "应",
+      "topics": ["info", "layout", "placement"],
+      "signs": [],
+      "refs": ["图262"],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "该条从第 129 页开始，第 130 页续完；注 1、注 2 一并照录。图262 属于路40，未单独抽图。"
+    },
+    {
+      "id": "L38-005",
+      "type": "clause",
+      "page": 130,
+      "printed_page": 118,
+      "clause": "9.3.6.5",
+      "title": null,
+      "quote": "距离的数值确定应同 8.1.9。",
+      "level": "应",
+      "topics": ["size"],
+      "signs": [],
+      "refs": ["8.1.9"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L38-006",
+      "type": "figure",
+      "page": 129,
+      "printed_page": 117,
+      "number": "图260",
+      "sub": "a",
+      "caption": "地点距离（路38）",
+      "signs": ["路38"],
+      "description": "绿底白字矩形标志，圆角白色边框；三行，每行左为地名、右为距离：采育 14 km、廊坊 37 km、天津 95 km。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L38-007",
+      "type": "figure",
+      "page": 129,
+      "printed_page": 117,
+      "number": "图260",
+      "sub": "b",
+      "caption": "地点距离（路38）",
+      "signs": ["路38"],
+      "description": "绿底白字矩形标志，圆角白色边框；三行：璜塘 8 km；红底白字国家高速编号牌 G42 17 km；上海 25 km。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L38-008",
+      "type": "drawing",
+      "page": 305,
+      "printed_page": 293,
+      "figure": "E.204",
+      "sub": "a",
+      "caption": "对应路38的制作图例",
+      "sign_codes": ["路38"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "7h", "height": "5h", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": "7h",
+          "values": ["0.2h", "0.4h", "1h", "0.2h", "1h", "0.4h", "2h", "0.2h", "1h", "0.4h", "0.2h"],
+          "note": "11 段。从左到右：衬边 0.2h、白边框 0.4h、字格 1h、字格间距 0.2h、字格 1h、间距 0.4h、中间长框 2h、间距 0.2h、右端小框 1h、白边框 0.4h、衬边 0.2h。两端 0.2h 太窄，标在尺寸线外侧。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.2h", "0.4h", "1h", "0.4h", "1h", "0.4h", "1h", "0.4h", "0.2h"],
+          "note": "9 段。从上到下：衬边、白边框、第一行 1h、行间距 0.4h、第二行 1h、行间距 0.4h、第三行 1h、白边框、衬边。总长 5h 印在右侧，未在本侧重复。"
+        }
+      ],
+      "dims": [
+        {"label": "图内中间长方形高", "value": "1h", "where": "第一行中间长框内竖向箭头"},
+        {"label": "图内右端小长方形高", "value": "0.5h", "where": "第一行右端小框内竖向箭头"},
+        {"label": "下方总长", "value": "7h", "where": "版面下方尺寸线"},
+        {"label": "右侧总长", "value": "5h", "where": "版面右侧尺寸线"}
+      ],
+      "elements": [
+        "矩形版面，外缘衬边 0.2h、白边框 0.4h，四角圆角（未标注半径）",
+        "三行版面，行间距 0.4h，各行之间没有分隔线",
+        "每行从左到右：两个 1h×1h 汉字字格（间距 0.2h）、一个 2h×1h 长方形、一个 1h×0.5h 小长方形"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图例上方印有“单位为厘米”，但本图尺寸链均以 h 标注。"
+    },
+    {
+      "id": "L38-009",
+      "type": "drawing",
+      "page": 305,
+      "printed_page": 293,
+      "figure": "E.204",
+      "sub": "b",
+      "caption": "对应路38的制作图例",
+      "sign_codes": ["路38"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "7h", "height": "5.7h", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": "7h",
+          "values": ["0.2h", "0.4h", "1h", "0.2h", "1h", "0.6h", "2h", "0.2h", "1h", "0.4h", "0.2h"],
+          "sum_note": "原图该链标注之和为 7.2h，与下方总长 7h 不符；已用 zoom 逐个放大核对，第四、第五段之间确印作 0.6h，照抄不改。",
+          "note": "11 段。两端 0.2h 标注写在尺寸线外侧。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.2h", "0.4h", "1h", "0.4h", "0.4h", "1h", "0.4h", "0.2h"],
+          "note": "从上到下：衬边 0.2h、白边框 0.4h、第一行 1h、行间距 0.4h、第三行 1h、白边框 0.4h、衬边 0.2h。第四段与第五段之间原图为编号牌高度 100(70) cm，按规则不放入 h 链，已写入 dims。"
+        }
+      ],
+      "dims": [
+        {"label": "编号牌高", "value": "100(70)", "unit": "cm", "where": "左侧竖向尺寸链中段，编号牌外框高度"},
+        {"label": "图内中间长方形高", "value": "1h", "where": "第一行中间长框内竖向箭头"},
+        {"label": "图内右端小长方形高", "value": "0.5h", "where": "第一行右端小框内竖向箭头"},
+        {"label": "下方总长", "value": "7h", "where": "版面下方尺寸线"},
+        {"label": "右侧总长", "value": "5.7h", "where": "版面右侧尺寸线"}
+      ],
+      "elements": [
+        "矩形版面，外缘衬边 0.2h、白边框 0.4h，四角圆角（未标注半径）",
+        "三行版面，行间距 0.4h，各行之间没有分隔线",
+        "第一行、第三行：左侧两个 1h×1h 汉字字格（间距 0.2h）、中间 2h×1h 长方形、右端 1h×0.5h 小长方形",
+        "第二行左侧为圆角编号牌（高 100(70) cm），牌内上排四个小方格、下部一个横长方形；其右为 2h 长方形和 1h×0.5h 小长方形"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图例上方印有“单位为厘米”，图中尺寸链以 h 标注，编号牌高度 100(70) 为厘米标注。"
+    },
+    {
+      "id": "L38-010",
+      "type": "usage",
+      "page": 129,
+      "printed_page": 117,
+      "sign_code": "路38",
+      "fit": "exact",
+      "template": "destination-distance",
+      "proposed_workspace": null,
+      "reason": "路38 为地点距离标志，图260 是三行“地名（或编号牌）+ 距离”的版面，与 destination-distance 模板说明完全一致。",
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
