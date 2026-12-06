@@ -1,0 +1,702 @@
+{
+  "task": "KB3",
+  "page_log": [
+    {
+      "page": 135,
+      "kind": "text",
+      "summary": "9.3.8.4 路上方标志使用要求条款",
+      "record_ids": ["KB3-001"]
+    },
+    {
+      "page": 136,
+      "kind": "figure",
+      "summary": "图273a 路上方指路标志箭头使用示例",
+      "record_ids": ["KB3-002"]
+    },
+    {
+      "page": 137,
+      "kind": "figure",
+      "summary": "图273b 路上方箭头使用示例（续）",
+      "record_ids": ["KB3-003"]
+    },
+    {
+      "page": 138,
+      "kind": "mixed",
+      "summary": "图273c、9.3.9、图274 出口预告",
+      "record_ids": ["KB3-004", "KB3-005", "KB3-006"]
+    },
+    {
+      "page": 139,
+      "kind": "mixed",
+      "summary": "9.3.10～9.3.11、图275～277",
+      "record_ids": ["KB3-007", "KB3-008", "KB3-009", "KB3-010", "KB3-011"]
+    },
+    {
+      "page": 140,
+      "kind": "mixed",
+      "summary": "9.4、9.4.1～9.4.2、图278～280",
+      "record_ids": ["KB3-012", "KB3-013", "KB3-014", "KB3-015", "KB3-016", "KB3-017"]
+    },
+    {
+      "page": 141,
+      "kind": "mixed",
+      "summary": "9.4.3、图281～283 终点标志",
+      "record_ids": ["KB3-018", "KB3-019", "KB3-020", "KB3-021"]
+    },
+    {
+      "page": 142,
+      "kind": "mixed",
+      "summary": "9.4.4～9.4.5.1、图284～285",
+      "record_ids": ["KB3-022", "KB3-023", "KB3-024", "KB3-025", "KB3-026"]
+    },
+    {
+      "page": 143,
+      "kind": "mixed",
+      "summary": "9.4.5.2～9.4.6、图286～287",
+      "record_ids": ["KB3-027", "KB3-028", "KB3-029", "KB3-030"]
+    },
+    {
+      "page": 144,
+      "kind": "mixed",
+      "summary": "9.4.7、图288～289",
+      "record_ids": ["KB3-031", "KB3-032", "KB3-033"]
+    },
+    {
+      "page": 145,
+      "kind": "mixed",
+      "summary": "图290、9.5、9.5.1",
+      "record_ids": ["KB3-034", "KB3-035", "KB3-036"]
+    },
+    {
+      "page": 146,
+      "kind": "mixed",
+      "summary": "图291～294、9.5.2～9.5.4",
+      "record_ids": ["KB3-037", "KB3-038", "KB3-039", "KB3-040", "KB3-041", "KB3-042", "KB3-043"]
+    },
+    {
+      "page": 147,
+      "kind": "mixed",
+      "summary": "图295～297、9.5.5",
+      "record_ids": ["KB3-044", "KB3-045", "KB3-046", "KB3-047"]
+    },
+    {
+      "page": 148,
+      "kind": "mixed",
+      "summary": "9.5.6～9.5.7、图298",
+      "record_ids": ["KB3-048", "KB3-049", "KB3-050"]
+    },
+    {
+      "page": 149,
+      "kind": "mixed",
+      "summary": "图299～301、9.5.8",
+      "record_ids": ["KB3-051", "KB3-052", "KB3-053", "KB3-054"]
+    }
+  ],
+  "records": [
+    {
+      "id": "KB3-001",
+      "type": "clause_entry",
+      "page": 135,
+      "printed_page": 123,
+      "clause": "9.3.8.4",
+      "title": "枢纽互通式立体交叉、多车道一般互通式立体交叉出口预告标志、出口方向标志使用路上方标志时，应满足以下要求：",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-002",
+      "type": "figure_entry",
+      "page": 136,
+      "printed_page": 124,
+      "number": "图273",
+      "subs": ["a"],
+      "caption": "路上方指路标志箭头使用示例",
+      "sign_codes": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-003",
+      "type": "figure_entry",
+      "page": 137,
+      "printed_page": 125,
+      "number": "图273",
+      "subs": ["b"],
+      "caption": "路上方指路标志箭头使用示例",
+      "sign_codes": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "本页图题带“（续）”。"
+    },
+    {
+      "id": "KB3-004",
+      "type": "figure_entry",
+      "page": 138,
+      "printed_page": 126,
+      "number": "图273",
+      "subs": ["c"],
+      "caption": "路上方指路标志箭头使用示例",
+      "sign_codes": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "本页图题带“（续）”。"
+    },
+    {
+      "id": "KB3-005",
+      "type": "clause_entry",
+      "page": 138,
+      "printed_page": 126,
+      "clause": "9.3.9",
+      "title": "300 m、200 m、100 m 出口预告标志（路 52）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-006",
+      "type": "figure_entry",
+      "page": 138,
+      "printed_page": 126,
+      "number": "图274",
+      "subs": ["a", "b"],
+      "caption": "300 m、200 m、100 m 出口预告（路 52）",
+      "sign_codes": ["路52"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-007",
+      "type": "clause_entry",
+      "page": 139,
+      "printed_page": 127,
+      "clause": "9.3.10",
+      "title": "出口标志（路 53）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-008",
+      "type": "figure_entry",
+      "page": 139,
+      "printed_page": 127,
+      "number": "图275",
+      "subs": ["a", "b"],
+      "caption": "出口（路 53）",
+      "sign_codes": ["路53"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-009",
+      "type": "clause_entry",
+      "page": 139,
+      "printed_page": 127,
+      "clause": "9.3.11",
+      "title": "下一出口预告标志（路 54）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-010",
+      "type": "figure_entry",
+      "page": 139,
+      "printed_page": 127,
+      "number": "图276",
+      "subs": ["a", "b"],
+      "caption": "下一出口预告（路 54）",
+      "sign_codes": ["路54"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-011",
+      "type": "figure_entry",
+      "page": 139,
+      "printed_page": 127,
+      "number": "图277",
+      "subs": ["a", "b"],
+      "caption": "下一出口预告标志设置示例",
+      "sign_codes": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-012",
+      "type": "clause_entry",
+      "page": 140,
+      "printed_page": 128,
+      "clause": "9.4",
+      "title": "沿线信息指引标志",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-013",
+      "type": "clause_entry",
+      "page": 140,
+      "printed_page": 128,
+      "clause": "9.4.1",
+      "title": "起点标志（路 55、路 56）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-014",
+      "type": "figure_entry",
+      "page": 140,
+      "printed_page": 128,
+      "number": "图278",
+      "subs": ["a", "b"],
+      "caption": "高速公路起点（路 55）",
+      "sign_codes": ["路55"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-015",
+      "type": "figure_entry",
+      "page": 140,
+      "printed_page": 128,
+      "number": "图279",
+      "subs": [],
+      "caption": "无编号的高速公路或城市快速路起点（路 56）",
+      "sign_codes": ["路56"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-016",
+      "type": "clause_entry",
+      "page": 140,
+      "printed_page": 128,
+      "clause": "9.4.2",
+      "title": "终点预告标志（路 57、路 58）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-017",
+      "type": "figure_entry",
+      "page": 140,
+      "printed_page": 128,
+      "number": "图280",
+      "subs": ["a", "b", "c"],
+      "caption": "终点预告（路 57）",
+      "sign_codes": ["路57"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-018",
+      "type": "figure_entry",
+      "page": 141,
+      "printed_page": 129,
+      "number": "图281",
+      "subs": ["a", "b", "c"],
+      "caption": "无编号的高速公路或城市快速路终点预告（路 58）",
+      "sign_codes": ["路58"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-019",
+      "type": "clause_entry",
+      "page": 141,
+      "printed_page": 129,
+      "clause": "9.4.3",
+      "title": "终点标志（路 59、路 60）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-020",
+      "type": "figure_entry",
+      "page": 141,
+      "printed_page": 129,
+      "number": "图282",
+      "subs": ["a", "b"],
+      "caption": "国家高速公路、省级高速公路终点（路 59）",
+      "sign_codes": ["路59"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-021",
+      "type": "figure_entry",
+      "page": 141,
+      "printed_page": 129,
+      "number": "图283",
+      "subs": [],
+      "caption": "无编号的高速公路或城市快速路终点（路 60）",
+      "sign_codes": ["路60"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-022",
+      "type": "clause_entry",
+      "page": 142,
+      "printed_page": 130,
+      "clause": "9.4.4",
+      "title": "交通信息标志（路 61）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-023",
+      "type": "figure_entry",
+      "page": 142,
+      "printed_page": 130,
+      "number": "图284",
+      "subs": [],
+      "caption": "道路交通信息（路 61）",
+      "sign_codes": ["路61"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-024",
+      "type": "clause_entry",
+      "page": 142,
+      "printed_page": 130,
+      "clause": "9.4.5",
+      "title": "里程牌（路 62、路 63）和百米牌（路 64）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-025",
+      "type": "clause_entry",
+      "page": 142,
+      "printed_page": 130,
+      "clause": "9.4.5.1",
+      "title": "里程牌",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-026",
+      "type": "figure_entry",
+      "page": 142,
+      "printed_page": 130,
+      "number": "图285",
+      "subs": [],
+      "caption": "里程牌（路 62）",
+      "sign_codes": ["路62"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-027",
+      "type": "figure_entry",
+      "page": 143,
+      "printed_page": 131,
+      "number": "图286",
+      "subs": [],
+      "caption": "无编号的高速公路或城市快速路里程牌（路 63）",
+      "sign_codes": ["路63"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-028",
+      "type": "clause_entry",
+      "page": 143,
+      "printed_page": 131,
+      "clause": "9.4.5.2",
+      "title": "百米牌",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-029",
+      "type": "figure_entry",
+      "page": 143,
+      "printed_page": 131,
+      "number": "图287",
+      "subs": [],
+      "caption": "百米牌（路 64）",
+      "sign_codes": ["路64"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-030",
+      "type": "clause_entry",
+      "page": 143,
+      "printed_page": 131,
+      "clause": "9.4.6",
+      "title": "停车领卡标志（路 65）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-031",
+      "type": "figure_entry",
+      "page": 144,
+      "printed_page": 132,
+      "number": "图288",
+      "subs": [],
+      "caption": "停车领卡（路 65）",
+      "sign_codes": ["路65"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-032",
+      "type": "clause_entry",
+      "page": 144,
+      "printed_page": 132,
+      "clause": "9.4.7",
+      "title": "特殊天气建议速度标志（路 66）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-033",
+      "type": "figure_entry",
+      "page": 144,
+      "printed_page": 132,
+      "number": "图289",
+      "subs": ["a", "b"],
+      "caption": "特殊天气建议速度（路 66）",
+      "sign_codes": ["路66"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-034",
+      "type": "figure_entry",
+      "page": 145,
+      "printed_page": 133,
+      "number": "图290",
+      "subs": [],
+      "caption": "特殊天气建议速度标志设置示例",
+      "sign_codes": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-035",
+      "type": "clause_entry",
+      "page": 145,
+      "printed_page": 133,
+      "clause": "9.5",
+      "title": "沿线设施指引标志",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-036",
+      "type": "clause_entry",
+      "page": 145,
+      "printed_page": 133,
+      "clause": "9.5.1",
+      "title": "紧急电话标志（路 67、路 68）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-037",
+      "type": "figure_entry",
+      "page": 146,
+      "printed_page": 134,
+      "number": "图291",
+      "subs": [],
+      "caption": "紧急电话（路 67）",
+      "sign_codes": ["路67"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-038",
+      "type": "figure_entry",
+      "page": 146,
+      "printed_page": 134,
+      "number": "图292",
+      "subs": ["a", "b", "c"],
+      "caption": "电话位置指示（路 68）",
+      "sign_codes": ["路68"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-039",
+      "type": "clause_entry",
+      "page": 146,
+      "printed_page": 134,
+      "clause": "9.5.2",
+      "title": "救援电话标志（路 69）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-040",
+      "type": "figure_entry",
+      "page": 146,
+      "printed_page": 134,
+      "number": "图293",
+      "subs": [],
+      "caption": "救援电话（路 69）",
+      "sign_codes": ["路69"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-041",
+      "type": "clause_entry",
+      "page": 146,
+      "printed_page": 134,
+      "clause": "9.5.3",
+      "title": "收费站预告及收费站标志（路 70）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-042",
+      "type": "figure_entry",
+      "page": 146,
+      "printed_page": 134,
+      "number": "图294",
+      "subs": ["a", "b", "c"],
+      "caption": "设有电子不停车收费（ETC）车道的收费站预告及收费站标志（路 70）",
+      "sign_codes": ["路70"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-043",
+      "type": "clause_entry",
+      "page": 146,
+      "printed_page": 134,
+      "clause": "9.5.4",
+      "title": "电子不停车收费（ETC）车道指引标志（路 71）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-044",
+      "type": "figure_entry",
+      "page": 147,
+      "printed_page": 135,
+      "number": "图295",
+      "subs": [],
+      "caption": "电子不停车收费（ETC）车道指引（路 71）",
+      "sign_codes": ["路71"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-045",
+      "type": "clause_entry",
+      "page": 147,
+      "printed_page": 135,
+      "clause": "9.5.5",
+      "title": "电子不停车收费（ETC）车道、人工收费车道、绿色通道标志（路 72、路 73、路 74）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-046",
+      "type": "figure_entry",
+      "page": 147,
+      "printed_page": 135,
+      "number": "图296",
+      "subs": ["a", "b", "c"],
+      "caption": "电子不停车收费（ETC）车道、人工收费车道、绿色通道",
+      "sign_codes": ["路72", "路73", "路74"],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "三个分图题分别为“a）电子不停车收费（ETC）车道（路 72）”“b）人工收费车道（路 73）”“c）绿色通道（路 74）”。"
+    },
+    {
+      "id": "KB3-047",
+      "type": "figure_entry",
+      "page": 147,
+      "printed_page": 135,
+      "number": "图297",
+      "subs": ["a", "b"],
+      "caption": "收费车道标志设置示例",
+      "sign_codes": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-048",
+      "type": "clause_entry",
+      "page": 148,
+      "printed_page": 136,
+      "clause": "9.5.6",
+      "title": "服务区预告标志（路 75）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-049",
+      "type": "figure_entry",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "subs": ["a", "b", "c", "d", "e", "f", "g", "h"],
+      "caption": "服务区预告（路 75）",
+      "sign_codes": ["路75"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-050",
+      "type": "clause_entry",
+      "page": 148,
+      "printed_page": 136,
+      "clause": "9.5.7",
+      "title": "停车区预告标志（路 76）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-051",
+      "type": "figure_entry",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图299",
+      "subs": ["a", "b", "c"],
+      "caption": "停车区预告（路 76）",
+      "sign_codes": ["路76"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-052",
+      "type": "clause_entry",
+      "page": 149,
+      "printed_page": 137,
+      "clause": "9.5.8",
+      "title": "爬坡车道标志（路 77）",
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-053",
+      "type": "figure_entry",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图300",
+      "subs": ["a", "b", "c", "d"],
+      "caption": "爬坡车道（路 77）",
+      "sign_codes": ["路77"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "KB3-054",
+      "type": "figure_entry",
+      "page": 149,
+      "printed_page": 137,
+      "number": "图301",
+      "subs": [],
+      "caption": "爬坡车道标志设置示例",
+      "sign_codes": [],
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
