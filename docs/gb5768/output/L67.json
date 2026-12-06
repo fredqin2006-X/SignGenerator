@@ -1,0 +1,102 @@
+{
+  "task": "L67",
+  "page_log": [
+    {
+      "page": 145,
+      "kind": "mixed",
+      "summary": "9.5.1 紧急电话标志条款；图290 属路66 不抽",
+      "record_ids": ["L67-001"]
+    },
+    {
+      "page": 146,
+      "kind": "mixed",
+      "summary": "图291 紧急电话（路67）；图292～294 属其他标志不抽",
+      "record_ids": ["L67-002"]
+    },
+    {
+      "page": 328,
+      "kind": "drawing",
+      "summary": "图 E.234 对应路67 的制作图例；E.235 属路68 不抽",
+      "record_ids": ["L67-003"]
+    }
+  ],
+  "records": [
+    {
+      "id": "L67-001",
+      "type": "clause",
+      "page": 145,
+      "printed_page": 133,
+      "clause": "9.5.1",
+      "title": "紧急电话标志（路 67、路 68）",
+      "quote": "用以指示高速公路紧急电话的位置，可单独设置也可设在紧急电话的立柱上或电话箱上。图 291 为指示紧急电话位置的标志；图 292 用以指示距出事点最近紧急电话的方向及距离，设在高速公路沿线各紧急电话之间相应位置。标志上指示的距离可根据具体情况改变。",
+      "level": "可",
+      "topics": ["placement", "info"],
+      "signs": ["路67", "路68"],
+      "refs": ["图291", "图292"],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L67-002",
+      "type": "figure",
+      "page": 146,
+      "printed_page": 134,
+      "number": "图291",
+      "sub": null,
+      "caption": "紧急电话（路 67）",
+      "signs": ["路67"],
+      "description": "竖向矩形标志，绿底、四角圆角，外围白色双线边框与衬边；版面中央为一个白色方框，框内是黑色电话听筒图形。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L67-003",
+      "type": "drawing",
+      "page": 328,
+      "printed_page": 316,
+      "figure": "E.234",
+      "sub": null,
+      "caption": "对应路 67 的制作图例",
+      "sign_codes": ["路67"],
+      "unit": "mm",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "250", "height": "400", "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": "250",
+          "values": ["8", "8", "29", "160", "29", "8", "8"],
+          "note": "上方一条横向尺寸线，共 7 段：左端两段 8（第一段数字标在线上方，第二段太窄，数字标在线下方）、29、160（中央电话图形方框的宽度）、29、右端两段 8（太窄的一段数字标在线下方，另一段在线上方）。各段之和 250，与下方总长一致。"
+        }
+      ],
+      "dims": [
+        {"label": "电话图形方框高度", "value": "180", "where": "版面左侧单独一段竖向尺寸线，两端对准中央白色方框的上、下边缘"},
+        {"label": "标志总高", "value": "400", "where": "版面右侧单独一段竖向总长尺寸线"},
+        {"label": "标志总宽", "value": "250", "where": "版面下方单独一段横向总长尺寸线"}
+      ],
+      "elements": [
+        "竖向矩形版面，四角圆角，外缘为衬边和白色双线边框（本页为黑白线稿，未印颜色）",
+        "版面中央偏上为一个白色方框（宽 160 mm、高 180 mm），框内为黑色电话听筒图形",
+        "方框上下为大块空白区域，无文字、编号牌、方位框、箭头或分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图题上方印有“单位为毫米”。同页下方图 E.235（对应路 68）不属本任务。"
+    },
+    {
+      "id": "L67-004",
+      "type": "usage",
+      "page": 145,
+      "printed_page": 133,
+      "sign_code": "路67",
+      "fit": "none",
+      "template": null,
+      "proposed_workspace": null,
+      "reason": "路67 紧急电话标志版面固定：绿底圆角矩形内仅一个白色方框和黑色电话听筒图形，没有地名、道路编号、距离、文字或可变箭头等可编辑内容。现有模板均以文字、编号牌、地名或箭头组合为核心，不适合套用。",
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
