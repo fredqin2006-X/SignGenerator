@@ -1,0 +1,380 @@
+{
+  "task": "L29",
+  "page_log": [
+    {
+      "page": 125,
+      "kind": "mixed",
+      "summary": "9.3.1 及 9.3.1.1～9.3.1.3 条款、图250 a～c；图251/252 属其他标志",
+      "record_ids": ["L29-001", "L29-002", "L29-003", "L29-004", "L29-006", "L29-007", "L29-008"]
+    },
+    {
+      "page": 126,
+      "kind": "text",
+      "summary": "9.3.1.4 条款；图252、图253 及 9.3.2 属其他标志",
+      "record_ids": ["L29-005"]
+    },
+    {
+      "page": 293,
+      "kind": "drawing",
+      "summary": "E.194 对应路29的制作图例 a)、b)",
+      "record_ids": ["L29-009", "L29-010"]
+    },
+    {
+      "page": 294,
+      "kind": "drawing",
+      "summary": "E.194（续）c) 对应路29；下半页 E.195 属路30",
+      "record_ids": ["L29-011"]
+    }
+  ],
+  "records": [
+    {
+      "id": "L29-001",
+      "type": "clause",
+      "page": 125,
+      "printed_page": 113,
+      "clause": "9.3.1",
+      "title": "入口预告标志",
+      "quote": "入口预告标志（路29、路30、路31、路32）",
+      "level": "信息",
+      "topics": ["info"],
+      "signs": ["路29", "路30", "路31", "路32"],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "该条下分 9.3.1.1～9.3.1.4 四个下级条款，另见对应记录。"
+    },
+    {
+      "id": "L29-002",
+      "type": "clause",
+      "page": 125,
+      "printed_page": 113,
+      "clause": "9.3.1.1",
+      "title": null,
+      "quote": "用以指引进入高速公路或城市快速路的入口，设在驶入高速公路或城市快速路前的一般道路上适当位置，也可以在一般道路上的指路标志上指引。入口预告标志第一行是进入高速公路的编号或城市快速路的名称；第二行是进入道路的方向，一般以 A 层信息要素为主。如果进入的道路是到达一个方向的，应取 1 个地名，地名后宜增加“方向”；如果进入的道路是到达两个方向的，应取 2 个地名。",
+      "level": "宜",
+      "topics": ["info", "layout", "placement"],
+      "signs": [],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L29-003",
+      "type": "clause",
+      "page": 125,
+      "printed_page": 113,
+      "clause": "9.3.1.2",
+      "title": null,
+      "quote": "高速公路或城市快速路入口周边是县级以上城市、较大乡镇聚居地、著名地点或国道、省道、城市主干道，驶入高速公路或城市快速路前 1 个或 2 个主要交叉路口的指路标志上应指示前方高速公路或城市快速路信息。",
+      "level": "应",
+      "topics": ["info", "placement"],
+      "signs": [],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L29-004",
+      "type": "clause",
+      "page": 125,
+      "printed_page": 113,
+      "clause": "9.3.1.3",
+      "title": null,
+      "quote": "由一级公路、二级公路、城市主干路或城市快速路进入高速公路时，宜在距基准点前 500 m 处设置 500 m 入口预告标志，应在基准点处设置带行车方向指引的入口预告标志。图 250a)、图 250b)、图 250c)分别为入口后去往两个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；图 251a)、图 251b)、图 251c)分别为入口后去往一个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；无编号的高速公路或城市快速路入口预告标志，道路名称位于版面上部，为白底绿字，示例见图 252a)、图 252b)、图 252c)。",
+      "level": "应",
+      "topics": ["placement", "info", "arrow", "color"],
+      "signs": [],
+      "refs": ["图250", "图251", "图252"],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图 250～图 252 的说明段紧接 9.3.1.3，按无编号段落照录在该条 quote 中。"
+    },
+    {
+      "id": "L29-005",
+      "type": "clause",
+      "page": 126,
+      "printed_page": 114,
+      "clause": "9.3.1.4",
+      "title": null,
+      "quote": "驶入的高速公路或城市快速路为两条路重合路段，入口预告标志应同时指出两条路的编号信息及驶入道路的方向信息，见图 253a)、图 253b)、图 253c)。如果重合路段较短，需要选择重合路段之外的地名作为方向信息时，可使用图 253d)、图 253e)、图 253f)。",
+      "level": "应",
+      "topics": ["info", "route-shield", "layout"],
+      "signs": [],
+      "refs": ["图253"],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "该条对应路32（两条高速公路路段重合的入口预告），因归入 9.3.1 而照录全文。"
+    },
+    {
+      "id": "L29-006",
+      "type": "figure",
+      "page": 125,
+      "printed_page": 113,
+      "number": "图250",
+      "sub": "a",
+      "caption": "入口预告（进入后 2 个方向）（路 29）",
+      "signs": ["路29"],
+      "description": "竖向圆角矩形绿底标志，白色双线圆角衬边。上部中央为红底白字“国家高速”编号牌，下接白字 G15；中间一行两个白色地名“汕头”“深圳”；底部一行左侧“入口 500 m”，右侧直行向上白色箭头。无方位框、无分隔线。",
+      "dims": [],
+      "colors": {"background": "绿", "text": "白", "border": "白", "route_shield": "红底白字"},
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L29-007",
+      "type": "figure",
+      "page": 125,
+      "printed_page": 113,
+      "number": "图250",
+      "sub": "b",
+      "caption": "入口预告（进入后 2 个方向）（路 29）",
+      "signs": ["路29"],
+      "description": "与 a) 版面相同的绿底白字圆角矩形标志：上部“国家高速”G15 编号牌，中间一行“汕头”“深圳”，底部左侧“入口”字样、右侧一个向左的白色横向箭头。",
+      "dims": [],
+      "colors": {"background": "绿", "text": "白", "border": "白", "route_shield": "红底白字"},
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L29-008",
+      "type": "figure",
+      "page": 125,
+      "printed_page": 113,
+      "number": "图250",
+      "sub": "c",
+      "caption": "入口预告（进入后 2 个方向）（路 29）",
+      "signs": ["路29"],
+      "description": "与 a) 版面相同的绿底白字圆角矩形标志：上部“国家高速”G15 编号牌，中间一行“汕头”“深圳”，底部左侧一个向右的白色横向箭头、右侧“入口”二字。",
+      "dims": [],
+      "colors": {"background": "绿", "text": "白", "border": "白", "route_shield": "红底白字"},
+      "confidence": "high",
+      "uncertain": []
+    },
+    {
+      "id": "L29-009",
+      "type": "drawing",
+      "page": 293,
+      "printed_page": 281,
+      "figure": "E.194",
+      "sub": "a",
+      "caption": "对应路 29 的制作图例",
+      "sign_codes": ["路29"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "6h", "height": null, "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": ["0.2h", "1.7h"],
+          "note": "上方尺寸线左段：外缘 0.2h、到编号牌左沿 1.7h。与右段及中间的 125(85) 在同一根尺寸线上；125(85) 为厘米标注，见 dims。"
+        },
+        {
+          "side": "top",
+          "total": null,
+          "values": ["1.7h", "0.2h"],
+          "note": "上方尺寸线右段：编号牌右沿到字格 1.7h、外缘 0.2h。更外一层的 6h 总长线已写入 outline.width。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.2h", "0.4h"],
+          "note": "左侧竖尺寸线上段：外缘 0.2h、到编号牌顶端 0.4h；中间 100(70) 为厘米标注，见 dims。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.4h", "1h", "0.5h", "0.7h", "0.6h", "0.2h"],
+          "note": "左侧竖尺寸线下段，从编号牌底端起：0.4h、第一行字格高 1h、0.5h、0.7h、0.6h、外缘 0.2h。"
+        },
+        {
+          "side": "right",
+          "total": null,
+          "values": ["0.3h", "1.2h", "0.3h"],
+          "note": "右侧下方单独一段竖尺寸线：箭头高 1.2h，上下各 0.3h；两端无 0.1h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": ["0.4h", "1h", "0.1h", "1h", "0.6h", "1h", "0.1h", "1h", "0.4h"],
+          "note": "下方第一排：左边距 0.4h、两字格各 1h（中间 0.1h）、0.6h、两字格各 1h（中间 0.1h）、右边距 0.4h。之和 5.6h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": ["0.2h", "0.7h", "0.1h", "0.7h", "0.2h", "1.7h", "0.1h", "0.4h", "0.3h", "1h", "0.2h"],
+          "note": "下方第二排，从左到右：0.2h、0.7h、0.1h（标在线下方）、0.7h、0.2h、1.7h、0.1h（线下方）、0.4h、0.3h（线下方）、1h、0.2h。之和 5.6h。"
+        }
+      ],
+      "dims": [
+        {"label": "编号牌宽度", "value": "125(85)", "unit": "cm", "where": "上方编号牌上方尺寸线中间一段"},
+        {"label": "编号牌高度", "value": "100(70)", "unit": "cm", "where": "左侧竖尺寸线中间一段"},
+        {"label": "下方框高", "value": "1h", "where": "下部中央宽框内的竖向标注"},
+        {"label": "下方框底边距", "value": "0.4h", "where": "下部中央宽框底端到版面内沿"},
+        {"label": "箭头杆宽", "value": "0.4h", "where": "右下方直行箭头左侧小方框内的标注"}
+      ],
+      "elements": [
+        "矩形版面，四角圆角（未标注半径），外缘标注 0.2h",
+        "上方中央一个圆角编号牌框：上部四个小方格，下部一个宽框；宽 125(85) cm、高 100(70) cm",
+        "中部一行四个 1h 字格，分成左右各两个",
+        "下部一行：左侧两个小字格，中间一个高 1h 的宽框，其下 0.4h 到内沿，宽框右侧小方框标注箭头杆宽 0.4h，最右为直行向上箭头"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": ["无总长标注：图上左侧没有总高尺寸线，outline.height 留空"]
+    },
+    {
+      "id": "L29-010",
+      "type": "drawing",
+      "page": 293,
+      "printed_page": 281,
+      "figure": "E.194",
+      "sub": "b",
+      "caption": "对应路 29 的制作图例",
+      "sign_codes": ["路29"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "6h", "height": null, "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": ["0.2h", "1.7h"],
+          "note": "上方尺寸线左段：外缘 0.2h、到编号牌左沿 1.7h；中间 125(85) 为厘米标注，见 dims。"
+        },
+        {
+          "side": "top",
+          "total": null,
+          "values": ["1.7h", "0.2h"],
+          "note": "上方尺寸线右段：编号牌右沿到字格 1.7h、外缘 0.2h；6h 总长线见 outline.width。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.2h", "0.4h"],
+          "note": "左侧竖尺寸线上段：外缘 0.2h、到编号牌顶端 0.4h；中间 100(70) 为厘米标注，见 dims。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.4h", "1h", "0.5h", "0.7h", "0.6h", "0.2h"],
+          "note": "左侧竖尺寸线下段，从编号牌底端起：0.4h、第一行字格高 1h、0.5h、0.7h、0.6h、外缘 0.2h。"
+        },
+        {
+          "side": "right",
+          "total": null,
+          "values": ["0.4h", "1h", "0.4h"],
+          "note": "右侧下方单独一段竖尺寸线：箭头高 1h，上下各 0.4h；两端无 0.1h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": ["0.4h", "1h", "0.1h", "1h", "0.6h", "1h", "0.1h", "1h", "0.4h"],
+          "note": "下方第一排：左边距 0.4h、两字格各 1h（中间 0.1h）、0.6h、两字格各 1h（中间 0.1h）、右边距 0.4h。之和 5.6h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": ["0.4h", "0.7h", "0.1h", "0.7h", "0.8h", "2.5h", "0.4h"],
+          "note": "下方第二排：0.4h、0.7h、0.1h（标在线下方）、0.7h、0.8h、2.5h、0.4h。之和 5.6h。"
+        }
+      ],
+      "dims": [
+        {"label": "编号牌宽度", "value": "125(85)", "unit": "cm", "where": "上方编号牌上方尺寸线中间一段"},
+        {"label": "编号牌高度", "value": "100(70)", "unit": "cm", "where": "左侧竖尺寸线中间一段"}
+      ],
+      "elements": [
+        "矩形版面，四角圆角（未标注半径），外缘标注 0.2h",
+        "上方中央一个圆角编号牌框：上部四个小方格，下部一个宽框；宽 125(85) cm、高 100(70) cm",
+        "中部一行四个 1h 字格，分成左右各两个",
+        "下部一行：左侧两个小字格，右侧一个向左的横向箭头"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": ["无总长标注：图上左侧没有总高尺寸线，outline.height 留空"]
+    },
+    {
+      "id": "L29-011",
+      "type": "drawing",
+      "page": 294,
+      "printed_page": 282,
+      "figure": "E.194",
+      "sub": "c",
+      "caption": "对应路 29 的制作图例（续）",
+      "sign_codes": ["路29"],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {"shape": "rect", "width": "6h", "height": null, "corner_radius": null},
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": ["0.2h", "1.7h"],
+          "note": "上方尺寸线左段：外缘 0.2h、到编号牌左沿 1.7h；中间 125(85) 为厘米标注，见 dims。"
+        },
+        {
+          "side": "top",
+          "total": null,
+          "values": ["1.7h", "0.2h"],
+          "note": "上方尺寸线右段：编号牌右沿到字格 1.7h、外缘 0.2h；6h 总长线见 outline.width。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.2h", "0.4h"],
+          "note": "左侧竖尺寸线上段：外缘 0.2h、到编号牌顶端 0.4h；中间 100(70) 为厘米标注，见 dims。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": ["0.4h", "1h", "0.4h", "1h", "0.4h", "0.2h"],
+          "note": "左侧竖尺寸线下段，从编号牌底端起：0.4h、中行字格高 1h、行距 0.4h、下行字格高 1h、0.4h、外缘 0.2h。"
+        },
+        {
+          "side": "right",
+          "total": null,
+          "values": ["0.5h", "0.7h", "0.6h"],
+          "note": "右侧下方单独一段竖尺寸线：0.5h、0.7h、0.6h；两端无 0.1h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": ["0.4h", "1h", "0.1h", "1h", "0.6h", "1h", "0.1h", "1h", "0.4h"],
+          "note": "下方第一排：左边距 0.4h、两字格各 1h（中间 0.1h）、0.6h、两字格各 1h（中间 0.1h）、右边距 0.4h。之和 5.6h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": ["0.4h", "2.5h", "0.8h", "0.7h", "0.1h", "0.7h", "0.4h"],
+          "note": "下方第二排：0.4h、2.5h、0.8h、0.7h、0.1h（标在线下方）、0.7h、0.4h。之和 5.6h。"
+        }
+      ],
+      "dims": [
+        {"label": "编号牌宽度", "value": "125(85)", "unit": "cm", "where": "上方编号牌上方尺寸线中间一段"},
+        {"label": "编号牌高度", "value": "100(70)", "unit": "cm", "where": "左侧竖尺寸线中间一段"}
+      ],
+      "elements": [
+        "矩形版面，四角圆角（未标注半径），外缘标注 0.2h",
+        "上方中央一个圆角编号牌框：上部四个小方格，下部一个宽框；宽 125(85) cm、高 100(70) cm",
+        "中部一行四个 1h 字格，分成左右各两个",
+        "下部一行：左侧一个向右的横向箭头，右侧两个小字格"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": ["无总长标注：图上左侧没有总高尺寸线，outline.height 留空"]
+    },
+    {
+      "id": "L29-012",
+      "type": "usage",
+      "page": 125,
+      "printed_page": 113,
+      "sign_code": "路29",
+      "fit": "exact",
+      "template": "entrance-preview-two-directions",
+      "proposed_workspace": null,
+      "reason": "路29 为入口预告（进入后 2 个方向）：图250 是绿底白字圆角矩形，上部国家高速 G15 编号牌，中部两个方向地名，底部“入口 500 m”加直行/左转/右转箭头；与 entrance-preview-two-directions 模板说明一致。",
+      "confidence": "high",
+      "uncertain": []
+    }
+  ]
+}
