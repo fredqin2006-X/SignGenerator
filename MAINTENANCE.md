@@ -139,7 +139,9 @@ import 顺序的告警可以用 `npx eslint --fix <路径>` 自动修正。
 
 立交枢纽（`generators/interchange/`）和出入口（`generators/exit/`）的旧模板已改为参数化绘制，不再依赖 SVG 底图。共用图元分别在 `interchange/_gb-shared.tsx`（方位框、E.207 附着出口编号牌、曲线箭头）和 `exit/_gb-shared.tsx`（地名行、反白路名带、入口底行）。各模板对应的国标条目见 `lib/catalog.ts` 的 `LEGACY_ENTRIES`；分向指路标志和普通道路出口方向没有直接图例，标了 `approximate: true`，界面显示“参照 路N”。
 
-这些旧模板只拿到 `sign`，道路编号牌按工作区同步到 `leftRoute*` / `rightRoute*` 等字段的快照绘制（同步逻辑在 `state/use-workspace.ts`）。旧数据模型的出口编号只保留数字，路50 示例中的“133A-B”这类编号需要扩展字段才能支持。
+这些旧模板只拿到 `sign`，道路编号牌按工作区同步到 `leftRoute*` / `rightRoute*` 等字段的快照绘制（同步逻辑在 `state/use-workspace.ts`）。旧模板的出口编号是一个字符串，数字后可跟最多 3 位字母后缀（`cleanExitNumber`、`splitExitNumber`，在 `generators/generator.tsx`），附着牌在两三位字母时用 E.207 的 300 cm 宽版。出口距离 `exitDistance` 最多 4 位、可带一位小数，单位在 `exitDistanceUnit`（缺省 km，旧数据自动补上）。
+
+**合并的模板**：同一版面的有预告 / 无预告模板只保留一个可新建。`lib/catalog.ts` 里给被合并的旧模板标 `mergedInto`，`pickableCatalog()` 把它们从模板库里去掉；生成器和设置面板保留，旧数据照常显示、编辑，`editor/Inspector.tsx` 会提示并入了哪个模板。目前：`standard-exit-sign` → `gb-exit-preview`（距离选“无”即路43），`urban-expressway-exit-preview` → `gb-exit-preview-unnumbered`。不要删掉被合并模板的生成器，否则旧数据无法显示。
 
 ## 7. 编辑器与预览画布
 
@@ -188,4 +190,3 @@ import 顺序的告警可以用 `npx eslint --fix <路径>` 自动修正。
 - `CONTRIBUTION.md` 指向的 `docs/en_US/CONTRIBUTION.md` 不存在。
 - 设施类标志（服务区、停车区、电话、ETC 等）中的图形符号是简化的几何图形，不是国标图形符号的精确复刻。
 - 仓库中的文本文件使用 LF 换行，Windows 上的 Git 会提示 LF/CRLF 转换。如需统一，可以添加 `.gitattributes`（例如 `* text=auto eol=lf`）。
-- 无编号快速路出口预告（旧模板）的距离只有一位数字、按 km 绘制；图 265 c) 的 500 m 需要扩展距离字段。

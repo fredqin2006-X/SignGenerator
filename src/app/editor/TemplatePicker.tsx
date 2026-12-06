@@ -19,7 +19,7 @@ import type {
   SpecCategory,
 } from '@/gb/types'
 import {
-  CATEGORIES, catalog, matchesQuery, type CatalogEntry,
+  CATEGORIES, matchesQuery, pickableCatalog, type CatalogEntry,
 } from '@/lib/catalog'
 import {
   createSign, restoreSign,
@@ -86,7 +86,7 @@ function PickerBody({
 }) {
   const [query, setQuery] = useState('')
   const [category, setCategory] = useState<SpecCategory | 'all'>(initialCategory)
-  const entries = catalog()
+  const entries = pickableCatalog()
   const counts = useMemo(() => {
     const map = new Map<SpecCategory, number>()
     for (const entry of entries) {map.set(entry.category, (map.get(entry.category) ?? 0) + 1)}

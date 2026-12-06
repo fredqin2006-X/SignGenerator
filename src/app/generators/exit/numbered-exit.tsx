@@ -2,6 +2,9 @@ import {
   Han, Latin, Rect, U, latinWidth,
 } from '../../gb/kit'
 import {
+  splitExitNumber,
+} from '../generator'
+import {
   useSignColors,
 } from '../sign-colors'
 
@@ -37,9 +40,11 @@ export function NumberedExitSignNode({
   const plate = color ?? resolve('green')
   const white = resolve('white')
   const leftExit = exitLabel === 'left-exit'
-  const number = String(exitNumber || '').replace(/\D/g, '').slice(0, 4) || '360'
-  const suffix = exitSuffix.toUpperCase().replace(/[^A-Z-]/g, '')
-    .replace(/-{2,}/g, '-').replace(/^-/, '').slice(0, 3)
+  // 旧数据把字母后缀直接写在编号里（如 133A-B）；单独传入的 exitSuffix 优先。
+  const parts = splitExitNumber(exitNumber)
+  const number = parts.digits || '360'
+  const suffix = (exitSuffix || parts.suffix).toUpperCase().replace(/[^A-Z-]/g, '')
+    .replace(/-{2,}/g, '-').replace(/^-/, '').replace(/-$/, '').slice(0, 3)
 
   // E.207：以 30 cm 为本牌字高；总宽取 235/300 cm，椭圆高 80 cm。
   const cm = 1 / 30

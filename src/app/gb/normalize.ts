@@ -47,7 +47,8 @@ function normalizeField(field: ValueField, fallback: unknown, value: unknown): u
   switch (field.type) {
     case 'text': {
       if (typeof value !== 'string') { return fallback ?? '' }
-      let text = field.allow ? value.replace(new RegExp(`[^${field.allow}]`, 'g'), '') : value
+      const source = field.uppercase ? value.toUpperCase() : value
+      let text = field.allow ? source.replace(new RegExp(`[^${field.allow}]`, 'g'), '') : source
       text = Array.from(text).slice(0, field.max).join('')
       if (!text.trim() && !field.allowEmpty) { return fallback ?? '' }
       return text

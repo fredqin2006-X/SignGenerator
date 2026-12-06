@@ -85,22 +85,23 @@ const DEFAULT_ENTRANCE_PREVIEW_TWO_DIRECTIONS_SIGN = {
   entranceArrowDirection: 'front',
 } satisfies Partial<Sign>
 
+// 出口方向（路43）和无编号快速路出口预告已并入国标出口预告模板，示例直接用新模板。
 const DEFAULT_STANDARD_EXIT_SIGN = {
-  template: 'standard-exit-sign',
-  name: '国标出口标识',
-  exitNumber: '50',
-  rightRoute: 'G15',
-  exitName: '日照',
-  exitDestination: '济宁',
+  template: 'gb-exit-preview',
+  name: '出口方向',
+  specConfig: {
+    number: 50, side: 'right', route: 'initial-expressway-primary', places: '日照 济宁',
+    distance: 'none',
+  },
 } satisfies Partial<Sign>
 
 const DEFAULT_URBAN_EXPRESSWAY_EXIT_PREVIEW_SIGN = {
-  template: 'urban-expressway-exit-preview',
+  template: 'gb-exit-preview-unnumbered',
   name: '无编号城市快速路出口预告',
-  urbanRoadName: '南北高架路',
-  urbanDirection: '北',
-  urbanDestination: '共和新路立交',
-  entranceArrowDirection: 'front',
+  specConfig: {
+    showNumber: false, side: 'right', roadName: '南北高架路', direction: '北',
+    places: '共和新路立交', distance: '1km',
+  },
 } satisfies Partial<Sign>
 
 const DEFAULT_URBAN_EXPRESSWAY_ENTRANCE_PREVIEW_SIGN = {

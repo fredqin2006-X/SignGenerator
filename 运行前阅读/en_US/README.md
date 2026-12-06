@@ -1,10 +1,10 @@
 # Road Sign Generator — User Guide
 
-English (US) · Lightweight offline edition · Version 0.2.0 · Updated December 6, 2026
+English (US) · Lightweight offline edition · Version 0.2.1 · Updated December 6, 2026
 
 [简体中文教程](../zh_CN/README.md)
 
-Create Chinese road guide signs in your browser and export them as SVG or PNG. Templates follow the construction drawings in GB 5768.2—2022: **8 categories and 65 templates**, with runtime files and fonts supplied locally.
+Create Chinese road guide signs in your browser and export them as SVG or PNG. Templates follow the construction drawings in GB 5768.2—2022: **8 categories and 63 templates**, with runtime files and fonts supplied locally.
 
 **For everyday use, double-click `一键启动.bat` in the main program folder. You do not need to rebuild the application or install development dependencies.**
 
@@ -154,7 +154,7 @@ Choose **键盘快捷键** (keyboard shortcuts) in the `⋯` menu, or press `?`,
 
 ## 5. Template categories
 
-There are 65 templates, drawn from the construction drawings in GB 5768.2—2022 *Road traffic signs and markings — Part 2: Road traffic signs*. Dimensions are computed in units of the character height h; borders, corner radii, line spacing, and arrow shapes follow the standard, and the layout adapts to the amount of text. The top of the settings panel shows each sign's GB number, clause, and figure so you can check it against the standard.
+There are 63 templates, drawn from the construction drawings in GB 5768.2—2022 *Road traffic signs and markings — Part 2: Road traffic signs*. Dimensions are computed in units of the character height h; borders, corner radii, line spacing, and arrow shapes follow the standard, and the layout adapts to the amount of text. The top of the settings panel shows each sign's GB number, clause, and figure so you can check it against the standard.
 
 Options vary by template; the settings panel is the authority. The main templates in each category:
 
@@ -164,7 +164,7 @@ Options vary by template; the settings panel is the authority. The main template
 | 交叉路口 Intersections | Diagrammatic intersection advance sign (路1, including crossroads), roundabout (路2), stacked (路3), lane-based (路4), detour (路24) |
 | 地点与距离 Destinations and distances | Destination distance (路8), destination direction (路33–35), multiple urban exits (路39), destinations on the road ahead (路40), distance to tunnel exit (路26) |
 | 立交枢纽 Interchanges | Direction guidance, interchange exit direction (路47), road fork advance sign (路49), dual-exit interchange advance sign (路50), two-lane ramp exit direction (路51) |
-| 出入口 Entrances and exits | Entrance advance signs (路29–32), exit number (路41), exit advance signs (路42, 路44, 300/200/100 m 路52, next exit 路54), exit direction (路43, 路45), through-lane exit (路48), exit (路53) |
+| 出入口 Entrances and exits | Entrance advance signs (路29–32), exit number (路41), exit advance / exit direction signs (路42/43 numbered road, 路44/45 unnumbered road; choose no distance for the exit-direction version), ordinary-road exit advance / direction, 300/200/100 m exit advance (路52), next exit (路54), through-lane exit (路48), exit (路53) |
 | 起终点与里程 Start, end, and markers | Start (路55, 路56), end advance (路57, 路58), end (路59, 路60), kilometer posts (路28, 路62, 路63), 100 m posts (路64) |
 | 服务设施 Service facilities | Traffic information (路61), take a ticket (路65), weather speed advisory (路66), emergency and rescue telephone (路67–69), ETC and manual toll lanes, green lane (路70–74), service and parking area advance signs (路75, 路76), climbing lane (路77) |
 | 自由排版 Free layout | Combine text, shields, and arrows freely, for layouts the standard templates do not cover |
@@ -174,7 +174,10 @@ Notes:
 - **Shield references**: the **道路编号牌** (route shield) selectors list the shields and road-name signs in **我的标志**. Choose **不显示编号牌** to show none. New signs are pre-filled with your existing shields, which you can change.
 - **English text** must be typed manually; the program does not translate.
 - **Pictograms** such as service areas, telephones, and ETC are simplified drawings. Check them against the standard before production.
-- **Templates without a direct GB drawing** (such as 分向指路标志 direction guidance and 普通道路出口方向 ordinary-road exit) are kept and drawn by the closest rule; the settings panel shows “参照 路N” (based on 路N).
+- **Exit numbers** may carry letters, such as `133A` or `133A-B`; with two or three letters the number plate switches to the wide version.
+- **Exit distances** take up to 4 digits with one decimal place (e.g. `1.5`), in km or m; the standard commonly uses 2 km, 1 km, and 500 m.
+- **Merged legacy templates**: the old 出口方向（出口后道路有编号） and 无编号快速路出口预告 templates were merged into the matching exit advance templates and no longer appear in the library. Existing signs that use them still display and can be edited; the settings panel says which template they were merged into.
+- **Templates without a direct GB drawing** (such as 分向指路标志 direction guidance and 普通道路出口 ordinary-road exit) are kept and drawn by the closest rule; the settings panel shows “参照 路N” (based on 路N).
 - **Free layout**: choose the layout and background first, then the exit information, then add text, shields, or arrows row by row. A disabled button usually means a limit has been reached or at least one item must remain.
 
 ## 6. Exporting and using your files

@@ -52,6 +52,8 @@ export interface CatalogEntry {
   gb?: string
   /** 国标没有直接对应的图例，gb 是按其规则绘制的最接近条目。 */
   approximate?: boolean
+  /** 已并入另一个模板：不再出现在模板库里，已有的标志照常显示和编辑。 */
+  mergedInto?: SignTemplate
   /** 搜索用的别名。 */
   keywords: readonly string[]
 }
@@ -113,15 +115,17 @@ const LEGACY_ENTRIES: readonly CatalogEntry[] = [
   },
   {
     template: 'standard-exit-sign', label: '出口方向（出口后道路有编号）', category: 'entrance-exit', gb: '路43',
+    mergedInto: 'gb-exit-preview',
     keywords: ['出口方向', '出口编号', '互通', '路47', '枢纽'],
   },
   {
     // 国标没有完全对应的图例，按路45（出口后道路无编号的出口方向）的规则绘制，底色可选。
-    template: 'ordinary-road-exit', label: '普通道路出口方向', category: 'entrance-exit', gb: '路45', approximate: true,
-    keywords: ['出口方向', '普通道路出口', '路名'],
+    template: 'ordinary-road-exit', label: '普通道路出口预告 / 出口方向', category: 'entrance-exit', gb: '路45', approximate: true,
+    keywords: ['出口方向', '出口预告', '普通道路出口', '路名', '距离'],
   },
   {
     template: 'urban-expressway-exit-preview', label: '无编号快速路出口预告', category: 'entrance-exit', gb: '路44',
+    mergedInto: 'gb-exit-preview-unnumbered',
     keywords: ['城市快速路', '出口预告', '无编号', '路45'],
   },
   {
@@ -171,6 +175,11 @@ export function catalog(): CatalogEntry[] {
 function gbNumber(code: string | undefined) {
   const match = code?.match(/\d+/)
   return match ? Number(match[0]) : 999
+}
+
+/** 模板库里可新建的模板（去掉已合并的旧模板）。 */
+export function pickableCatalog() {
+  return catalog().filter(entry => !entry.mergedInto)
 }
 
 export function catalogEntry(template: SignTemplate) {

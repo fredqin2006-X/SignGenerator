@@ -36,6 +36,9 @@ import {
   SignThumbnail,
 } from './SignThumbnail'
 import {
+  cleanExitDistance, cleanExitNumber,
+} from '../generators/generator'
+import {
   DIRECTION_LETTER_OPTIONS,
   DIRECTION_OPTIONS,
   ENTRANCE_ARROW_DIRECTION_OPTIONS,
@@ -289,16 +292,7 @@ export function SignSettings({
 
   function updateExitNumber(event: ChangeEvent<HTMLInputElement>) {
     onChange({
-      exitNumber: event.target.value.replace(/\D/g, '').slice(0, 4),
-    })
-  }
-
-  function updateExitDistance(event: ChangeEvent<HTMLInputElement>) {
-    onChange({
-      exitDistance: event.target.value
-        .replace(/[^\d.]/g, '')
-        .replace(/(\..*)\./g, '$1')
-        .slice(0, 5),
+      exitNumber: cleanExitNumber(event.target.value),
     })
   }
 
@@ -823,6 +817,7 @@ export function SignSettings({
                 )}
               </div>
             </div>
+            <ExitDistanceField sign={sign} onChange={onChange} placeholder="2" toggle />
           </> : sign.template === 'urban-expressway-entrance-preview' ? <>
             <div className="space-y-1.5">
               <Label htmlFor="urban-road-name">道路名称</Label>
@@ -1016,6 +1011,7 @@ export function SignSettings({
                 )}
               </div>
             </div>
+            <ExitDistanceField sign={sign} onChange={onChange} placeholder="2" toggle />
           </> : sign.template === 'standard-exit-sign' ? <>
             <div className="space-y-1.5">
               <Label htmlFor="exit-number">出口编号</Label>
@@ -1023,9 +1019,8 @@ export function SignSettings({
                 id="exit-number"
                 value={sign.exitNumber}
                 onChange={updateExitNumber}
-                placeholder="50"
-                inputMode="numeric"
-                maxLength={4}
+                placeholder="50 或 133A-B"
+                maxLength={7}
                 className="h-9"
               />
             </div>
@@ -1323,17 +1318,17 @@ export function SignSettings({
               />
             </div>
             <div className="space-y-1.5">
-              <Label htmlFor="exit-distance">距离 km</Label>
+              <Label htmlFor="exit-number">出口编号</Label>
               <Input
-                id="exit-distance"
-                value={sign.exitDistance}
-                onChange={updateExitDistance}
-                placeholder="3"
-                inputMode="decimal"
-                maxLength={5}
+                id="exit-number"
+                value={sign.exitNumber}
+                onChange={updateExitNumber}
+                placeholder="360 或 133A-B"
+                maxLength={7}
                 className="h-9"
               />
             </div>
+            <ExitDistanceField sign={sign} onChange={onChange} placeholder="3" />
           </> : <>
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1.5">
@@ -1342,27 +1337,15 @@ export function SignSettings({
                   id="exit-number"
                   value={sign.exitNumber}
                   onChange={updateExitNumber}
-                  placeholder="360"
-                  inputMode="numeric"
-                  maxLength={4}
+                  placeholder="360 或 133A"
+                  maxLength={7}
                   className="h-9"
                 />
               </div>
-              {sign.template === 'road-fork-preview'
-                && <div className="space-y-1.5">
-                  <Label htmlFor="exit-distance">距离 km</Label>
-                  <Input
-                    id="exit-distance"
-                    value={sign.exitDistance}
-                    onChange={updateExitDistance}
-                    placeholder="2"
-                    inputMode="decimal"
-                    maxLength={5}
-                    className="h-9"
-                  />
-                </div>
-              }
             </div>
+            {sign.template === 'road-fork-preview' && <ExitDistanceField
+              sign={sign} onChange={onChange} placeholder="2"
+            />}
             <div className="grid grid-cols-[minmax(0,1fr)_4.5rem] gap-3">
               <div className="space-y-1.5">
                 <Label htmlFor="left-route">左侧高速编号</Label>
@@ -1459,4 +1442,60 @@ export function SignSettings({
       </div>
     </div>
   )
+}
+
+/** 旧出口模板的距离：数值（可带一位小数）+ 单位，可选“显示距离”开关（共用 entranceDistanceVisible）。 */
+function ExitDistanceField({
+  sign, onChange, placeholder, toggle = false,
+}: {
+  sign: Sign
+  onChange: (updates: Partial<Sign>) => void
+  placeholder: string
+  toggle?: boolean
+}) {
+  const visible = !toggle || sign.entranceDistanceVisible
+  return <div className="space-y-1.5">
+    <div className="flex items-center justify-between gap-2">
+      <Label htmlFor="exit-distance">距出口</Label>
+      {toggle && <Label className="flex items-center gap-1.5 text-xs text-muted-foreground">
+        <InlineSwitch
+          checked={sign.entranceDistanceVisible}
+          onCheckedChange={entranceDistanceVisible => onChange({
+            entranceDistanceVisible,
+          })}
+        />
+        显示距离
+      </Label>}
+    </div>
+    {visible && <div className="grid grid-cols-[minmax(0,1fr)_5rem] gap-2">
+      <Input
+        id="exit-distance"
+        value={sign.exitDistance.trim()}
+        onChange={event => onChange({
+          exitDistance: cleanExitDistance(event.target.value),
+        })}
+        placeholder={placeholder}
+        inputMode="decimal"
+        maxLength={4}
+        className="h-9"
+      />
+      <Select
+        value={sign.exitDistanceUnit}
+        onValueChange={(exitDistanceUnit: Sign['exitDistanceUnit']) => onChange({
+          exitDistanceUnit,
+        })}
+      >
+        <SelectTrigger aria-label="出口距离单位" className="h-9">
+          <SelectValue />
+        </SelectTrigger>
+        <SelectContent>
+          <SelectItem value="km">km</SelectItem>
+          <SelectItem value="m">m</SelectItem>
+        </SelectContent>
+      </Select>
+    </div>}
+    {visible && <p className="text-[11px] leading-snug text-muted-foreground">
+      国标常用 2 km、1 km、500 m；留空则不显示距离。
+    </p>}
+  </div>
 }

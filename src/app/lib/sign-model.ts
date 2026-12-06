@@ -10,6 +10,7 @@ import {
   cleanEntranceArrowDirection,
   cleanEntranceDistance,
   cleanExitDistance,
+  cleanExitDistanceUnit,
   cleanExitNumber,
   cleanExitText,
   cleanName,
@@ -226,6 +227,7 @@ export function normalizeSign(overrides: Partial<Sign> = {
     exitDistance: isEntrancePreview || isUrbanEntrancePreview
       ? cleanEntranceDistance(overrides.exitDistance ?? '500')
       : cleanExitDistance(overrides.exitDistance ?? (isDualExitPreview ? '3' : '2')),
+    exitDistanceUnit: cleanExitDistanceUnit(overrides.exitDistanceUnit),
     exitName: cleanExitText(
       overrides.exitName ?? defaultExitName,
       '',

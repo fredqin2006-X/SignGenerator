@@ -7,7 +7,7 @@ import {
   type GbFonts,
 } from '../../gb/kit'
 import {
-  cleanExitRoute, routeSignWidth,
+  cleanExitRoute, routeSignWidth, splitExitNumber,
 } from '../generator'
 import {
   RouteSignNode,
@@ -57,7 +57,9 @@ export function DirectionBox({
   </g>
 }
 
-// E.207：按 h=60 cm 换算，附着牌 235×100 cm，椭圆 130×80 cm。
+// E.207：按 h=60 cm 换算，附着牌 235×100 cm，椭圆 130×80 cm；
+// 两三位字母后缀（如 133A-B）用 300 cm 宽版、椭圆 195 cm；单个字母仍用短椭圆（图 270）。
+// 字母字高 30 cm，与数字底对齐。
 const CM = 1 / 60
 const EXIT_FRAME_SCALE = 30 * CM
 export const EXIT_PLAQUE_SPACE = 100 * CM + 0.05
@@ -65,14 +67,26 @@ export function ExitPlaque({
   number, right, fonts,
 }: { number: string; right: number; fonts: GbFonts }) {
   const colors = useSignColors()
+  const {
+    digits, suffix,
+  } = splitExitNumber(number)
   const height = 100 * CM
   const digitHeight = 50 * CM
-  const ovalWidth = Math.max(130 * CM, latinWidth(fonts.latin, number, digitHeight) + 30 * CM)
+  const suffixHeight = 30 * CM
+  const gap = suffix ? 3 * CM : 0
+  const digitWidth = latinWidth(fonts.latin, digits, digitHeight)
+  const suffixWidth = suffix ? latinWidth(fonts.latin, suffix, suffixHeight, {
+    reference: 'AB',
+  }) : 0
+  const contentWidth = digitWidth + gap + suffixWidth
+  const ovalWidth = Math.max((suffix.length > 1 ? 195 : 130) * CM, contentWidth + 30 * CM)
   const ovalLeft = 93 * CM
   const width = ovalLeft + ovalWidth + 12 * CM
   const x = right - width
   const center = x + ovalLeft + ovalWidth / 2
-  return <g aria-label={`出口 ${number}`}>
+  const start = center - contentWidth / 2
+  const bottom = (height + digitHeight) / 2
+  return <g aria-label={`出口 ${digits}${suffix}`}>
     <g transform={`translate(${x * U} 0) scale(${EXIT_FRAME_SCALE})`}>
       <Board width={width / EXIT_FRAME_SCALE} height={height / EXIT_FRAME_SCALE} />
     </g>
@@ -80,8 +94,10 @@ export function ExitPlaque({
       rx={ovalWidth * U / 2} ry={40 * CM * U} fill={colors.text} />
     <Han text="出口" x={x + 15 * CM} y={35 * CM} size={30 * CM} gap={8 * CM}
       font={fonts.han} />
-    <Latin text={number} x={center} y={(height - digitHeight) / 2} size={digitHeight}
-      anchor="middle" font={fonts.latin} fill={colors.plate} />
+    <Latin text={digits} x={start} y={bottom - digitHeight} size={digitHeight}
+      font={fonts.latin} fill={colors.plate} />
+    {suffix && <Latin text={suffix} x={start + digitWidth + gap} y={bottom - suffixHeight}
+      size={suffixHeight} reference="AB" font={fonts.latin} fill={colors.plate} />}
   </g>
 }
 

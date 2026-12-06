@@ -6,7 +6,7 @@ import {
   Board, Distance, GbArrow, GbSvg, Han, distanceWidth, hanWidth, useGbFonts,
 } from '../../gb/kit'
 import {
-  cleanExitDistance,
+  cleanExitDistance, cleanExitDistanceUnit,
 } from '../generator'
 import {
   CurvedBranch, EXIT_PLAQUE_SPACE, ExitPlaque, LegacyShield,
@@ -23,6 +23,7 @@ export function DualExitInterchangePreviewSign({
   const secondName = sign.exitDestination.trim() || '广州'
   const number = sign.exitNumber || '360'
   const distance = cleanExitDistance(sign.exitDistance || '3').trim()
+  const unit = cleanExitDistanceUnit(sign.exitDistanceUnit)
 
   // E.217：箭头盒宽 2.2h、高 5h，与编号牌间隔 0.3h。
   const y = EXIT_PLAQUE_SPACE
@@ -34,14 +35,14 @@ export function DualExitInterchangePreviewSign({
   const distanceCenter = shieldX + Math.max(first.width, second.width) / 2 + 0.9
   const width = Math.max(
     nameX + Math.max(2.2, hanWidth(firstName, 1, PLACE_GAP), hanWidth(secondName, 1, PLACE_GAP)),
-    distanceCenter + distanceWidth(fonts.latin, distance, 'km') / 2,
+    distanceCenter + distanceWidth(fonts.latin, distance, unit) / 2,
   ) + 0.6
   const arrowX = 1.1
   const arrowY = y + 0.6
   const bottom = arrowY + 5
 
   return <GbSvg width={width} height={height + y}
-    label={`${first.code} ${firstName} ${second.code} ${secondName} ${distance} km 双出口预告`}>
+    label={`${first.code} ${firstName} ${second.code} ${secondName} ${distance} ${unit} 双出口预告`}>
     <ExitPlaque number={number} right={width} fonts={fonts} />
     <Board y={y} width={width} height={height} />
     <GbArrow x={arrowX} y={arrowY} a={1} shaft={4} />
@@ -53,7 +54,7 @@ export function DualExitInterchangePreviewSign({
     <LegacyShield route={second} x={shieldX} y={secondShieldY} fonts={fonts} />
     <Han text={firstName} x={nameX} y={y + 1} gap={PLACE_GAP} font={fonts.han} />
     <Han text={secondName} x={nameX} y={y + 3.1} gap={PLACE_GAP} font={fonts.han} />
-    <Distance value={distance} unit="km" x={distanceCenter} anchor="middle"
+    <Distance value={distance} unit={unit} x={distanceCenter} anchor="middle"
       y={secondShieldY + SHIELD_HEIGHT + 0.4} font={fonts.latin} />
   </GbSvg>
 }

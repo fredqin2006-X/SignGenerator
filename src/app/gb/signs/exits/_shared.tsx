@@ -12,22 +12,31 @@ import type {
   FieldSpec,
 } from '../../types'
 
-// E.207：附牌 235×100 cm。主牌取 h=60 cm，附牌自己的字高为 30 cm。
+// E.207：附牌 235×100 cm（带两三位字母后缀时用 300 cm 宽版）。主牌取 h=60 cm，附牌自己的字高为 30 cm。
 const CM = 1 / 60
 const BADGE_WIDTH = 235 * CM
+const WIDE_BADGE_WIDTH = 300 * CM
 const BADGE_HEIGHT = 100 * CM
-const OVAL_CENTER = 160 * CM
+const OVAL_LEFT = 95 * CM
 
 // 正文图中附牌与主牌分开，间隙约 0.1h（推定）。
 export const BOARD_TOP = BADGE_HEIGHT + 0.1
 export const CONTENT_EDGE = FRAME_INSET + 0.4
 export const NAME_GAP = 0.2
 
+/** 单个字母仍用 235 cm 版（图 270），“A-B”这类较长后缀用 300 cm 宽版（E.207）。 */
+export function exitBadgeWidth(suffix = '') {
+  return suffix.length > 1 ? WIDE_BADGE_WIDTH : BADGE_WIDTH
+}
+
 export function ExitBadge({
   width, number, left = false, suffix = '', fonts,
 }: { width: number; number: number; left?: boolean; suffix?: string; fonts: GbFonts }) {
   const colors = useSignColors()
   const digits = String(number)
+  const badgeWidth = exitBadgeWidth(suffix)
+  const ovalWidth = (badgeWidth === BADGE_WIDTH ? 130 : 195) * CM
+  const ovalCenter = OVAL_LEFT + ovalWidth / 2
   const digitHeight = 50 * CM
   const suffixHeight = 30 * CM
   const gap = suffix ? 3 * CM : 0
@@ -36,18 +45,18 @@ export function ExitBadge({
     reference: 'AB',
   })
   // 图 270 的单字母仍在短椭圆内，数字与字母按 E.207 底对齐并一起缩放。
-  const scale = Math.min(1, 100 * CM / numberWidth)
-  const numberX = OVAL_CENTER - numberWidth * scale / 2
+  const scale = Math.min(1, (ovalWidth - 30 * CM) / numberWidth)
+  const numberX = ovalCenter - numberWidth * scale / 2
   const bottom = (BADGE_HEIGHT + digitHeight * scale) / 2
   const labelX = 49 * CM
-  const x = left ? 0 : width - BADGE_WIDTH
+  const x = left ? 0 : width - badgeWidth
   return <g transform={`translate(${x * U} 0)`} aria-label={`${left ? '左' : ''}出口 ${digits}${suffix}`}>
     <g transform="scale(0.5)">
-      <Board width={BADGE_WIDTH * 2} height={BADGE_HEIGHT * 2} />
+      <Board width={badgeWidth * 2} height={BADGE_HEIGHT * 2} />
     </g>
     <ellipse
-      cx={OVAL_CENTER * U} cy={BADGE_HEIGHT * U / 2}
-      rx={65 * CM * U} ry={40 * CM * U} fill={colors.text}
+      cx={ovalCenter * U} cy={BADGE_HEIGHT * U / 2}
+      rx={ovalWidth * U / 2} ry={40 * CM * U} fill={colors.text}
     />
     {left && <Han text="左" x={labelX} y={15 * CM} size={30 * CM} anchor="middle" font={fonts.han} />}
     <Han
@@ -93,6 +102,11 @@ export function PlaceRow({
 
 export const exitNumberField: FieldSpec = {
   type: 'number', key: 'number', label: '出口编号', min: 0, max: 9999, step: 1,
+}
+
+export const exitSuffixField: FieldSpec = {
+  type: 'text', key: 'suffix', label: '编号字母', max: 3, allow: 'A-Z\\-', allowEmpty: true, uppercase: true,
+  placeholder: 'A 或 A-B', help: '同一互通有多个出口时加字母，如 133A、133A-B（E.207）。',
 }
 
 export const exitSideField: FieldSpec = {

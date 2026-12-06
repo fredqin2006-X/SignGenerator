@@ -171,6 +171,8 @@ export interface Sign {
   name: string
   exitNumber: string
   exitDistance: string
+  /** 出口距离单位（旧模板：道路分岔、双出口、无编号快速路出口、普通道路出口）。 */
+  exitDistanceUnit: 'km' | 'm'
   exitName: string
   exitDestination: string
   leftRoute: string

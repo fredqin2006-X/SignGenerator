@@ -68,6 +68,9 @@ export function Inspector({
           {spec.gb.drawing && <span>· 制作图例 {spec.gb.drawing}</span>}
         </> : <span>{entry?.approximate ? `参照 ${entry.gb}` : entry?.gb}</span>}
       </p>}
+      {entry?.mergedInto && <p className="mt-2 rounded-md bg-muted px-2.5 py-1.5 text-[11px] leading-snug text-muted-foreground">
+        这个模板已并入“{catalogEntry(entry.mergedInto)?.label}”。已有的标志可以继续编辑；新建请在模板库里选新模板。
+      </p>}
     </header>
     <div className="min-h-0 flex-1 overflow-y-auto px-4 py-4">
       <Panel

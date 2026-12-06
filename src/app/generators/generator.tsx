@@ -282,12 +282,16 @@ export function cleanExitText(value: string, fallback: string, limit: number) {
   return text || fallback
 }
 
+/** 出口距离：最多 4 位，可带一位小数（如 2、1.5、500），单位另存在 exitDistanceUnit。留空时为 ' '，表示不显示。 */
 export const cleanExitDistance = (value: string) =>
-
   String(value || '')
     .replace(/[^\d.]/g, '')
+    .replace(/^\.+/, '')
     .replace(/(\..*)\./g, '$1')
-    .slice(0, 1) || ' '
+    .replace(/(\.\d).*/, '$1')
+    .slice(0, 4) || ' '
+
+export const cleanExitDistanceUnit = (value: unknown): 'km' | 'm' => value === 'm' ? 'm' : 'km'
 
 export const cleanEntranceDistance = (value: string) =>
 
@@ -338,10 +342,27 @@ export {
 
 export const cleanName = cleanExpresswayName
 
-export const cleanExitNumber = (value: string) =>
-  String(value || '')
-    .replace(/\D/g, '')
-    .slice(0, 4)
+/**
+ * 出口编号：1–4 位数字，可跟最多 3 位字母后缀（E.207 的 300 cm 宽版，如 133A、133A-B）。
+ * 输入过程中允许末尾暂留连字符。
+ */
+export const cleanExitNumber = (value: string) => {
+  const text = String(value || '').toUpperCase().replace(/[^0-9A-Z-]/g, '')
+  const digits = (/^\d+/.exec(text)?.[0] ?? '').slice(0, 4)
+  if (!digits) {return ''}
+  const suffix = text.slice(/^\d+/.exec(text)?.[0].length ?? 0)
+    .replace(/[^A-Z-]/g, '').replace(/-{2,}/g, '-').replace(/^-/, '').slice(0, 3)
+  return digits + suffix
+}
+
+/** 拆成数字和字母后缀，后缀末尾的连字符不画。 */
+export function splitExitNumber(value: string) {
+  const clean = cleanExitNumber(value)
+  const digits = /^\d*/.exec(clean)?.[0] ?? ''
+  return {
+    digits, suffix: clean.slice(digits.length).replace(/-$/, ''),
+  }
+}
 
 export const cleanRoute = (value: string, fallback: string) =>
 

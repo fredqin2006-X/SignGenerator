@@ -7,7 +7,7 @@ import {
   distanceWidth, hanWidth, useGbFonts,
 } from '../../gb/kit'
 import {
-  cleanDirection, cleanExitDistance,
+  cleanDirection, cleanExitDistance, cleanExitDistanceUnit,
 } from '../generator'
 import {
   useSignColors,
@@ -46,6 +46,7 @@ export function RoadForkPreviewSign({
   const rightName = sign.exitDestination.trim()
   const number = sign.exitNumber || '360'
   const distance = cleanExitDistance(sign.exitDistance).trim()
+  const unit = cleanExitDistanceUnit(sign.exitDistanceUnit)
 
   // E.216：总宽以印刷的 16.3h 为准，横链换算为约 16.27h。
   // 左右列独立扩宽，保持中央 2h 分岔箭头框和两侧底部箭头尺寸。
@@ -53,7 +54,7 @@ export function RoadForkPreviewSign({
     hanWidth(leftName, 1, PLACE_GAP) - 2.2)
   const rightGrow = Math.max(0, right.width - TWO_DIGIT_SHIELD,
     hanWidth(rightName, 1, PLACE_GAP) - 2.2,
-    distanceWidth(fonts.latin, distance, 'km') - 1.8)
+    distanceWidth(fonts.latin, distance, unit) - 1.8)
   const width = 16.3 + leftGrow + rightGrow
   const middle = 8.15 + leftGrow
   const leftShieldX = middle - 2.4 - left.width
@@ -66,7 +67,7 @@ export function RoadForkPreviewSign({
   const forkY = bottom - 2.6
 
   return <GbSvg width={width} height={height + y}
-    label={`${leftName} ${rightName} 出口 ${number} ${distance} km 道路分岔预告`}>
+    label={`${leftName} ${rightName} 出口 ${number} ${distance} ${unit} 道路分岔预告`}>
     <ExitPlaque number={number} right={width} fonts={fonts} />
     <Board y={y} width={width} height={height} />
     <Divider x1={middle} x2={middle} y1={y + FRAME_INSET} y2={shieldY + SHIELD_HEIGHT} />
@@ -80,7 +81,7 @@ export function RoadForkPreviewSign({
     <Han text={rightName} x={middle + 2.6} y={nameY} gap={PLACE_GAP} font={fonts.han} />
     <ForkArrow x={middle} y={forkY} />
     <ExitTurn x={1.25} bottom={bottom} left />
-    <Distance value={distance} unit="km" x={middle + 2.7} y={bottom - 1} font={fonts.latin} />
+    <Distance value={distance} unit={unit} x={middle + 2.7} y={bottom - 1} font={fonts.latin} />
     <ExitTurn x={width - 1.4} bottom={bottom} yellow />
   </GbSvg>
 }

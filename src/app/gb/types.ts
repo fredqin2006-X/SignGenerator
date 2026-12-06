@@ -39,6 +39,8 @@ export interface TextField extends FieldBase {
   allow?: string
   /** 允许留空；否则空值回退到默认值。 */
   allowEmpty?: boolean
+  /** 先转成大写再过滤（编号字母等）。 */
+  uppercase?: boolean
 }
 
 export interface NumberField extends FieldBase {
