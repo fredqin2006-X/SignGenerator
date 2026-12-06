@@ -1,0 +1,174 @@
+{
+  "code": "路23",
+  "name": "超限检测站",
+  "clause": "8.5.10",
+  "usage": {
+    "id": "L23-013",
+    "type": "usage",
+    "page": 117,
+    "printed_page": 105,
+    "sign_code": "路23",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "路23 超限检测站标志版面基本固定：蓝底上半部为圆表盘与货车的检测图形，下半部为一排字格、一个距离长条框和指向右上的斜箭头，没有地名、道路编号、可变化的箭头方向等模板可编辑内容；现有模板都以可编辑的文字、编号或方向组合为核心，不适合套用。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L23-001",
+      "type": "clause",
+      "page": 117,
+      "printed_page": 105,
+      "clause": "8.5.10",
+      "title": "超限检测站标志（路 23）",
+      "quote": "用以预告和指引超限检测站。图 236a)设在距超限检测站 500 m 处；图 236b)设在超限检测站入口处。",
+      "level": "信息",
+      "topics": [
+        "placement",
+        "info"
+      ],
+      "signs": [
+        "路23"
+      ],
+      "refs": [
+        "图236"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L23",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L23-002",
+      "type": "figure",
+      "page": 117,
+      "printed_page": 105,
+      "number": "图236",
+      "sub": "a",
+      "caption": "超限检测站（路 23）",
+      "signs": [
+        "路23"
+      ],
+      "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部蓝色区域内左侧为一个带指针的圆表盘图形、右侧为一辆侧视货车图形，置于一个白色矩形框内；其下一条白色水平分隔线。下部第一行为一排五个白色汉字字格（写“超限检测站”）；最下一行左侧为一个白色长条框（写“500 m”）和一个小方框，右侧为一个指向右上的白色空心斜箭头。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L23",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L23-003",
+      "type": "figure",
+      "page": 117,
+      "printed_page": 105,
+      "number": "图236",
+      "sub": "b",
+      "caption": "超限检测站（路 23）",
+      "signs": [
+        "路23"
+      ],
+      "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部与 a) 相同：左侧一个带指针的圆表盘图形、右侧一辆侧视货车图形，置于白色矩形框内；其下一条白色水平分隔线。下部第一行为一排五个白色汉字字格（写“超限检测站”）；最下一行只有一个指向右上的白色空心斜箭头，没有距离文字。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L23",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L23-011",
+      "type": "drawing",
+      "page": 287,
+      "printed_page": 275,
+      "figure": "E.187",
+      "sub": "a",
+      "caption": "对应路 23 的制作图例",
+      "sign_codes": [
+        "路23"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "7.4h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.74h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.74h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "上半部为一个白色矩形框，框内左侧是带指针的圆表盘图形、右侧是一辆侧视货车图形（超限检测示意）",
+        "中部一条水平分隔线，其下为一排五个并排的白色字格",
+        "下部左侧为一个白色长条框和一个小方框，右侧为一个指向右上的空心斜箭头"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 7.4h，已写入 outline.height；没有横向总长标注。右下方的 0.74h 是网格间距，单独一段尺寸线，不属于 h 尺寸链。",
+      "task": "L23",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L23-012",
+      "type": "drawing",
+      "page": 288,
+      "printed_page": 276,
+      "figure": "E.187",
+      "sub": "b",
+      "caption": "对应路 23 的制作图例（续）",
+      "sign_codes": [
+        "路23",
+        "路24"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "7.4h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.74h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.74h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "上半部为一个白色矩形框，框内左侧是带指针的圆表盘图形、右侧是一辆侧视货车图形（超限检测示意）",
+        "中部一条水平分隔线，其下为一排五个并排的白色字格",
+        "下部中央为一个指向右上的空心斜箭头（本分图无距离长条框）"
+      ],
+      "colors": null,
+      "confidence": "medium",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null",
+        "图题印作“对应路 23 的制作图例（续）”，任务说明把本页 E.187 b 归给路24，故 sign_codes 同时列入路23、路24"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 7.4h；右下方 0.74h 为网格间距，单独一段尺寸线。本页下半部 E.188 对应路25，属其他任务，未抽取。",
+      "task": "L23",
+      "task_kind": "sign"
+    }
+  ]
+}

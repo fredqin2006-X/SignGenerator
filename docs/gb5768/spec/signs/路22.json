@@ -1,0 +1,136 @@
+{
+  "code": "路22",
+  "name": "应急避难设施(场所)",
+  "clause": "8.5.9",
+  "usage": {
+    "id": "L22-005",
+    "type": "usage",
+    "page": 116,
+    "printed_page": 104,
+    "sign_code": "路22",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "路22 是纯图形式标志，固定为奔跑人形图形（应急避难场所），没有文字、地名、编号牌或方位框等可编辑元素；附加的“100 m + 向左箭头”属于另设的辅助标志。现有模板均为路名、路口、地点距离、出口类，不适用。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L22",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L22-001",
+      "type": "clause",
+      "page": 116,
+      "printed_page": 104,
+      "clause": "8.5.9",
+      "title": "应急避难设施（场所）标志（路 22）",
+      "quote": "用以指引应急避难设施的位置，见图 234。配合辅助标志示例见图 235。",
+      "level": "信息",
+      "topics": [
+        "info"
+      ],
+      "signs": [
+        "路22"
+      ],
+      "refs": [
+        "图234",
+        "图235"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "本页仅此一句正文，全条在此结束；本页其余内容（图231、8.5.8、图232、图233）属其他标志，未抽。",
+      "task": "L22",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L22-002",
+      "type": "figure",
+      "page": 117,
+      "printed_page": 105,
+      "number": "图234",
+      "sub": null,
+      "caption": "应急避难设施（场所）（路 22）",
+      "signs": [
+        "路22"
+      ],
+      "description": "蓝底白色圆角正方形标志，外有白色衬边和白色内边框；白色图形符号为一名奔跑的人，圆头，左臂向左平伸、右臂下弯，左腿向左下斜伸、右腿屈膝向右，版面右下角有一块白色三角缺口。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L22",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L22-003",
+      "type": "figure",
+      "page": 117,
+      "printed_page": 105,
+      "number": "图235",
+      "sub": null,
+      "caption": "应急避难设施（场所）标志加辅助标志示例",
+      "signs": [
+        "路22"
+      ],
+      "description": "上方为图234 应急避难设施（场所）标志（蓝底白色圆角方形，白色奔跑人形，右下角白色三角缺口）；其下配一块白底黑框圆角矩形辅助标志，上方写“100 m”，下方为一个粗黑色向左箭头，表示应急避难设施在左侧 100 m 处。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L22",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L22-004",
+      "type": "drawing",
+      "page": 287,
+      "printed_page": 275,
+      "figure": "E.186",
+      "sub": null,
+      "caption": "对应路 22 的制作图例",
+      "sign_codes": [
+        "路22"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "80",
+        "(60)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "80, (60)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "80, (60)",
+          "where": "版面左侧竖直尺寸线，跨整个方格网，文字竖排"
+        },
+        {
+          "label": "方格边长",
+          "value": "4, (3)",
+          "where": "版面右下角水平尺寸线，跨一个方格，两端相向箭头"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形方格网，网格间距 4, (3) cm，总高 80, (60) cm",
+        "三层同心圆角方框：外层圆角方框、内层白色边框、最内标志版面边界，四角圆角未标注半径",
+        "版面中央为白色奔跑人形图形符号：圆头，左臂向左平伸、右臂下弯，左腿向左下斜伸、右腿屈膝向右",
+        "版面右下角有一块白色三角形缺口",
+        "图上无文字、无箭头、无编号牌、无方位框、无分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面右上注明“单位为厘米”。左侧与右下两处尺寸线各只有一个线段（两个相向箭头），故记入 dims；左侧标注给出总高 80, (60)，图上没有横向总长标注，故 outline.width 留空。页面下方 E.187 属路23，未抽。",
+      "task": "L22",
+      "task_kind": "sign"
+    }
+  ]
+}

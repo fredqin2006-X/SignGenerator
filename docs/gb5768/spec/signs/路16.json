@@ -1,0 +1,141 @@
+{
+  "code": "路16",
+  "name": "人行天桥",
+  "clause": "8.5.4",
+  "usage": {
+    "id": "L16-005",
+    "type": "usage",
+    "page": 113,
+    "printed_page": 101,
+    "sign_code": "路16",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "路16 是纯图形式的人行天桥标志：固定为行人沿楼梯上行与带栏杆天桥的图形，没有文字、编号牌、箭头或方位框等可编辑元素；现有模板均为路名、路口、地点距离、出口类，不适用。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L16",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L16-001",
+      "type": "clause",
+      "page": 113,
+      "printed_page": 101,
+      "clause": "8.5.4",
+      "title": "人行天桥标志和人行地下通道标志（路 16、路 17）",
+      "quote": "用以指引行人通往天桥或地下通道入口的位置，见图 224 和图 225。设在天桥或地下通道入口附近，并可设辅助标志指示其入口方向或距离。示例见图 226。",
+      "level": "可",
+      "topics": [
+        "placement",
+        "info"
+      ],
+      "signs": [
+        "路16",
+        "路17"
+      ],
+      "refs": [
+        "图224",
+        "图225",
+        "图226"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "条款标题同时含路 16 和路 17，照录全文；本任务只取路16相关内容。",
+      "task": "L16",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L16-002",
+      "type": "figure",
+      "page": 114,
+      "printed_page": 102,
+      "number": "图224",
+      "sub": null,
+      "caption": "人行天桥（路 16）",
+      "signs": [
+        "路16"
+      ],
+      "description": "蓝色圆角正方形标志，白色衬边和白色内边框；图案为一名行人沿楼梯上行，右上方是带立柱栏杆的人行天桥，楼梯与桥面以白色斜向条带勾边。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L16",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L16-003",
+      "type": "figure",
+      "page": 114,
+      "printed_page": 102,
+      "number": "图226",
+      "sub": "a",
+      "caption": "人行天桥标志和人行地下通道标志加辅助标志示例",
+      "signs": [
+        "路16"
+      ],
+      "description": "图 a) 左侧为图224 人行天桥标志（蓝底白色圆角方形，行人沿楼梯上行、右上为栏杆天桥），其下方配一块白底黑框的辅助标志，中间为一个指向右的粗黑箭头，表示天桥入口在右侧。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L16",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L16-004",
+      "type": "drawing",
+      "page": 284,
+      "printed_page": 272,
+      "figure": "E.180",
+      "sub": null,
+      "caption": "对应路 16 的制作图例",
+      "sign_codes": [
+        "路16"
+      ],
+      "unit": "cm",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "40",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "left",
+          "total": "40",
+          "values": [
+            "40"
+          ],
+          "note": "左侧唯一一条竖向尺寸线，单段标注 40（厘米），自网格上缘至下缘。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "2"
+          ],
+          "note": "图右下单独一段尺寸线，标注一个网格的宽为 2（厘米）。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "方格网底，右上方注明“单位为厘米”，网格每格宽 2 cm，总高 40 cm",
+        "版面试三层同心圆角方框：最外层圆角方形、内层白框、最内圆角方形",
+        "左侧为行人图形：圆头、躯干、两腿作上楼梯姿态",
+        "右侧为楼梯与带立柱栏杆的天桥，楼梯自左下向右上，桥面在右上方水平延伸"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图上只有左侧竖向总长 40 和右下方单格宽 2 两个尺寸标注，无横向总长标注，故 outline.width 留空。页面下方 E.181 属路17，未抽。",
+      "task": "L16",
+      "task_kind": "sign"
+    }
+  ]
+}

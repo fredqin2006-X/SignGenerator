@@ -1,0 +1,211 @@
+{
+  "code": "路63",
+  "name": "无编号的高速公路或城市快速路里程牌",
+  "clause": "9.4.5",
+  "usage": {
+    "id": "L63-006",
+    "type": "usage",
+    "page": 142,
+    "printed_page": 130,
+    "sign_code": "路63",
+    "fit": "new",
+    "template": null,
+    "proposed_workspace": "新工作区",
+    "reason": "路63 为无编号高速公路或城市快速路里程牌：绿底削角矩形版面，上部大号里程数字、下部道路名称，制作图例 E.230 给出了明确的厘米尺寸规则。现有 urban-expressway-road-name 只能画路名文字，expressway 画编号牌，均缺少“里程数字＋路名”的上下分区和削角外廓；宜新增工作区做模板。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L63",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L62-001",
+      "type": "clause",
+      "page": 142,
+      "printed_page": 130,
+      "clause": "9.4.5",
+      "title": "里程牌（路 62、路 63）和百米牌（路 64）",
+      "quote": "里程牌（路 62、路 63）和百米牌（路 64）",
+      "level": "信息",
+      "topics": [
+        "info"
+      ],
+      "signs": [
+        "路62",
+        "路63",
+        "路64"
+      ],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L62",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L62-002",
+      "type": "clause",
+      "page": 142,
+      "printed_page": 130,
+      "clause": "9.4.5.1",
+      "title": "里程牌",
+      "quote": "用以指示高速公路或城市快速路的里程、公路编号或名称，形状如图 285 所示，尺寸一般为 70 cm×48 cm，绿底白字。一般以单柱式设置于高速公路两侧或中央分隔带内。无编号的高速公路或城市快速路的里程牌见图 286。",
+      "level": "信息",
+      "topics": [
+        "size",
+        "shape",
+        "color",
+        "placement"
+      ],
+      "signs": [
+        "路62",
+        "路63"
+      ],
+      "refs": [
+        "图285",
+        "图286"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L62",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L62-004",
+      "type": "clause",
+      "page": 143,
+      "printed_page": 131,
+      "clause": "9.4.5.2",
+      "title": "百米牌",
+      "quote": "设在高速公路或城市快速路两侧各里程牌之间，每隔 100 m 设一块。见图 287，圆形，直径一般为 10 cm～15 cm，绿底白字，百米数字字高 5 cm～7.5 cm，公里数字字高 1.8 cm～2.5 cm。百米牌宜附设于两侧的柱式轮廓标上，也可附设在护栏等设施上。",
+      "level": "宜",
+      "topics": [
+        "size",
+        "color",
+        "char-height",
+        "placement"
+      ],
+      "signs": [
+        "路64"
+      ],
+      "refs": [
+        "图287"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L62",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L63-003",
+      "type": "figure",
+      "page": 143,
+      "printed_page": 131,
+      "number": "图286",
+      "sub": null,
+      "caption": "无编号的高速公路或城市快速路里程牌（路63）",
+      "signs": [
+        "路63"
+      ],
+      "description": "绿底白字、下部两角削角的矩形标志，外围有白色双线边框。上部为大号里程数字“110”，下部为道路名称“水官高速”。标志由一根黑色单柱式立柱支撑，柱底画有斜线填充的地面。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L63",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L63-005",
+      "type": "drawing",
+      "page": 326,
+      "printed_page": 314,
+      "figure": "E.230",
+      "sub": null,
+      "caption": "对应路63的制作图例",
+      "sign_codes": [
+        "路63"
+      ],
+      "unit": "cm",
+      "size_variants": null,
+      "outline": {
+        "shape": "other",
+        "width": "70",
+        "height": null,
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "70",
+          "values": [
+            "2",
+            "2",
+            "4",
+            "54",
+            "4",
+            "2",
+            "2"
+          ],
+          "note": "最外侧横线总长 70 cm；其下一排分段尺寸线从左到右：衬边 2、白边框 2、边距 4、中间大格 54、边距 4、白边框 2、衬边 2。两端第二个 2 太窄，标注写在尺寸线下方并用箭头指入。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": [
+            "2",
+            "2",
+            "5",
+            "18",
+            "5",
+            "8",
+            "4",
+            "2",
+            "2"
+          ],
+          "note": "从上到下：衬边 2、白边框 2、5、18、5、8、4、白边框 2、衬边 2。两端第二个 2 标注写在尺寸线外侧并用箭头指入；这条链没有印总长。"
+        },
+        {
+          "side": "right",
+          "total": null,
+          "values": [
+            "32",
+            "16"
+          ],
+          "note": "右侧一条竖向尺寸线只有两段：上段 32、下段 16，两端无衬边标注，也没有印总长。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "8",
+            "0.8",
+            "8",
+            "0.8",
+            "8",
+            "0.8",
+            "8"
+          ],
+          "note": "四个小方格各宽 8，相邻方格之间 0.8 的细段标在线的下方并用箭头指入；共 7 段，没有总长标注。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，下部两个角削去（上部两角为直角），白色双线边框与衬边，圆角未标注",
+        "版面上部为一个大的横向空白长方形字格区，图中未印里程数字",
+        "版面下部为四个并排的小方格，方格之间各留 0.8 cm 间隙",
+        "图中无方位框、无箭头、无分隔线，未印具体道路名称"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "版面高度未印总长标注，outline.height 写 null"
+      ],
+      "notes": "左侧竖向链各段之和与右侧 32+16 相同，均为 48 cm，但图上没有印出总长 48；上下各段之和分别为 70 cm 与 34.4 cm，均未改动原图标注。页右上方“单位为厘米”管本图，图 E.231（路64）不属本任务。",
+      "task": "L63",
+      "task_kind": "sign"
+    }
+  ]
+}

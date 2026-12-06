@@ -1,0 +1,4670 @@
+[
+  {
+    "id": "T02-014",
+    "type": "figure",
+    "page": 18,
+    "printed_page": 6,
+    "number": "图1",
+    "sub": null,
+    "caption": "禁令标志和指示标志尺寸代号",
+    "signs": [],
+    "description": "六个分图 a）～f）：a）八角形标志，标注白边宽度 d 和标志外径 D；b）倒三角形标志，标注边长 A、红边圆角半径 R、红边宽度 a、衬边宽度 c；c）圆形禁令标志带斜杠，标注标志外径 D、红边宽度 a、红杠宽度 b、衬边宽度 c 和 45°斜杠角度，右上注“单位为厘米”；d）正方形标志，标注边长 A 和衬边宽度 c；e）竖长方形标志带斜杠及两个方框，标注宽 C、高 B、衬边宽度 c、黑边宽度 e；f）横长方形标志，标注长 B、宽 C、衬边宽度 c。",
+    "dims": [
+      {
+        "label": "a）白边宽度",
+        "value": "d",
+        "where": "分图 a）"
+      },
+      {
+        "label": "a）标志外径",
+        "value": "D",
+        "where": "分图 a）"
+      },
+      {
+        "label": "b）边长",
+        "value": "A",
+        "where": "分图 b）"
+      },
+      {
+        "label": "b）红边圆角半径",
+        "value": "R",
+        "where": "分图 b）"
+      },
+      {
+        "label": "b）红边宽度",
+        "value": "a",
+        "where": "分图 b）"
+      },
+      {
+        "label": "b）衬边宽度",
+        "value": "c",
+        "where": "分图 b）"
+      },
+      {
+        "label": "c）标志外径",
+        "value": "D",
+        "where": "分图 c）"
+      },
+      {
+        "label": "c）红边宽度",
+        "value": "a",
+        "where": "分图 c）"
+      },
+      {
+        "label": "c）红杠宽度",
+        "value": "b",
+        "where": "分图 c）"
+      },
+      {
+        "label": "c）衬边宽度",
+        "value": "c",
+        "where": "分图 c）"
+      },
+      {
+        "label": "c）斜杠角度",
+        "value": "45°",
+        "where": "分图 c）"
+      },
+      {
+        "label": "d）边长",
+        "value": "A",
+        "where": "分图 d）"
+      },
+      {
+        "label": "d）衬边宽度",
+        "value": "c",
+        "where": "分图 d）"
+      },
+      {
+        "label": "e）宽",
+        "value": "C",
+        "where": "分图 e）"
+      },
+      {
+        "label": "e）高",
+        "value": "B",
+        "where": "分图 e）"
+      },
+      {
+        "label": "e）衬边宽度",
+        "value": "c",
+        "where": "分图 e）"
+      },
+      {
+        "label": "e）黑边宽度",
+        "value": "e",
+        "where": "分图 e）"
+      },
+      {
+        "label": "f）长",
+        "value": "B",
+        "where": "分图 f）"
+      },
+      {
+        "label": "f）宽",
+        "value": "C",
+        "where": "分图 f）"
+      },
+      {
+        "label": "f）衬边宽度",
+        "value": "c",
+        "where": "分图 f）"
+      },
+      {
+        "label": "单位说明",
+        "value": "单位为厘米",
+        "where": "分图 c）右上方"
+      }
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-003",
+    "type": "figure",
+    "page": 179,
+    "printed_page": 167,
+    "number": "图C.1",
+    "sub": "a",
+    "caption": "设置于国家高速公路起点处编号标志",
+    "signs": [],
+    "description": "国家高速公路命名编号标志示例，红色“国家高速”标题区，下方为绿色底的G2及“京沪高速”字样。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-004",
+    "type": "figure",
+    "page": 179,
+    "printed_page": 167,
+    "number": "图C.1",
+    "sub": "b",
+    "caption": "设置于国家高速公路起点处编号标志",
+    "signs": [],
+    "description": "国家高速公路命名编号标志示例，红色“国家高速”标题区，下方为绿色底的G3及“京台高速”字样。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-017",
+    "type": "figure",
+    "page": 19,
+    "printed_page": 7,
+    "number": "图2",
+    "sub": null,
+    "caption": "警告标志尺寸代号",
+    "signs": [],
+    "description": "等边三角形警告标志，黑色三角形内有一圈白衬边和一圈黑边；下方标注边长 A，左侧标注黑边宽度 B，顶角标注黑边圆角半径 R，右侧标注衬边宽度 c。",
+    "dims": [
+      {
+        "label": "边长",
+        "value": "A",
+        "where": "三角形下边外侧"
+      },
+      {
+        "label": "黑边宽度",
+        "value": "B",
+        "where": "三角形左侧"
+      },
+      {
+        "label": "黑边圆角半径",
+        "value": "R",
+        "where": "顶角"
+      },
+      {
+        "label": "衬边宽度",
+        "value": "c",
+        "where": "三角形右侧"
+      }
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-005",
+    "type": "figure",
+    "page": 179,
+    "printed_page": 167,
+    "number": "图C.2",
+    "sub": "a",
+    "caption": "编号标志和起点标志并设示例",
+    "signs": [],
+    "description": "左侧为国家高速公路命名编号标志，显示G3和京台高速，右侧并列设置绿色底的高速公路起点图形标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-006",
+    "type": "figure",
+    "page": 179,
+    "printed_page": 167,
+    "number": "图C.2",
+    "sub": "b",
+    "caption": "编号标志和起点标志并设示例",
+    "signs": [],
+    "description": "高速公路起点图形标志，绿色底白色高速公路图形。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-022",
+    "type": "figure",
+    "page": 20,
+    "printed_page": 8,
+    "number": "图3",
+    "sub": null,
+    "caption": "指路标志、旅游指引标志、告示标志和辅助标志边框和衬边尺寸",
+    "signs": [],
+    "description": "矩形标志版面，双层圆角边框，框内横向排列四个等大的空白方格；左上角有两段 ≤0.1h 标注指向衬边与白边框，右上角内圆角标 R=0.2h，右下角由内到外分别标 R=0.3h、R=0.4h，右侧竖向标注 h；图下注“标志序号说明：h——汉字字高”。",
+    "dims": [
+      {
+        "label": "衬边宽度",
+        "value": "≤0.1h",
+        "where": "左上方外侧标注"
+      },
+      {
+        "label": "衬边宽度",
+        "value": "≤0.1h",
+        "where": "左上方内侧标注"
+      },
+      {
+        "label": "内圆角半径",
+        "value": "R=0.2h",
+        "where": "右上角"
+      },
+      {
+        "label": "圆角半径",
+        "value": "R=0.3h",
+        "where": "右下角中间层"
+      },
+      {
+        "label": "圆角半径",
+        "value": "R=0.4h",
+        "where": "右下角外层"
+      },
+      {
+        "label": "字高",
+        "value": "h",
+        "where": "右侧竖向标注"
+      },
+      {
+        "label": "标志序号说明",
+        "value": "h——汉字字高",
+        "where": "图下方"
+      }
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-008",
+    "type": "figure",
+    "page": 180,
+    "printed_page": 168,
+    "number": "图C.3",
+    "sub": "a",
+    "caption": "单独设置时示例",
+    "signs": [],
+    "description": "绿色底国家高速公路编号标志，显示G3和京台高速。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-009",
+    "type": "figure",
+    "page": 180,
+    "printed_page": 168,
+    "number": "图C.3",
+    "sub": "b",
+    "caption": "单独设置时示例",
+    "signs": [],
+    "description": "绿色底国家高速公路编号标志，显示G15和沈海高速。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-010",
+    "type": "figure",
+    "page": 180,
+    "printed_page": 168,
+    "number": "图C.3",
+    "sub": "c",
+    "caption": "单独设置时示例",
+    "signs": [],
+    "description": "绿色底国家高速公路编号标志，显示G92和杭州湾环线高速。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-011",
+    "type": "figure",
+    "page": 180,
+    "printed_page": 168,
+    "number": "图C.3",
+    "sub": "d",
+    "caption": "单独设置时示例",
+    "signs": [],
+    "description": "绿色底国家高速公路编号标志，显示G4001和合肥绕城高速。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-012",
+    "type": "figure",
+    "page": 180,
+    "printed_page": 168,
+    "number": "图C.3",
+    "sub": "e",
+    "caption": "单独设置时示例",
+    "signs": [],
+    "description": "绿色底国家高速公路编号标志，显示G5011和芜合高速。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-013",
+    "type": "figure",
+    "page": 180,
+    "printed_page": 168,
+    "number": "图C.3",
+    "sub": "f",
+    "caption": "单独设置时示例",
+    "signs": [],
+    "description": "绿色底国家高速公路编号标志，显示G1522和常台高速。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-015",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.4",
+    "sub": "a",
+    "caption": "用于指路标志示例",
+    "signs": [],
+    "description": "灰色示意背景上并列展示G3国家高速编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-016",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.4",
+    "sub": "b",
+    "caption": "用于指路标志示例",
+    "signs": [],
+    "description": "灰色示意背景上并列展示G15国家高速编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-017",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.4",
+    "sub": "c",
+    "caption": "用于指路标志示例",
+    "signs": [],
+    "description": "灰色示意背景上并列展示G40国家高速编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-018",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.4",
+    "sub": "d",
+    "caption": "用于指路标志示例",
+    "signs": [],
+    "description": "灰色示意背景上并列展示G92国家高速编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-019",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.4",
+    "sub": "e",
+    "caption": "用于指路标志示例",
+    "signs": [],
+    "description": "灰色示意背景上并列展示G4001国家高速编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-020",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.4",
+    "sub": "f",
+    "caption": "用于指路标志示例",
+    "signs": [],
+    "description": "灰色示意背景上并列展示G5011国家高速编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-021",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.4",
+    "sub": "g",
+    "caption": "用于指路标志示例",
+    "signs": [],
+    "description": "灰色示意背景上并列展示G1522国家高速编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-023",
+    "type": "figure",
+    "page": 181,
+    "printed_page": 169,
+    "number": "图C.5",
+    "sub": null,
+    "caption": "省级高速公路命名编号标志示例",
+    "signs": [],
+    "description": "省级高速公路命名编号标志示意牌，黄色标题区标有X高速，绿色主体显示SXX，底部显示XX高速。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-025",
+    "type": "figure",
+    "page": 182,
+    "printed_page": 170,
+    "number": "图C.6",
+    "sub": null,
+    "caption": "省级高速公路编号标志示例",
+    "signs": [],
+    "description": "省级高速公路编号标志示意牌，黄色标题区标有X高速，绿色主体显示SXX。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T04-005",
+    "type": "figure",
+    "page": 374,
+    "printed_page": 362,
+    "number": "图187",
+    "caption": "交通事故管理标志（警 37）",
+    "signs": [
+      "警37"
+    ],
+    "description": "等边三角形版面，外缘为红色细边框，内侧为黑色粗边框，版面底色为荧光火红色，中央为黑色“事故”二字。",
+    "dims": [],
+    "amendment": "第1号修改单",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T04",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-005",
+    "type": "figure",
+    "page": 104,
+    "printed_page": 92,
+    "number": "图202",
+    "sub": null,
+    "caption": "标志版面信息排列示例",
+    "signs": [],
+    "description": "蓝色圆角矩形版面，左上角一个白色小方框内写“西”。第一行从左到右为“信息1”“信息2”；第二行左侧“信息3”，中间一个十字形箭头（向上、向左、向右三个箭头头，下端为平头），右侧“信息5”；第三行左侧“信息4”，右侧“信息6”。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-009",
+    "type": "figure",
+    "page": 104,
+    "printed_page": 92,
+    "number": "图203",
+    "sub": "a",
+    "caption": "指路标志信息含义示例",
+    "signs": [],
+    "description": "蓝色圆角矩形版面，左上角白色小方框内写“西”。三行，行间各有白色分隔线。第一行：左侧向上的直行箭头，右侧“五一路”；第二行：左侧向左箭头，右侧“红旗路”；第三行：左侧“奋进路”，右侧向右箭头。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-010",
+    "type": "figure",
+    "page": 104,
+    "printed_page": 92,
+    "number": "图203",
+    "sub": "b",
+    "caption": "指路标志信息含义示例",
+    "signs": [],
+    "description": "蓝色圆角矩形版面，上方为“保定”，下方为一个斜向右上的箭头。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-011",
+    "type": "figure",
+    "page": 104,
+    "printed_page": 92,
+    "number": "图203",
+    "sub": "c",
+    "caption": "指路标志信息含义示例",
+    "signs": [],
+    "description": "蓝色圆角矩形版面，左上角白色小方框内写“北”。上方居中一个橙色圆角框“科技公园”。下方一排从左到右：红底“G108”、黄底“S209”带向左箭头、中间一个十字形道路图形符号、黄底“S209”带向右箭头、红底“G109”。右侧另有一幅路网示意图，标有“河西区”、G108、G109、S209，用引出线标出序号 1、2。图下标引序号说明：1——“科技公园”位置表示前方通达的地点、道路。2——箭杆上“S209”位置表示前方交叉公路，字高值为 0.5h～0.7h。",
+    "dims": [
+      {
+        "label": "箭杆上信息字高",
+        "value": "0.5h～0.7h",
+        "where": "标引序号说明第 2 条：箭杆上“S209”位置"
+      }
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-012",
+    "type": "figure",
+    "page": 105,
+    "printed_page": 93,
+    "number": "图203",
+    "sub": "d",
+    "caption": "指路标志信息含义示例（续）",
+    "signs": [],
+    "description": "蓝色圆角矩形版面：上方“北京路”；下方左侧“昆山南路”带向左箭头，右侧“四川路”带向右箭头，中间一个十字形箭头（向上、向左、向右、向下四个箭头头），中央六边形框内写“南京路”。右侧另有一幅路网示意图，标有“北京路”“昆山南路”“南京路”“四川路”，用引出线标出序号 3、4。图下标引序号说明：3——“北京路”“昆山南路”“四川路”位置表示前方通达道路。4——“南京路”位置表示前方交叉道路，字高值为 0.5h～0.7h。",
+    "dims": [
+      {
+        "label": "箭杆上信息字高",
+        "value": "0.5h～0.7h",
+        "where": "标引序号说明第 4 条：“南京路”位置表示前方交叉道路"
+      }
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本分图是图 203 的续页部分，标引序号说明 1—4 在第 105 页统一印出。",
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-013",
+    "type": "figure",
+    "page": 105,
+    "printed_page": 93,
+    "number": "图204",
+    "sub": null,
+    "caption": "箭头方向示意",
+    "signs": [],
+    "description": "一个圆，圆周外六个粗箭头，圆内按顺时针依次标小写字母：a 在右侧对应向右箭头，b 在右上方对应斜向右上箭头，c 在上方对应向上箭头，d 在左上方对应斜向左上箭头，e 在左侧对应向左箭头，f 在下方对应向下箭头。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "L01-006",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "a",
+    "caption": "交叉路口图形式（路1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "竖向矩形蓝底标志，白色圆角衬边。上部为地名“昌平”；中部为一个T形箭头（竖杆向上，向右分出并带右向箭头头）；箭头下方为地名“顺义”。无方位框、无编号牌、无分隔线，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L01-007",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "b",
+    "caption": "交叉路口图形式（路1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "竖向矩形蓝底标志，白色圆角衬边。上部为地名“昌平”；中部为一个T形箭头（竖杆向上，向右分出并带右向箭头头）；箭头右侧为地名“顺义”。与 a) 版面相同但“顺义”置于箭头右侧，无方位框，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L01-008",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "c",
+    "caption": "交叉路口图形式（路1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "横向矩形蓝底标志，白色圆角衬边，左上角白色方位框“北”。上方中央为一个国家高速编号牌（红底白字“国家高速”，下接绿底白字“G2”）；下方一行：左侧“南京路”、中央十字形四向箭头、右侧“东北路”。编号牌置于十字形箭头上方，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L01-009",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "d",
+    "caption": "交叉路口图形式（路1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "横向矩形蓝底标志，白色圆角衬边，左上角白色方位框“东”。上方中央为“长江路”，其下是一个直行向上箭头；下方一行：左侧“南直路”、中央六边形路名框“学院路”（左右各接一个横向箭头，下方一段短竖杆）、右侧“阜成路”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-005",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "a",
+    "caption": "交叉路口图形式（路 1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "蓝底白字白边框矩形版面；上方“昌平”，右下方“顺义”；中央白色 T 形箭头，竖向直行并向右分出。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-006",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "b",
+    "caption": "交叉路口图形式（路 1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "蓝底白字白边框矩形版面；上方“昌平”，右下方“顺义”；中央白色箭头先直行再右转。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-007",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "c",
+    "caption": "交叉路口图形式（路 1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "蓝底白字白边框矩形版面；左上角方位框“北”，上方中央绿色 G2 编号牌，下方左侧“南京路”、右侧“东北路”；中央白色十字形箭头，指向上、左、右三向。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-008",
+    "type": "figure",
+    "page": 107,
+    "printed_page": 95,
+    "number": "图205",
+    "sub": "d",
+    "caption": "交叉路口图形式（路 1）",
+    "signs": [
+      "路1"
+    ],
+    "description": "蓝底白字白边框矩形版面；左上角方位框“东”，上方中央“长江路”，下方左侧“南直路”、右侧“阜成路”；中央六边形路名框“学院路”，白色箭头向上并向左、右分出。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L02-006",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图206",
+    "sub": null,
+    "caption": "环岛图形式（路2）",
+    "signs": [
+      "路2"
+    ],
+    "description": "横向矩形蓝底标志，四角圆角，白色衬边和白色边框。左上角为地名“白涧”；右上角为黄底黑字省道编号牌 S304，其下为“三河”；左侧中部一个向左的白色横向箭头，右侧中部一个向右的白色横向箭头；左下角为红底白字国道编号牌 G102，其下为“唐山”；右下角为“双塔”。版面中央为环岛图形：中心一个圆，左上、右上各一条斜向臂，左、右各一条横向箭头臂，下面一条平头竖杆。无方位框、无分隔线，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L02",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-009",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图206",
+    "sub": null,
+    "caption": "环岛图形式（路 2）",
+    "signs": [
+      "路2"
+    ],
+    "description": "蓝底白字白边框矩形版面，中央白色环岛图形（上部 Y 形分叉、左右横向、下部直行）；左上“白涧”，右上黄色 S304 编号牌与“三河”，左中红色 G102 编号牌与“唐山”，右下“双塔”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L03-004",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图207",
+    "sub": "a",
+    "caption": "堆叠式（路3）",
+    "signs": [
+      "路3"
+    ],
+    "description": "蓝底白字白边框，四角圆角；版面分两行，行间一条白色分隔线。第一行：左侧向上的直行箭头，右侧“大厂”；第二行：左侧“燕郊”，右侧向右箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L03",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L03-005",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图207",
+    "sub": "b",
+    "caption": "堆叠式（路3）",
+    "signs": [
+      "路3"
+    ],
+    "description": "蓝底白字白边框，四角圆角；版面分三行，行间两条白色分隔线。第一行：左侧向上的直行箭头，中间“学府路”，右端白色小方框内为轨道交通（列车正面）图形符号；第二行：左侧向左箭头，右侧“公滨路”；第三行：中间“黄河路”，右侧向右箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L03",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-010",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图207",
+    "sub": "a",
+    "caption": "堆叠式（路 3）",
+    "signs": [
+      "路3"
+    ],
+    "description": "蓝底白字白边框矩形版面，两行，中间一条白色水平分隔线；上行左侧直行箭头、右侧“大厂”，下行左侧“燕郊”、右侧右转箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-011",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图207",
+    "sub": "b",
+    "caption": "堆叠式（路 3）",
+    "signs": [
+      "路3"
+    ],
+    "description": "蓝底白字白边框矩形版面，三行，行间两条白色水平分隔线；上行直行箭头、“学府路”和右上角小方框内的轨道交通图形符号；中行左转箭头与“公滨路”；下行“黄河路”与右转箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L04-004",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图208",
+    "sub": null,
+    "caption": "车道式（路4）",
+    "signs": [
+      "路4"
+    ],
+    "description": "蓝底白字白边框，四角圆角；版面由一条白色竖向虚线分隔为左右两列，分上下两行。上排左侧“东莞”、右侧“深圳”；下排左侧为直行（向上）箭头，右侧为向右转弯箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L04",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-012",
+    "type": "figure",
+    "page": 108,
+    "printed_page": 96,
+    "number": "图208",
+    "sub": null,
+    "caption": "车道式（路 4）",
+    "signs": [
+      "路4"
+    ],
+    "description": "蓝底白字白边框矩形版面，中间一条白色竖向分隔线分成两条车道；上行“东莞”“深圳”，左下直行箭头，右下右转箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-014",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图209",
+    "sub": "a",
+    "caption": "预告前方交叉道路编号的预告标志示例",
+    "signs": [],
+    "description": "单柱标志，上方红底白字 G108 编号牌，下方白底黑色左向箭头牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-015",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图209",
+    "sub": "b",
+    "caption": "预告前方交叉道路编号的预告标志示例",
+    "signs": [],
+    "description": "单柱标志，自上而下四块牌：红底白字 G108 编号牌、白底黑色左向箭头牌、黄底黑字 S209 编号牌、白底黑色左右双向箭头牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L05-008",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "a",
+    "caption": "道路编号（路5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "国道编号标志：红底白字白边框的圆角矩形编号牌，牌内白色文字“G105”，红色外边框内有一道白色细边。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L05-009",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "b",
+    "caption": "道路编号（路5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "省道编号标志：黄底黑字黑边框的圆角矩形编号牌，牌内黑色文字“S203”，外围一道黑色粗边框。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L05-010",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "c",
+    "caption": "道路编号（路5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "县道编号标志：白底黑字黑边框的圆角矩形编号牌，牌内黑色文字“X008”，外围一道黑色粗边框和灰色细边。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L05-011",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "d",
+    "caption": "道路编号（路5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "乡道编号标志：白底黑字黑边框的圆角矩形编号牌，牌内黑色文字“Y002”，外围一道黑色粗边框和灰色细边。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-023",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "a",
+    "caption": "道路编号（路 5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "红底白字白边框的圆角矩形国道编号牌，文字“G105”；下方标注“国道编号”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-024",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "b",
+    "caption": "道路编号（路 5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "黄底黑字黑边框的圆角矩形省道编号牌，文字“S203”；下方标注“省道编号”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-025",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "c",
+    "caption": "道路编号（路 5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "白底黑字黑边框的圆角矩形县道编号牌，文字“X008”；下方标注“县道编号”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-026",
+    "type": "figure",
+    "page": 109,
+    "printed_page": 97,
+    "number": "图210",
+    "sub": "d",
+    "caption": "道路编号（路 5）",
+    "signs": [
+      "路5"
+    ],
+    "description": "白底黑字黑边框的圆角矩形乡道编号牌，文字“Y002”；下方标注“乡道编号”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L06-007",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图211",
+    "sub": null,
+    "caption": "路名（路6）",
+    "signs": [
+      "路6"
+    ],
+    "description": "一块蓝底白字白边框的圆角矩形标志，双线白边框，中央一行白色汉字“南京路”。无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-027",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图211",
+    "sub": null,
+    "caption": "路名（路 6）",
+    "signs": [
+      "路6"
+    ],
+    "description": "蓝底白字白边框圆角矩形路名牌，文字“南京路”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L07-008",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "a",
+    "caption": "道路名称方向（路7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，右端为尖角形。中央一行白色汉字“福宁路”，右侧一个白色空心向右人字形箭头。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-009",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "b",
+    "caption": "道路名称方向（路7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志。中央一行白色汉字“西土城路”，左、右两端各一个白色实心三角箭头（分别指向左、右），表示双向。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-010",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "c",
+    "caption": "道路名称方向（路7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志。左侧一个白色向上直行箭头，右侧一行白色汉字“林萃路”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-011",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "d",
+    "caption": "道路名称方向（路7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志。左侧一个白色向上直行箭头，右侧一个黄底黑字黑边框的圆角矩形编号牌“S206”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-028",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "a",
+    "caption": "道路名称方向（路 7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框圆角矩形版面，文字“福宁路”，右端为白色右向箭形。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-029",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "b",
+    "caption": "道路名称方向（路 7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框圆角矩形版面，文字“西土城路”，左端为白色左向箭头，右端为白色右向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-030",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "c",
+    "caption": "道路名称方向（路 7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框圆角矩形版面，左侧白色直行箭头，右侧“林萃路”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-031",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图212",
+    "sub": "d",
+    "caption": "道路名称方向（路 7）",
+    "signs": [
+      "路7"
+    ],
+    "description": "蓝底白字白边框圆角矩形版面，左侧白色直行箭头，右侧黄底黑字的 S206 编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L08-006",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图213",
+    "sub": "a",
+    "caption": "地点距离（路8）",
+    "signs": [
+      "路8"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，双线白色边框。三行地点距离信息，从上到下依次为“南直路 2 km”“八一路 15 km”“G101 25 km”；第三行的 G101 为红底白字的国道编号牌，右侧为白色大号距离数字加较小的 km。无箭头、无方位框。",
+    "dims": [],
+    "colors": {
+      "background": "蓝",
+      "text": "白",
+      "border": "白",
+      "route_shield": "红底白字"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L08",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L08-007",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图213",
+    "sub": "b",
+    "caption": "地点距离（路8）",
+    "signs": [
+      "路8"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，双线白色边框。三行地点距离信息，从上到下依次为“如皋 5 km”“海安 40 km”“盐城 105 km”；均为白色汉字地名，右侧为白色大号距离数字加较小的 km。无编号牌、无箭头。",
+    "dims": [],
+    "colors": {
+      "background": "蓝",
+      "text": "白",
+      "border": "白"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L08",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-036",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图213",
+    "sub": "a",
+    "caption": "地点距离（路 8）",
+    "signs": [
+      "路8"
+    ],
+    "description": "蓝底白字白边框矩形版面，三行：南直路 2 km、八一路 15 km、G101 25 km；第三行为红底白字 G101 编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-037",
+    "type": "figure",
+    "page": 110,
+    "printed_page": 98,
+    "number": "图213",
+    "sub": "b",
+    "caption": "地点距离（路 8）",
+    "signs": [
+      "路8"
+    ],
+    "description": "蓝底白字白边框矩形版面，三行：如皋 5 km、海安 40 km、盐城 105 km。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L06-009",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图214",
+    "sub": "a",
+    "caption": "地名（路9）",
+    "signs": [
+      "路9"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，双线白边框，中央一行白色汉字“上清水”。无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-010",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图214",
+    "sub": "b",
+    "caption": "地名（路9）",
+    "signs": [
+      "路9"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，双线白边框，中央一行白色汉字“斋堂镇”。无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-011",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图214",
+    "sub": "c",
+    "caption": "地名（路9）",
+    "signs": [
+      "路9"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，双线白边框，中央一行白色汉字“沿河城”。无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-039",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图214",
+    "sub": "a",
+    "caption": "地名（路 9）",
+    "signs": [
+      "路9"
+    ],
+    "description": "蓝底白字白边框圆角矩形标志，文字“上清水”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-040",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图214",
+    "sub": "b",
+    "caption": "地名（路 9）",
+    "signs": [
+      "路9"
+    ],
+    "description": "蓝底白字白边框圆角矩形标志，文字“斋堂镇”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-041",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图214",
+    "sub": "c",
+    "caption": "地名（路 9）",
+    "signs": [
+      "路9"
+    ],
+    "description": "蓝底白字白边框圆角矩形标志，文字“沿河城”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L06-013",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图215",
+    "sub": null,
+    "caption": "行政区划分界（路10）",
+    "signs": [
+      "路10"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，双线白边框，中央一行白色汉字“北京界”。无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-043",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图215",
+    "sub": null,
+    "caption": "行政区划分界（路 10）",
+    "signs": [
+      "路10"
+    ],
+    "description": "蓝底白字白边框圆角矩形标志，文字“北京界”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L11-002",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图216",
+    "sub": null,
+    "caption": "道路管理分界（路 11）",
+    "signs": [
+      "路11"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志，双线白边框，中央一行白色汉字“平谷道班”。无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L11",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-044",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图216",
+    "sub": null,
+    "caption": "道路管理分界（路 11）",
+    "signs": [
+      "路11"
+    ],
+    "description": "蓝底白字白边框圆角矩形标志，文字“平谷道班”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L12-002",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "a",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白色圆角矩形标志，双线白边框；上部一个红色十字，下部为白色抽象图形符号（三条横线与交叉斜线组成的急救站图形）。无文字、无箭头、无编号牌、无方位框。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "按 8.4.3 为急救站识别标志。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L12-003",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "b",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白色圆角矩形标志，双线白边框；中央一个白色飞机图形，机头朝右上方。无文字、无箭头、无编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "按 8.4.3 为飞机场识别标志，机头方向同通往飞机场的道路出口方向。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L12-004",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "c",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白色圆角矩形横长方形标志，双线白边框；左侧一辆白色小汽车正面图形，车顶上方有喷淋头和水滴（洗车图形），右侧一个白色加油机图形（带油枪和软管）。无文字、无箭头、无编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "按 8.4.3 表示某一方向上有多个重要场所的地点识别标志。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L12-005",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "d",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底圆角矩形标志，双线白边框；版面中央一个白色方形衬底，衬底内一个黑色加油机图形（带油枪）。无文字、无箭头、无编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "按 8.4.3 为加油站识别标志。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L12-006",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "e",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底圆角矩形标志，双线白边框；版面中央一个白色方形衬底，衬底内一个黑色电动汽车充电桩图形，桩体上有闪电符号，右侧挂充电插头，插头下接一条 U 形软线。无文字、无箭头、无编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "按 8.4.3 为电动汽车充电站识别标志。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L12-007",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "f",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底圆角矩形标志，双线白边框；版面中央一个白色方形衬底，衬底内一个黑色地铁列车车头正面图形（拱形车顶、两个圆形车灯、下方两条斜线），外套拱形轮廓。无文字、无箭头、无编号牌。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "按 8.4.3 为地铁识别标志。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-046",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "a",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白边圆角方形标志，上部红色十字，下部白色急救车（担架）图形。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-047",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "b",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白边圆角方形标志，中央白色飞机图形，机头朝右上。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-048",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "c",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白边圆角方形标志，左侧白色小汽车及喷淋图形，右侧白色加油机图形。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-049",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "d",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白边圆角方形标志，中央白色方框内黑色加油机图形。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-050",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "e",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白边圆角方形标志，中央白色方框内黑色加油机与充电插头图形。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-051",
+    "type": "figure",
+    "page": 111,
+    "printed_page": 99,
+    "number": "图217",
+    "sub": "f",
+    "caption": "地点识别（路 12）",
+    "signs": [
+      "路12"
+    ],
+    "description": "蓝底白边圆角方形标志，中央白色方框内黑色地铁列车正面图形。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L12-008",
+    "type": "figure",
+    "page": 112,
+    "printed_page": 100,
+    "number": "图218",
+    "sub": "a",
+    "caption": "地点识别标志加辅助标志示例",
+    "signs": [
+      "路12"
+    ],
+    "description": "上方为蓝底白色圆角矩形标志（双线白边框），上部红色十字、下部白色急救站图形符号；下方紧接一个白底黑框的横向辅助标志，中央一个黑色向右箭头，箭头杆为实心。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L12-009",
+    "type": "figure",
+    "page": 112,
+    "printed_page": 100,
+    "number": "图218",
+    "sub": "b",
+    "caption": "地点识别标志加辅助标志示例",
+    "signs": [
+      "路12"
+    ],
+    "description": "上方为蓝底白色圆角矩形标志（双线白边框），中央白色飞机图形、机头朝右上；下方紧接一个白底黑框的横向辅助标志，中央一个黑色向右箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L12-010",
+    "type": "figure",
+    "page": 112,
+    "printed_page": 100,
+    "number": "图218",
+    "sub": "c",
+    "caption": "地点识别标志加辅助标志示例",
+    "signs": [
+      "路12"
+    ],
+    "description": "上方为蓝底白色圆角矩形标志（双线白边框），中央一辆白色小汽车位于白色渡船图形上、船下有水波纹；下方紧接一个白底黑框的横向辅助标志，中央一个黑色向右箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图218 c) 为 8.4.3 中“地点识别标志可与辅助标志配合使用”的示例。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L13-002",
+    "type": "figure",
+    "page": 112,
+    "printed_page": 100,
+    "number": "图219",
+    "sub": "a",
+    "caption": "停车场（区）（路 13）",
+    "signs": [
+      "路13"
+    ],
+    "description": "蓝底白字白边框的圆角正方形标志，版面中央为一个白色大写字母“P”，表示露天停车场。无汉字、无箭头、无编号牌、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L13",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L13-003",
+    "type": "figure",
+    "page": 112,
+    "printed_page": 100,
+    "number": "图219",
+    "sub": "b",
+    "caption": "停车场（区）（路 13）",
+    "signs": [
+      "路13"
+    ],
+    "description": "蓝底白字白边框的圆角正方形标志，版面中央为一个白色向上箭头，箭头下方为一个白色大写字母“P”，表示室内停车场。无编号牌、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L13",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L13-004",
+    "type": "figure",
+    "page": 112,
+    "printed_page": 100,
+    "number": "图220",
+    "sub": null,
+    "caption": "停车场标志加辅助标志示例",
+    "signs": [
+      "路13"
+    ],
+    "description": "上方为蓝底白字白边框的圆角正方形停车场标志，中央白色大写字母“P”；下方紧接一块白色矩形辅助标志，带黑色细边框，牌内黑色文字“200 m”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L13",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L14-002",
+    "type": "figure",
+    "page": 113,
+    "printed_page": 101,
+    "number": "图221",
+    "sub": null,
+    "caption": "错车道（路 14）",
+    "signs": [
+      "路14"
+    ],
+    "description": "蓝底白图形、白色双线边框的圆角正方形标志。版面中央左侧一条竖直白色直线条；右侧一条两端竖直、中部向右折出再折回的白色折线条，示意避让车道的轮廓。无汉字、无编号牌、无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L14",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L15-002",
+    "type": "figure",
+    "page": 113,
+    "printed_page": 101,
+    "number": "图222",
+    "sub": null,
+    "caption": "港湾式紧急停车带（路 15）",
+    "signs": [
+      "路15"
+    ],
+    "description": "蓝底白图形、白色双线边框的圆角正方形标志。版面中央左侧一条竖直的深色长条，长条左侧有一列白色短划（虚线式车道边线）；长条右侧的白色区域向右折出一个港湾形的凸出部，表示港湾式紧急停车带。无汉字、无编号牌、无箭头、无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L15",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L15-003",
+    "type": "figure",
+    "page": 113,
+    "printed_page": 101,
+    "number": "图223",
+    "sub": null,
+    "caption": "港湾式紧急停车带标志加辅助标志示例",
+    "signs": [
+      "路15"
+    ],
+    "description": "上方为图222 的港湾式紧急停车带标志（蓝底白图形、白色双线边框的圆角正方形），下方紧接一块白底黑字、黑色边框的矩形辅助标志，写有“100 m”，表示距港湾式紧急停车带 100 m。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L15",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L16-002",
+    "type": "figure",
+    "page": 114,
+    "printed_page": 102,
+    "number": "图224",
+    "sub": null,
+    "caption": "人行天桥（路 16）",
+    "signs": [
+      "路16"
+    ],
+    "description": "蓝色圆角正方形标志，白色衬边和白色内边框；图案为一名行人沿楼梯上行，右上方是带立柱栏杆的人行天桥，楼梯与桥面以白色斜向条带勾边。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L16",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L17-002",
+    "type": "figure",
+    "page": 114,
+    "printed_page": 102,
+    "number": "图225",
+    "sub": null,
+    "caption": "人行地下通道（路17）",
+    "signs": [
+      "路17"
+    ],
+    "description": "正方形标志，蓝色底、白色圆角双边框，白色版面。左上方有一块蓝色三角楔形，自左边斜向右上；中部为一蓝色行人图案（圆形头部、躯干和四肢，一腿踏在台阶上，呈行走姿态）；右下方为蓝色阶梯，自左下向右上升，阶梯下方由一条白色斜带分隔出蓝色三角区域。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L17",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L16-003",
+    "type": "figure",
+    "page": 114,
+    "printed_page": 102,
+    "number": "图226",
+    "sub": "a",
+    "caption": "人行天桥标志和人行地下通道标志加辅助标志示例",
+    "signs": [
+      "路16"
+    ],
+    "description": "图 a) 左侧为图224 人行天桥标志（蓝底白色圆角方形，行人沿楼梯上行、右上为栏杆天桥），其下方配一块白底黑框的辅助标志，中间为一个指向右的粗黑箭头，表示天桥入口在右侧。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L16",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L17-003",
+    "type": "figure",
+    "page": 114,
+    "printed_page": 102,
+    "number": "图226",
+    "sub": "b",
+    "caption": "人行天桥标志和人行地下通道标志加辅助标志示例",
+    "signs": [
+      "路17"
+    ],
+    "description": "分图 b）：上方为路17人行地下通道标志（蓝底、白色圆角边框、行人及台阶图案）；下方紧接一个矩形辅助标志，白底、黑色圆角粗边框及细灰色外框，框内为一指向左的黑色粗箭头。本图例下方标注 b）。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "分图 a）为路16，属其他任务，不抽。",
+    "task": "L17",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L18-002",
+    "type": "figure",
+    "page": 114,
+    "printed_page": 102,
+    "number": "图227",
+    "sub": null,
+    "caption": "无障碍设施（路 18）",
+    "signs": [
+      "路18"
+    ],
+    "description": "正方形标志：蓝色底面，白色圆角双边框；中央为白色坐轮椅者图形符号——圆形头部、躯干、向前伸出的腿和轮椅的大轮圆环。图上无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L18",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L19-002",
+    "type": "figure",
+    "page": 115,
+    "printed_page": 103,
+    "number": "图228",
+    "sub": null,
+    "caption": "服务站（路 19）",
+    "signs": [
+      "路19"
+    ],
+    "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上部蓝色区域内左侧为男、女厕所白色人形图形符号（中间一条竖线分隔），右侧为一个带热气的白色饮料杯图形符号。中部左侧为大号白色拉丁字母“P”，右侧为一个指向右上的白色斜箭头。一条白色水平分隔线将蓝色区域与下部白色横条分开，白色横条内为蓝色“服务站”三个字。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L19",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L19-003",
+    "type": "figure",
+    "page": 115,
+    "printed_page": 103,
+    "number": "图229",
+    "sub": null,
+    "caption": "服务站标志加辅助标志示例",
+    "signs": [
+      "路19"
+    ],
+    "description": "服务站标志下方加一块辅助标志的示例。上方服务站标志为竖向圆角矩形，蓝底白色衬边与白色边框：上部蓝色区域内左侧为男、女厕所白色人形图形符号（中间一条竖线分隔），右侧为带热气的白色饮料杯图形符号；其下居中为大号白色拉丁字母“P”，本图没有斜箭头；一条白色水平分隔线下为白色横条，横条内为蓝色“服务站”三个字。下方辅助标志为白底、黑色圆角边框，内写黑色“300 m”（数字与单位之间留空）。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L19",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L20-002",
+    "type": "figure",
+    "page": 115,
+    "printed_page": 103,
+    "number": "图230",
+    "sub": null,
+    "caption": "停车点（路 20）",
+    "signs": [
+      "路20"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志。上半部蓝色版面左侧为白色大写字母“P”，其右依次为白色男性人形、一条白色竖线、白色女性人形图形；中部为一个指向右上方的白色斜箭头；下半部为白色横条，内有蓝色“停车点”三个字。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L20",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L20-003",
+    "type": "figure",
+    "page": 116,
+    "printed_page": 104,
+    "number": "图231",
+    "sub": null,
+    "caption": "停车点加辅助标志示例",
+    "signs": [
+      "路20"
+    ],
+    "description": "上方为蓝底白字白边框的圆角矩形停车点标志：上半部蓝色版面左侧为白色大写字母“P”，其右为白色男性人形与女性人形图形（中间一条竖线分隔），下半部白色横条内为蓝色“停车点”；下方紧接一块白底黑字的矩形辅助标志，带黑色细边框，牌内文字“300 m”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L20",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L21-002",
+    "type": "figure",
+    "page": 116,
+    "printed_page": 104,
+    "number": "图232",
+    "sub": null,
+    "caption": "观景台（路 21）",
+    "signs": [
+      "路21"
+    ],
+    "description": "蓝底白字白边框的圆角矩形标志。上半部蓝色版面顶部为两个相交的白色圆形组成的景观图形，左圆内为蓝色松树与山的剪影，右圆内为蓝色三道水波纹；中部左侧为白色大写字母“P”，右侧为白色指向右上方的斜箭头；中部下方有一条水平分隔线；下半部为白色横条，内有蓝色“观景台”三个字。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L21",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L21-003",
+    "type": "figure",
+    "page": 116,
+    "printed_page": 104,
+    "number": "图233",
+    "sub": null,
+    "caption": "观景台标志加辅助标志示例",
+    "signs": [
+      "路21"
+    ],
+    "description": "上方为蓝底白字白边框的圆角矩形观景台标志：上半部蓝色版面顶部为两个相交的白色圆形组成的景观图形，左圆内为蓝色松树与山的剪影，右圆内为蓝色三道水波纹；中部为居中的白色大写字母“P”（无箭头）；中部下方有一条水平分隔线；下半部为白色横条，内有蓝色“观景台”三个字。下方紧接一块白底黑字的圆角矩形辅助标志，带黑色细边框，牌内文字“300 m”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L21",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L22-002",
+    "type": "figure",
+    "page": 117,
+    "printed_page": 105,
+    "number": "图234",
+    "sub": null,
+    "caption": "应急避难设施（场所）（路 22）",
+    "signs": [
+      "路22"
+    ],
+    "description": "蓝底白色圆角正方形标志，外有白色衬边和白色内边框；白色图形符号为一名奔跑的人，圆头，左臂向左平伸、右臂下弯，左腿向左下斜伸、右腿屈膝向右，版面右下角有一块白色三角缺口。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L22",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L22-003",
+    "type": "figure",
+    "page": 117,
+    "printed_page": 105,
+    "number": "图235",
+    "sub": null,
+    "caption": "应急避难设施（场所）标志加辅助标志示例",
+    "signs": [
+      "路22"
+    ],
+    "description": "上方为图234 应急避难设施（场所）标志（蓝底白色圆角方形，白色奔跑人形，右下角白色三角缺口）；其下配一块白底黑框圆角矩形辅助标志，上方写“100 m”，下方为一个粗黑色向左箭头，表示应急避难设施在左侧 100 m 处。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L22",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-002",
+    "type": "figure",
+    "page": 117,
+    "printed_page": 105,
+    "number": "图236",
+    "sub": "a",
+    "caption": "超限检测站（路 23）",
+    "signs": [
+      "路23"
+    ],
+    "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部蓝色区域内左侧为一个带指针的圆表盘图形、右侧为一辆侧视货车图形，置于一个白色矩形框内；其下一条白色水平分隔线。下部第一行为一排五个白色汉字字格（写“超限检测站”）；最下一行左侧为一个白色长条框（写“500 m”）和一个小方框，右侧为一个指向右上的白色空心斜箭头。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-003",
+    "type": "figure",
+    "page": 117,
+    "printed_page": 105,
+    "number": "图236",
+    "sub": "b",
+    "caption": "超限检测站（路 23）",
+    "signs": [
+      "路23"
+    ],
+    "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部与 a) 相同：左侧一个带指针的圆表盘图形、右侧一辆侧视货车图形，置于白色矩形框内；其下一条白色水平分隔线。下部第一行为一排五个白色汉字字格（写“超限检测站”）；最下一行只有一个指向右上的白色空心斜箭头，没有距离文字。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-005",
+    "type": "figure",
+    "page": 118,
+    "printed_page": 106,
+    "number": "图237",
+    "sub": "a",
+    "caption": "绕行（路 24）",
+    "signs": [
+      "路24"
+    ],
+    "description": "蓝底道路网图案：上方一条横向道路，中间一排三个蓝色街区块，下方一条横向道路，各段之间留白色间隙。黑色带白边的绕行路线自下方中央向上、向右绕成矩形回路，再沿上方道路向左，末端为指向左的箭头；路线中部左侧叠加一个红圈白底、黑色左转箭头加红色斜杠的禁止左转禁令标志。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-006",
+    "type": "figure",
+    "page": 118,
+    "printed_page": 106,
+    "number": "图237",
+    "sub": "b",
+    "caption": "绕行（路 24）",
+    "signs": [
+      "路24"
+    ],
+    "description": "蓝底道路网图案与 a) 相同。黑色带白边的绕行路线在中央街区块外围绕成矩形回路，末端在左下方为指向左的箭头；左下方叠加一个红圈白底、黑色左转箭头加红色斜杠的禁止左转禁令标志。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-007",
+    "type": "figure",
+    "page": 118,
+    "printed_page": 106,
+    "number": "图237",
+    "sub": "c",
+    "caption": "绕行（路 24）",
+    "signs": [
+      "路24"
+    ],
+    "description": "蓝底道路网图案与 a) 相同。黑色带白边的绕行路线绕成矩形回路，末端在上方为指向上的箭头；左侧中部叠加一个红圈白底、圈内写有“4 m”的限制高度禁令标志。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-008",
+    "type": "figure",
+    "page": 118,
+    "printed_page": 106,
+    "number": "图238",
+    "sub": "a",
+    "caption": "绕行标志设置示例",
+    "signs": [
+      "路24"
+    ],
+    "description": "灰度街区道路地图，有多排圆角街区块、黄色虚线车道中心线和白色斑马线；图内下方用红色标注“标志2”“标志1”，各带一支短红线指向相应位置。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-009",
+    "type": "figure",
+    "page": 118,
+    "printed_page": 106,
+    "number": "图238",
+    "sub": "b",
+    "caption": "绕行标志设置示例",
+    "signs": [
+      "路24"
+    ],
+    "description": "标志1 的放大样图：蓝底道路网图案上叠加黑色带白边的矩形绕行路线，末端指向左，左下方叠加红圈白底、黑色左转箭头加红色斜杠的禁止左转禁令标志。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-010",
+    "type": "figure",
+    "page": 118,
+    "printed_page": 106,
+    "number": "图238",
+    "sub": "c",
+    "caption": "绕行标志设置示例",
+    "signs": [
+      "路24"
+    ],
+    "description": "标志2 的放大样图：单独的禁止左转禁令标志，白底圆形，红色粗圆环与红色斜杠，中央为黑色左转箭头。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L25-002",
+    "type": "figure",
+    "page": 118,
+    "printed_page": 106,
+    "number": "图239",
+    "sub": null,
+    "caption": "此路不通（路 25）",
+    "signs": [
+      "路25"
+    ],
+    "description": "近似方形的竖向圆角矩形版面，蓝底、白色衬边与白色边框；版面上方中央一条红色横矩形条，其下中央一条白色竖矩形条，两形构成 T 形，表示前方道路无出口。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L25",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L26-002",
+    "type": "figure",
+    "page": 119,
+    "printed_page": 107,
+    "number": "图240",
+    "sub": "a",
+    "caption": "隧道出口距离（路 26）",
+    "signs": [
+      "路26"
+    ],
+    "description": "横向圆角矩形版面，蓝底、白色衬边与白色边框。左侧为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内右弯，路上有白色虚线中心线；右侧为大号白色数字“2”和“km”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L26-003",
+    "type": "figure",
+    "page": 119,
+    "printed_page": 107,
+    "number": "图240",
+    "sub": "b",
+    "caption": "隧道出口距离（路 26）",
+    "signs": [
+      "路26"
+    ],
+    "description": "横向圆角矩形版面，蓝底、白色衬边与白色边框。左侧为蓝色隧道图形：半圆形隧道拱，拱内一条白色直行道路，白色虚线中心线居中；右侧为大号白色数字“2”和“km”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L26-004",
+    "type": "figure",
+    "page": 119,
+    "printed_page": 107,
+    "number": "图240",
+    "sub": "c",
+    "caption": "隧道出口距离（路 26）",
+    "signs": [
+      "路26"
+    ],
+    "description": "横向圆角矩形版面，蓝底、白色衬边与白色边框。左侧为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内左弯，路上有白色虚线中心线；右侧为大号白色数字“2”和“km”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L26-005",
+    "type": "figure",
+    "page": 119,
+    "printed_page": 107,
+    "number": "图240",
+    "sub": "d",
+    "caption": "隧道出口距离（路 26）",
+    "signs": [
+      "路26"
+    ],
+    "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内右弯，路上有白色虚线中心线；下半部左侧为大号白色数字“2”，右侧为“km”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L26-006",
+    "type": "figure",
+    "page": 119,
+    "printed_page": 107,
+    "number": "图240",
+    "sub": "e",
+    "caption": "隧道出口距离（路 26）",
+    "signs": [
+      "路26"
+    ],
+    "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部为蓝色隧道图形：半圆形隧道拱，拱内一条白色直行道路，白色虚线中心线居中；下半部左侧为大号白色数字“2”，右侧为“km”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L26-007",
+    "type": "figure",
+    "page": 119,
+    "printed_page": 107,
+    "number": "图240",
+    "sub": "f",
+    "caption": "隧道出口距离（路 26）",
+    "signs": [
+      "路26"
+    ],
+    "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内左弯，路上有白色虚线中心线；下半部左侧为大号白色数字“2”，右侧为“km”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L27-002",
+    "type": "figure",
+    "page": 119,
+    "printed_page": 107,
+    "number": "图241",
+    "sub": null,
+    "caption": "设置在指路标志版面外的方向标志（路 27）",
+    "signs": [
+      "路27"
+    ],
+    "description": "圆角正方形版面，蓝底；外缘为两道白色圆角边框（衬边与白边框），内部一个白色圆角方框，框内蓝色底上为白色汉字“西”。无箭头、无编号牌、无分隔线，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L27",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L28-002",
+    "type": "figure",
+    "page": 120,
+    "printed_page": 108,
+    "number": "图244",
+    "sub": null,
+    "caption": "里程牌（路 28）",
+    "signs": [
+      "路28"
+    ],
+    "description": "单柱式里程牌示例：蓝色八边形（矩形四角切角）版面，白色边框；版面上方为大号白色里程数字“220”，下方中央为一个红底白字的小编号牌“G312”；标志安装在一根黑色立柱上，柱底埋入地面。本图无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L28",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T13-004",
+    "type": "figure",
+    "page": 122,
+    "printed_page": 110,
+    "number": "图248",
+    "sub": null,
+    "caption": "地名信息示例",
+    "signs": [],
+    "description": "两块并列的绿色圆角矩形指路标志。左侧标志：顶部红底白字“国家高速”的G55编号牌，右边一个白底绿字“南”；中部大字“广州”，左侧引出线标注“地名1”；底部一个白色直行箭头。右侧标志：顶部左侧白底绿字“东”，中间两个红底白字“国家高速”的G78编号牌，右侧白底绿字“四”；中部大字“汕头”（引出线标注“地名2”）和“贺州”（引出线标注“地名3”），中间一条白色竖分隔线；底部两个白色斜向右上箭头。右侧标志上方另有一个绿色圆角小牌，写“出口”及白色椭圆内的“133”。无尺寸标注。图下注：G55为当前高速公路编号，G78为出口去往的高速公路编号。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "9.1.3 c）的示例图。",
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-008",
+    "type": "figure",
+    "page": 123,
+    "printed_page": 111,
+    "number": "图249",
+    "sub": "a",
+    "caption": "互通式立体交叉、沿线设施的计算基准点",
+    "signs": [],
+    "description": "直接式单车道出口的道路示意图：主线右侧分出一条减速车道，图上标出“一个车道宽度处”“分流点”“分流鼻”“渐变段”“减速车道”，并用引出线标出计算基准点位于渐变段起点。无数字尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-009",
+    "type": "figure",
+    "page": 123,
+    "printed_page": 111,
+    "number": "图249",
+    "sub": "b",
+    "caption": "互通式立体交叉、沿线设施的计算基准点",
+    "signs": [],
+    "description": "平行式单车道出口的道路示意图：主线右侧为与主线平行的减速车道和渐变段，图上标出“一个车道宽度处”“分流点”“分流鼻”“渐变段”“减速车道”，计算基准点位于减速车道起点。无数字尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-010",
+    "type": "figure",
+    "page": 123,
+    "printed_page": 111,
+    "number": "图249",
+    "sub": "c",
+    "caption": "互通式立体交叉、沿线设施的计算基准点",
+    "signs": [],
+    "description": "设辅助车道的平行式双车道出口的道路示意图：主线右侧依次画辅助车道和减速车道，图上标出“一个车道宽度处”“分流点”“分流鼻”“渐变段”“辅助车道”“减速车道”，计算基准点位于减速车道起点。无数字尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-011",
+    "type": "figure",
+    "page": 123,
+    "printed_page": 111,
+    "number": "图249",
+    "sub": "d",
+    "caption": "互通式立体交叉、沿线设施的计算基准点",
+    "signs": [],
+    "description": "设辅助车道的直接式双车道出口的道路示意图：主线右侧直接分出辅助车道和减速车道，图上标出“一个车道宽度处”“分流点”“分流鼻”“渐变段”“辅助车道”“减速车道”，计算基准点位于减速车道起点。无数字尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-012",
+    "type": "figure",
+    "page": 124,
+    "printed_page": 112,
+    "number": "图249",
+    "sub": "e",
+    "caption": "互通式立体交叉、沿线设施的计算基准点（续）",
+    "signs": [],
+    "description": "主线分岔（有共用车道）的道路示意图：主线向右侧分岔，两车道间有一段共用车道，然后分流为两条道路，图上标出“一个车道宽度处”“共用车道”“分流点”“分流鼻”“渐变段”，计算基准点位于渐变段起点。无数字尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本分图是图249的续页部分（第124页）。",
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-013",
+    "type": "figure",
+    "page": 124,
+    "printed_page": 112,
+    "number": "图249",
+    "sub": "f",
+    "caption": "互通式立体交叉、沿线设施的计算基准点（续）",
+    "signs": [],
+    "description": "主线分岔（无共用车道）的道路示意图：主线直接分成两条道路，图上标出“分流点”“分流鼻”“渐变段”等，计算基准点位于分流点。无数字尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本分图是图249的续页部分（第124页）。",
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "L29-006",
+    "type": "figure",
+    "page": 125,
+    "printed_page": 113,
+    "number": "图250",
+    "sub": "a",
+    "caption": "入口预告（进入后 2 个方向）（路 29）",
+    "signs": [
+      "路29"
+    ],
+    "description": "竖向圆角矩形绿底标志，白色双线圆角衬边。上部中央为红底白字“国家高速”编号牌，下接白字 G15；中间一行两个白色地名“汕头”“深圳”；底部一行左侧“入口 500 m”，右侧直行向上白色箭头。无方位框、无分隔线。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "route_shield": "红底白字"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L29-007",
+    "type": "figure",
+    "page": 125,
+    "printed_page": 113,
+    "number": "图250",
+    "sub": "b",
+    "caption": "入口预告（进入后 2 个方向）（路 29）",
+    "signs": [
+      "路29"
+    ],
+    "description": "与 a) 版面相同的绿底白字圆角矩形标志：上部“国家高速”G15 编号牌，中间一行“汕头”“深圳”，底部左侧“入口”字样、右侧一个向左的白色横向箭头。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "route_shield": "红底白字"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L29-008",
+    "type": "figure",
+    "page": 125,
+    "printed_page": 113,
+    "number": "图250",
+    "sub": "c",
+    "caption": "入口预告（进入后 2 个方向）（路 29）",
+    "signs": [
+      "路29"
+    ],
+    "description": "与 a) 版面相同的绿底白字圆角矩形标志：上部“国家高速”G15 编号牌，中间一行“汕头”“深圳”，底部左侧一个向右的白色横向箭头、右侧“入口”二字。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "route_shield": "红底白字"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-006",
+    "type": "figure",
+    "page": 125,
+    "printed_page": 113,
+    "number": "图251",
+    "sub": "a",
+    "caption": "入口预告（进入后 1 个方向）（路 30）",
+    "signs": [
+      "路30"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部左侧为红色底白色“G25”国家高速编号牌，右侧为白底绿字的方位框“南”；中部一行“梅州方向”；下部“入口500m”加白色向上直行箭头。分图题 a)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-007",
+    "type": "figure",
+    "page": 125,
+    "printed_page": 113,
+    "number": "图251",
+    "sub": "b",
+    "caption": "入口预告（进入后 1 个方向）（路 30）",
+    "signs": [
+      "路30"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部左侧为“G25”国家高速编号牌，右侧为白底绿字方位框“南”；中部一行“梅州方向”；下部“入口”加白色向左箭头。分图题 b)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-008",
+    "type": "figure",
+    "page": 125,
+    "printed_page": 113,
+    "number": "图251",
+    "sub": "c",
+    "caption": "入口预告（进入后 1 个方向）（路 30）",
+    "signs": [
+      "路30"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部左侧为“G25”国家高速编号牌，右侧为白底绿字方位框“南”；中部一行“梅州方向”；下部白色向右箭头加“入口”。分图题 c)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-006",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图252",
+    "sub": "a",
+    "caption": "无编号高速公路或城市快速路入口预告（路31）",
+    "signs": [
+      "路31"
+    ],
+    "description": "a)。竖向圆角矩形，白色衬边与边框。上部白底绿字，一行道路名称“九水路”；下部绿底白字，第一行为“李沧”“崂山”两个地名字格组，第二行左侧为“入口”两个字格、中间为“500m”宽框、右侧为直行向上的箭头。无方位框、无编号牌、无分隔线，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-007",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图252",
+    "sub": "b",
+    "caption": "无编号高速公路或城市快速路入口预告（路31）",
+    "signs": [
+      "路31"
+    ],
+    "description": "b)。竖向圆角矩形，白色衬边与边框。上部白底绿字，一行道路名称“九水路”；下部绿底白字，第一行为“李沧”“崂山”两个地名字格组，第二行左侧为向左的箭头、右侧为“入口”两个字格。无方位框、无编号牌、无分隔线，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-008",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图252",
+    "sub": "c",
+    "caption": "无编号高速公路或城市快速路入口预告（路31）",
+    "signs": [
+      "路31"
+    ],
+    "description": "c)。竖向圆角矩形，白色衬边与边框。上部白底绿字，一行道路名称“九水路”；下部绿底白字，第一行为“李沧”“崂山”两个地名字格组，第二行左侧为向右的箭头、右侧为“入口”两个字格。无方位框、无编号牌、无分隔线，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-006",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图253",
+    "sub": "a",
+    "caption": "两条高速公路路段重合的入口预告（路 32）",
+    "signs": [
+      "路32"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部并列两个国家高速编号牌，红色横条印“国 家 高 速”，牌内分别为“G2”和“G3”。中部一行两个地名“天津”“济南”。下部一行“入口 500m”加白色向上直行箭头。分图题 a)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图下注1：分图 a）～c），入口后，G2 和 G3 路段重合，可到天津方向、济南方向。",
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-007",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图253",
+    "sub": "b",
+    "caption": "两条高速公路路段重合的入口预告（路 32）",
+    "signs": [
+      "路32"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部并列两个国家高速编号牌“G2”“G3”。中部一行两个地名“天津”“济南”。下部一行“入口”加白色向左箭头。分图题 b)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图下注1适用于分图 a）～c）。",
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-008",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图253",
+    "sub": "c",
+    "caption": "两条高速公路路段重合的入口预告（路 32）",
+    "signs": [
+      "路32"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部并列两个国家高速编号牌“G2”“G3”。中部一行两个地名“天津”“济南”。下部一行白色向右箭头加“入口”。分图题 c)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图下注1适用于分图 a）～c）。",
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-009",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图253",
+    "sub": "d",
+    "caption": "两条高速公路路段重合的入口预告（路 32）",
+    "signs": [
+      "路32"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部并列两个国家高速编号牌，红色横条印“国 家 高 速”，牌内分别为“G40”和“G42”。中部为两行两列地名，左右两列之间一条竖向分隔线：左列自上而下“南通”“苏州”，右列自上而下“信阳”“武汉”。下部一行“入口 500m”加白色向上直行箭头。分图题 d)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图下注2：分图 d）～f）中，竖线表示高速公路两个方向的分隔。注3：分图 d）～f），入口后，G40 和 G42 路段重合，可到南通/苏州方向、信阳/武汉方向；南通、信阳在 G40 上，苏州、武汉在 G42 上。",
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-010",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图253",
+    "sub": "e",
+    "caption": "两条高速公路路段重合的入口预告（路 32）",
+    "signs": [
+      "路32"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部并列两个国家高速编号牌“G40”“G42”。中部为两行两列地名，中间一条竖向分隔线：左列“南通”“苏州”，右列“信阳”“武汉”。下部一行“入口”加白色向左箭头。分图题 e)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图下注2、注3适用于分图 d）～f）。",
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-011",
+    "type": "figure",
+    "page": 126,
+    "printed_page": 114,
+    "number": "图253",
+    "sub": "f",
+    "caption": "两条高速公路路段重合的入口预告（路 32）",
+    "signs": [
+      "路32"
+    ],
+    "description": "绿底白字白边框圆角矩形标志，双线白边框。上部并列两个国家高速编号牌“G40”“G42”。中部为两行两列地名，中间一条竖向分隔线：左列“南通”“苏州”，右列“信阳”“武汉”。下部一行白色向右箭头加“入口”。分图题 f)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图下注2、注3适用于分图 d）～f）。",
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L33-002",
+    "type": "figure",
+    "page": 127,
+    "printed_page": 115,
+    "number": "图254",
+    "sub": "a",
+    "caption": "地点、方向（路33）",
+    "signs": [
+      "路33"
+    ],
+    "description": "总图题为“图 254　设置于分岔处的地点、方向”。a) 为两块并列的绿底白字矩形标志，均有白色衬边和白边框：左牌左侧为指向左上方的白色斜箭头，右侧为“合肥”两个字格；右牌左侧为“南京”两个字格，右侧为指向右上方的白色斜箭头。b)、c) 分图属于其他标志，不属本任务。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 255 为 9.3.2 的设置示例，画的是带编号、方向信息的标志（路35），不属路33，未抽取。",
+    "task": "L33",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L34-002",
+    "type": "figure",
+    "page": 127,
+    "printed_page": 115,
+    "number": "图254",
+    "sub": "b",
+    "caption": "带编号信息的地点、方向（路34）",
+    "signs": [
+      "路34"
+    ],
+    "description": "总图题为“图 254　设置于分岔处的地点、方向”。b) 为两块并列的绿底白字矩形标志，均有白色衬边和白边框：左牌左侧为指向左上方的白色斜箭头，右上为红头绿底的 G3 国家高速编号牌，下方为“天津”两个字；右牌左上为 G3 编号牌，下方为“济南”两个字，右侧为指向右上方的白色斜箭头。a)、c) 分图属其他标志，不属本任务。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 255 为 9.3.2 的设置示例，画的是带编号、方向信息的标志（路35），不属路34，未抽取。",
+    "task": "L34",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L35-002",
+    "type": "figure",
+    "page": 127,
+    "printed_page": 115,
+    "number": "图254",
+    "sub": "c",
+    "caption": "带编号、方向信息的地点、方向（路35）",
+    "signs": [
+      "路35"
+    ],
+    "description": "总图题为“图 254　设置于分岔处的地点、方向”。c) 为两块并列的绿底白字白边框圆角矩形标志：左牌左上角为方位框“北”、右上角为国家高速 G3 编号牌、左下为指向左上方的白色斜箭头、右下为“天津”两个字格；右牌左上角为国家高速 G3 编号牌、右上角为方位框“南”、左下为“济南”两个字格、右下为指向右上方的白色斜箭头。a)、b) 分图属于其他标志，不属本任务。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L35",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L35-003",
+    "type": "figure",
+    "page": 127,
+    "printed_page": 115,
+    "number": "图255",
+    "sub": null,
+    "caption": "分岔处地点、方向标志示例",
+    "signs": [
+      "路35"
+    ],
+    "description": "高速公路匝道分岔处的设置示例：左侧为路面示意图，一条主路向右分出匝道，路面画白色虚线车道线和导流标线，旁侧竖向标注分流点到分流鼻的距离限值 100 m；右侧画出两组并列的路35 标志（方位框“北”+国家高速 G3 编号牌+指向左上方的斜箭头+“天津”，国家高速 G3 编号牌+方位框“南”+“济南”+指向右上方的斜箭头），一组架设在分流点上方的门架上，一组设在路侧。",
+    "dims": [
+      {
+        "label": "分流点到分流鼻距离",
+        "value": "≮100 m",
+        "where": "路面示意图左侧竖向尺寸标注"
+      }
+    ],
+    "confidence": "medium",
+    "uncertain": [
+      "图255 左侧距离标注前的不等号字形较小，放大后辨作“≮”，与条文“大于 100 m”对应"
+    ],
+    "task": "L35",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L36-002",
+    "type": "figure",
+    "page": 128,
+    "printed_page": 116,
+    "number": "图257",
+    "sub": "a",
+    "caption": "命名编号（路36）",
+    "signs": [
+      "路36"
+    ],
+    "description": "国家高速公路命名编号标志：绿底白字的圆角矩形版面，带白色衬边和白色边框；顶部红色横条内为白字“国家高速”，中部绿色版面为白色大字“G2”，下部为白字“京沪高速”。本图无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L36",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L36-003",
+    "type": "figure",
+    "page": 128,
+    "printed_page": 116,
+    "number": "图257",
+    "sub": "b",
+    "caption": "命名编号（路36）",
+    "signs": [
+      "路36"
+    ],
+    "description": "省级高速公路命名编号标志：绿底白字的圆角矩形版面，带白色衬边和白色边框；顶部黄色横条内为黑字“皖高速”，中部绿色版面为白色大字“S17”，下部为白字“蚌合高速”。本图无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L36",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L37-002",
+    "type": "figure",
+    "page": 129,
+    "printed_page": 117,
+    "number": "图259",
+    "sub": null,
+    "caption": "路名（路 37）",
+    "signs": [
+      "路37"
+    ],
+    "description": "路名标志示例：绿底白字的圆角矩形版面，带白色衬边和白色边框，版面中央一排三个白色汉字“北四环”。本图无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L37",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L38-006",
+    "type": "figure",
+    "page": 129,
+    "printed_page": 117,
+    "number": "图260",
+    "sub": "a",
+    "caption": "地点距离（路38）",
+    "signs": [
+      "路38"
+    ],
+    "description": "绿底白字矩形标志，圆角白色边框；三行，每行左为地名、右为距离：采育 14 km、廊坊 37 km、天津 95 km。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L38",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L38-007",
+    "type": "figure",
+    "page": 129,
+    "printed_page": 117,
+    "number": "图260",
+    "sub": "b",
+    "caption": "地点距离（路38）",
+    "signs": [
+      "路38"
+    ],
+    "description": "绿底白字矩形标志，圆角白色边框；三行：璜塘 8 km；红底白字国家高速编号牌 G42 17 km；上海 25 km。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L38",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-007",
+    "type": "figure",
+    "page": 129,
+    "printed_page": 117,
+    "number": "图261",
+    "sub": "a",
+    "caption": "城市区域多个出口时地点距离（路39）",
+    "signs": [
+      "路39"
+    ],
+    "description": "绿色圆角矩形标志，白色衬边和白色边框，中间一条白色横线分成上下两行；上行白字“苏州城区”，下行白字“5 个出口”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-008",
+    "type": "figure",
+    "page": 129,
+    "printed_page": 117,
+    "number": "图261",
+    "sub": "b",
+    "caption": "城市区域多个出口时地点距离（路39）",
+    "signs": [
+      "路39"
+    ],
+    "description": "绿色圆角矩形标志，白色衬边和白色边框，共三行；第一行为蓝底白框的“人民路”配“7 km”，第二行为蓝底白框的“东环路”配“17 km”，第三行为白字“苏州新区”配“30 km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L40-006",
+    "type": "figure",
+    "page": 130,
+    "printed_page": 118,
+    "number": "图262",
+    "sub": "a",
+    "caption": "同时指引前方到达道路上的地点距离（路40）",
+    "signs": [
+      "路40"
+    ],
+    "description": "绿底白字圆角矩形标志，白色边框。上半部分：两个黄底编号牌 S10、S52（牌头“闽高速”），下一行“洋后 8 km”；中间一条白色横线分隔。下半部分：左侧红底编号牌 G3（牌头“国家高速”），右侧两行“衢州 112 km”“福州 215 km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L40",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L40-007",
+    "type": "figure",
+    "page": 130,
+    "printed_page": 118,
+    "number": "图262",
+    "sub": "b",
+    "caption": "同时指引前方到达道路上的地点距离（路40）",
+    "signs": [
+      "路40"
+    ],
+    "description": "绿底白字圆角矩形标志，白色边框。上半部分左侧红底编号牌 G15（牌头“国家高速”），右侧“南通 25 km”；中间一条白色横线分隔。下半部分左侧红底编号牌 G25（牌头“国家高速”），右侧两行“扬州 92 km”“南京 115 km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L40",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L41-002",
+    "type": "figure",
+    "page": 130,
+    "printed_page": 118,
+    "number": "图263",
+    "sub": "a",
+    "caption": "出口编号（路41）",
+    "signs": [
+      "路41"
+    ],
+    "description": "绿色圆角矩形版面，四周白色细边框；左侧白字“出口”，右侧一个白色横向椭圆，椭圆内为绿色数字“119”。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "oval": "白",
+      "oval_text": "绿"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L41",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L41-003",
+    "type": "figure",
+    "page": 130,
+    "printed_page": 118,
+    "number": "图263",
+    "sub": "b",
+    "caption": "出口编号（路41）",
+    "signs": [
+      "路41"
+    ],
+    "description": "绿色圆角矩形版面，四周白色细边框；左侧白字“出口”，右侧一个白色横向椭圆，椭圆内为绿色字符“180A-B”。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "oval": "白",
+      "oval_text": "绿"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L41",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L41-004",
+    "type": "figure",
+    "page": 130,
+    "printed_page": 118,
+    "number": "图263",
+    "sub": "c",
+    "caption": "出口编号（路41）",
+    "signs": [
+      "路41"
+    ],
+    "description": "绿色圆角矩形版面，四周白色细边框；左侧上下两行白字“左”“出口”，右侧一个白色横向椭圆，椭圆内为绿色数字“272”。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "oval": "白",
+      "oval_text": "绿"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L41",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L42-005",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图264",
+    "sub": "a",
+    "caption": "一般互通式立体交叉出口后道路有编号的出口预告（路42）及出口方向（路43）",
+    "signs": [
+      "路42"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，上方附一块“出口 145”编号牌（绿底、白色椭圆内绿色数字）。版面顶部为红底白字的道路编号牌 G204；中部一行两个地名“如皋 海安”；底部左侧为距离“2 km”，右侧为指向右上的斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L42",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L42-006",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图264",
+    "sub": "b",
+    "caption": "一般互通式立体交叉出口后道路有编号的出口预告（路42）及出口方向（路43）",
+    "signs": [
+      "路42"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，上方附一块“出口 145”编号牌。版面顶部为道路编号牌 G204；中部一行两个地名“如皋 海安”；底部左侧为距离“1 km”，右侧为指向右上的斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L42",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L42-007",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图264",
+    "sub": "c",
+    "caption": "一般互通式立体交叉出口后道路有编号的出口预告（路42）及出口方向（路43）",
+    "signs": [
+      "路42"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，上方附一块“出口 145”编号牌。版面顶部为道路编号牌 G204；中部一行两个地名“如皋 海安”；底部左侧为距离“500 m”，右侧为指向右上的斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L42",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L43-005",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图264",
+    "sub": "d",
+    "caption": "一般互通式立体交叉出口后道路有编号的出口预告（路42）及出口方向（路43）",
+    "signs": [
+      "路43"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，上方附一块“出口 145”编号牌（绿底、白色椭圆内绿色数字）。版面顶部为红底白字的道路编号牌 G204；中部一行两个地名“如皋 海安”；底部为指向右上的斜向箭头。与 a）～c）不同，本分图无 2 km、1 km、500 m 等距离数值，为出口方向标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L43",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L44-005",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图265",
+    "sub": "a",
+    "caption": "一般互通式立体交叉出口后道路无编号的出口预告（路44）及出口方向（路45）",
+    "signs": [
+      "路44"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，左上角附着一块绿底白框的“左出口 32”编号牌（32 在白色椭圆内）。版面上方一条白色横带内为绿色路名“前进路”；下方绿色区域左侧两行白字“广州”“番禺”，底部左侧为距离“2 km”，右侧为一个指向左上的白色斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L44",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L44-006",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图265",
+    "sub": "b",
+    "caption": "一般互通式立体交叉出口后道路无编号的出口预告（路44）及出口方向（路45）",
+    "signs": [
+      "路44"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，左上角附着一块绿底白框的“左出口 32”编号牌（32 在白色椭圆内）。版面上方一条白色横带内为绿色路名“前进路”；下方绿色区域左侧两行白字“广州”“番禺”，底部左侧为距离“1 km”，右侧为一个指向左上的白色斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L44",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L44-007",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图265",
+    "sub": "c",
+    "caption": "一般互通式立体交叉出口后道路无编号的出口预告（路44）及出口方向（路45）",
+    "signs": [
+      "路44"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，左上角附着一块绿底白框的“左出口 32”编号牌（32 在白色椭圆内）。版面上方一条白色横带内为绿色路名“前进路”；下方绿色区域左侧两行白字“广州”“番禺”，底部左侧为距离“500 m”，右侧为一个指向左上的白色斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L44",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L45-005",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图265",
+    "sub": "d",
+    "caption": "一般互通式立体交叉出口后道路无编号的出口预告（路44）及出口方向（路45）",
+    "signs": [
+      "路45"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，左上角附着一块绿底白框的“左出口 32”编号牌（32 在白色椭圆内）。版面上方一条白色横带内为绿色路名“前进路”；下方绿色区域左侧两行白字“广州”“番禺”，右侧为一个指向左上的白色斜向箭头。图265 的 a)、b)、c) 为路44 的出口预告，不属于本标志，未抽。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L45",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-005",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图266",
+    "sub": "a",
+    "caption": "枢纽互通式立体交叉的出口预告（路46）",
+    "signs": [
+      "路46"
+    ],
+    "description": "分图题“a) 3 km 出口预告”。绿底白字白边框圆角矩形版面，上方附着一块“出口 50”编号牌（绿底、白色椭圆内绿色数字）。版面顶部为红底白字的“国家高速”道路编号牌 G15₁₁；中部一行两个地名“日照 济宁”；底部左侧为距离“3 km”，右侧为指向右上的斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-006",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图266",
+    "sub": "b",
+    "caption": "枢纽互通式立体交叉的出口预告（路46）",
+    "signs": [
+      "路46"
+    ],
+    "description": "分图题“b) 2 km 出口预告”。绿底白字白边框圆角矩形版面，上方附着“出口 50”编号牌。版面顶部为“国家高速”道路编号牌 G15₁₁；中部一行两个地名“日照 济宁”；底部左侧为距离“2 km”，右侧为指向右上的斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-007",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图266",
+    "sub": "c",
+    "caption": "枢纽互通式立体交叉的出口预告（路46）",
+    "signs": [
+      "路46"
+    ],
+    "description": "分图题“c) 1 km 出口预告”。绿底白字白边框圆角矩形版面，上方附着“出口 50”编号牌。版面顶部为“国家高速”道路编号牌 G15₁₁；中部一行两个地名“日照 济宁”；底部左侧为距离“1 km”，右侧为指向右上的斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-008",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图266",
+    "sub": "d",
+    "caption": "枢纽互通式立体交叉的出口预告（路46）",
+    "signs": [
+      "路46"
+    ],
+    "description": "分图题“d) 500 m 出口预告”。绿底白字白边框圆角矩形版面，上方附着“出口 50”编号牌。版面顶部为“国家高速”道路编号牌 G15₁₁；中部一行两个地名“日照 济宁”；底部左侧为距离“500 m”，右侧为指向右上的斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L47-005",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图267",
+    "sub": "a",
+    "caption": "枢纽互通式立体交叉出口方向（路47）",
+    "signs": [
+      "路47"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，顶部附着一块绿底白框的“出口 50”编号牌（50 在白色椭圆内）。版面内上排居中一个绿底白框的国家高速编号牌（红底白字横条，牌内“G15₁₁”，11 为下标）；中部一行白字地名“日照　济宁”；底部居中一个指向右上的白色斜向箭头。图 267 的 b)、c) 为本标志的另外两个分图。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L47",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L47-006",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图267",
+    "sub": "b",
+    "caption": "枢纽互通式立体交叉出口方向（路47）",
+    "signs": [
+      "路47"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，顶部附着“出口 133”编号牌（133 在白色椭圆内）。版面内上排从左到右为白框“东”方位框、绿底白框国家高速编号牌“G78”、绿底白框国家高速编号牌“G78”、白框“西”方位框，中间有一条白色竖分隔线；第二行白字地名“汕头　贺州”，中间也有一条白色竖分隔线；底部居中一个指向右上的白色斜向箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L47",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L47-007",
+    "type": "figure",
+    "page": 131,
+    "printed_page": 119,
+    "number": "图267",
+    "sub": "c",
+    "caption": "枢纽互通式立体交叉出口方向（路47）",
+    "signs": [
+      "路47"
+    ],
+    "description": "绿底白字白边框圆角矩形版面，顶部附着“出口 133”编号牌（133 在白色椭圆内）。版面内上排从左到右为白框“东”方位框、绿底白框国家高速编号牌“G78”、绿底白框国家高速编号牌“G78”、白框“西”方位框，中间有一条白色竖分隔线；第二行白字地名“汕头　贺州”，中间也有一条白色竖分隔线；底部左右各一个指向右上的白色斜向箭头，对应两条出口车道。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L47",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L48-004",
+    "type": "figure",
+    "page": 132,
+    "printed_page": 120,
+    "number": "图270",
+    "sub": "a",
+    "caption": "直出车道出口方向（路48）",
+    "signs": [
+      "路48"
+    ],
+    "description": "绿底白字圆角矩形标志，白色边框。右上角附着绿底白字出口编号牌“出口133B”；上部一行左侧为红底白字“国家高速 G55”编号牌，右侧方位字“北”；下一行为地名“永州”。下部为一条黄色横带，中央一个黑色向下箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L48",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L48-005",
+    "type": "figure",
+    "page": 132,
+    "printed_page": 120,
+    "number": "图270",
+    "sub": "b",
+    "caption": "直出车道出口方向（路48）",
+    "signs": [
+      "路48"
+    ],
+    "description": "绿底白字圆角矩形标志，白色边框。右上角附着绿底白字出口编号牌“出口133A”；上部一行左侧为红底白字“国家高速 G55”编号牌，右侧方位字“南”；下一行为地名“广州”。下部为一条黄色横带，中央一个黑色向右上箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L48",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L48-006",
+    "type": "figure",
+    "page": 132,
+    "printed_page": 120,
+    "number": "图270",
+    "sub": "c",
+    "caption": "直出车道出口方向（路48）",
+    "signs": [
+      "路48"
+    ],
+    "description": "绿底白字圆角矩形标志，白色边框。右上角附着绿底白字出口编号牌“出口235”；上部为黄底黑字牌头“粤高速”的编号牌“S51”；下一行为地名“阳江”。下部为一条黄色横带，左右两端各一个黑色向右上箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L48",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L49-004",
+    "type": "figure",
+    "page": 133,
+    "printed_page": 121,
+    "number": "图271",
+    "sub": "a",
+    "caption": "道路分岔预告（路49）",
+    "signs": [
+      "路49"
+    ],
+    "description": "绿底白字圆角矩形标志，白色双边框。右上角附着绿底白字出口编号牌“出口 360”。版面分左右两列，中间一条白色竖分隔线。左列上部为白色方位框“北”和红底白字“国家高速 G72”编号牌，其下为地名“柳州”；右列上部为红底白字“国家高速 G80”编号牌和白色方位框“东”，其下为地名“玉林”。中部一个白色 Y 形分岔箭头，两臂分别指向左上、右上。左下角一个白色向左弯箭头；右下角“2 km”，其右一个黄色方块，方块内一个黑色向右上弯箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L49",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L50-005",
+    "type": "figure",
+    "page": 133,
+    "printed_page": 121,
+    "number": "图271",
+    "sub": "b",
+    "caption": "双出口枢纽式互通立体交叉的出口预告（路50）",
+    "signs": [
+      "路50"
+    ],
+    "description": "绿底白字圆角矩形标志，白色边框；顶部附着绿底白字出口编号牌“出口133A-B”。标志内左侧为一个白色纵向箭头，主干向上，在上下两处各向右分出一个弯箭头；上排为红底白字“国家高速 G55”编号牌和地名“永州”，下排为“国家高速 G55”编号牌和地名“广州”；底部居中为距离“3 km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L50",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L51-005",
+    "type": "figure",
+    "page": 133,
+    "printed_page": 121,
+    "number": "图271",
+    "sub": "c",
+    "caption": "出口匝道为 2 条车道枢纽式互通立体交叉的出口方向（路51）",
+    "signs": [
+      "路51"
+    ],
+    "description": "图 271 为“出口预告及出口方向图形示例”的 c) 分图。绿底白字白边框圆角矩形版面，顶部右端附着一块绿底白框“出口 280”编号牌（280 在白色椭圆内）。版面内上排从左到右为白框“北”方位框、绿底白框国家高速编号牌“G72”、一条白色竖向分隔线、国家高速编号牌“G15”、白框“东”方位框；第二行左侧白字“深圳”，中部一个白色直行箭头与其右侧分出的白色右转箭头（T 形，向上并向右分出），右侧白字“广州”；右下角为一个黄色方块，内有黑色右转箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L51",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L52-002",
+    "type": "figure",
+    "page": 138,
+    "printed_page": 126,
+    "number": "图274",
+    "sub": "a",
+    "caption": "图 274　300 m、200 m、100 m 出口预告（路 52）",
+    "signs": [
+      "路52"
+    ],
+    "description": "a）设置于左侧：三块竖长方形绿底标志，自左至右为“300 m”“200 m”“100 m”；每块上部白框内为白色数字，数字下方为白色 m；下部为白色斜条纹，自左上向右下倾斜，300 m 为 3 条（图中以 6 条斜线画出），200 m 为 2 条（4 条斜线），100 m 为 1 条（2 条斜线）；白色圆角边框。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "分图题原文：a） 设置于左侧。",
+    "task": "L52",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L52-003",
+    "type": "figure",
+    "page": 138,
+    "printed_page": 126,
+    "number": "图274",
+    "sub": "b",
+    "caption": "图 274　300 m、200 m、100 m 出口预告（路 52）",
+    "signs": [
+      "路52"
+    ],
+    "description": "b）设置于右侧：三块竖长方形绿底标志，自左至右为“300 m”“200 m”“100 m”；每块上部白框内为白色数字，数字下方为白色 m；下部为白色斜条纹，自左下向右上倾斜，300 m 为 3 条（6 条斜线），200 m 为 2 条（4 条斜线），100 m 为 1 条（2 条斜线）；白色圆角边框。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "分图题原文：b） 设置于右侧。",
+    "task": "L52",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L53-002",
+    "type": "figure",
+    "page": 139,
+    "printed_page": 127,
+    "number": "图275",
+    "sub": "a",
+    "caption": "出口（路53）",
+    "signs": [
+      "路53"
+    ],
+    "description": "绿底白字白边框的圆角矩形版面。上排两个字格写“出口”；中部白色椭圆内有一个长矩形，矩形内印出口编号“321”；下部一个白色方框内有向右上方倾斜的白色箭头（↗）。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L53",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L53-003",
+    "type": "figure",
+    "page": 139,
+    "printed_page": 127,
+    "number": "图275",
+    "sub": "b",
+    "caption": "出口（路53）",
+    "signs": [
+      "路53"
+    ],
+    "description": "绿底白字白边框的圆角矩形版面。上排先一个字格写“左”，其下并排两个字格写“出口”；中部白色椭圆内有一个长矩形，矩形内印出口编号“101”；下部一个白色方框内有向左下方倾斜的白色箭头（↙）。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L53",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L54-002",
+    "type": "figure",
+    "page": 139,
+    "printed_page": 127,
+    "number": "图276",
+    "sub": "a",
+    "caption": "下一出口预告标志",
+    "signs": [
+      "路54"
+    ],
+    "description": "横长条圆角矩形版面，绿底白字，白色双线边框与衬边；单行居中写“下一出口”，其右侧为较大的数字“15”和小号“km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L54",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L54-003",
+    "type": "figure",
+    "page": 139,
+    "printed_page": 127,
+    "number": "图276",
+    "sub": "b",
+    "caption": "下一出口预告标志",
+    "signs": [
+      "路54"
+    ],
+    "description": "近方形圆角矩形版面，绿底白字，白色双线边框与衬边；分两行，上行为“下一出口”，下行为数字“15”和小号“km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L54",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L54-004",
+    "type": "figure",
+    "page": 139,
+    "printed_page": 127,
+    "number": "图277",
+    "sub": "a",
+    "caption": "下一出口预告标志设置示例",
+    "signs": [
+      "路54"
+    ],
+    "description": "双柱支撑的设置示例：最上方附着一块小的“出口 124”编号牌；其下一块绿色圆角矩形标志顶部为黄底黑字编号牌“S334”，中部两行分别为“丁偃 磨头”和“500 m”加指向右上的白色箭头；最下方一块绿色圆角矩形标志写“下一出口 15 km”。路面为双车道，标志设在道路右侧。",
+    "dims": [],
+    "confidence": "medium",
+    "uncertain": [
+      "地名“丁偃”字形较小，按放大图照录"
+    ],
+    "task": "L54",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L54-005",
+    "type": "figure",
+    "page": 139,
+    "printed_page": 127,
+    "number": "图277",
+    "sub": "b",
+    "caption": "下一出口预告标志设置示例",
+    "signs": [
+      "路54"
+    ],
+    "description": "单柱悬臂支撑的设置示例：上方附着“出口 124”编号牌；中部一块近方形绿色标志顶部为黄底黑字编号牌“S334”，中部两行分别为“丁偃 磨头”和“500 m”加指向右上的白色箭头；右侧悬臂另挂一块绿色圆角矩形标志写“下一出口 15 km”。",
+    "dims": [],
+    "confidence": "medium",
+    "uncertain": [
+      "地名“丁偃”字形较小，按放大图照录"
+    ],
+    "task": "L54",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L55-002",
+    "type": "figure",
+    "page": 140,
+    "printed_page": 128,
+    "number": "图278",
+    "sub": "a",
+    "caption": "高速公路起点（路55）",
+    "signs": [
+      "路55"
+    ],
+    "description": "绿色正方形版面，白色边框、四角圆角。上部一条红色横条，内为白色“国家高速”；其下白色圆角框内为白色编号“G15”。下部为白色公路图形：两条上窄下宽的公路带，中部一条水平高架桥线，桥线两端各有一个小竖墩。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L55",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L55-003",
+    "type": "figure",
+    "page": 140,
+    "printed_page": 128,
+    "number": "图278",
+    "sub": "b",
+    "caption": "高速公路起点（路55）",
+    "signs": [
+      "路55"
+    ],
+    "description": "绿色正方形版面，白色边框、四角圆角。上部红色横条内为白色“国家高速”；其下白色圆角框内为白色编号“G15”，右下附小号“11”。下部为白色公路图形：两条上窄下宽的公路带，中部一条水平高架桥线，桥线两端各有一个小竖墩。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L55",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L56-002",
+    "type": "figure",
+    "page": 140,
+    "printed_page": 128,
+    "number": "图279",
+    "sub": null,
+    "caption": "无编号的高速公路或城市快速路起点（路56）",
+    "signs": [
+      "路56"
+    ],
+    "description": "单个圆角矩形标志，无分图：绿底白字白边框；上半部为白色横条，内有四个绿色汉字“水官高速”；下半部为绿色区域，中央为白色公路起点图形（两条上窄下宽的公路带，中间一条竖向分隔带，一条水平高架桥线横穿，桥线两端各有一个小竖墩）。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "正文示例图未标注尺寸；尺寸见制作图例 E.223。",
+    "task": "L56",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L57-002",
+    "type": "figure",
+    "page": 140,
+    "printed_page": 128,
+    "number": "图280",
+    "sub": "a",
+    "caption": "终点预告（路57）",
+    "signs": [
+      "路57"
+    ],
+    "description": "绿色方形版面，白色内边框与绿色外缘，四角圆角。上方中央红色横条写“国家高速”，其下白底圆角编号牌写“G15”。中部白色高速公路图形被一条自左下至右上的红色粗斜杠划掉。右下白色文字“2 km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L57",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L57-003",
+    "type": "figure",
+    "page": 140,
+    "printed_page": 128,
+    "number": "图280",
+    "sub": "b",
+    "caption": "终点预告（路57）",
+    "signs": [
+      "路57"
+    ],
+    "description": "版面构成与 a) 相同：绿底白边圆角方形标志，上方红色“国家高速”横条与白底编号牌“G15”，中部带红色斜杠的白色高速公路图形；右下白色文字“1 km”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L57",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L57-004",
+    "type": "figure",
+    "page": 140,
+    "printed_page": 128,
+    "number": "图280",
+    "sub": "c",
+    "caption": "终点预告（路57）",
+    "signs": [
+      "路57"
+    ],
+    "description": "版面构成与 a) 相同：绿底白边圆角方形标志，上方红色“国家高速”横条与白底编号牌“G15”，中部带红色斜杠的白色高速公路图形；右下白色文字“500 m”，字号明显大于 a)、b)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L57",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L58-002",
+    "type": "figure",
+    "page": 141,
+    "printed_page": 129,
+    "number": "图281",
+    "sub": "a",
+    "caption": "无编号的高速公路或城市快速路终点预告（路 58）",
+    "signs": [
+      "路58"
+    ],
+    "description": "绿色圆角矩形版面，白色内外边框。上半部为绿底白字“水官高速”，下方一条白色横线分隔。下半部为绿色区域，左侧是白色高速公路图形（两条向外张开的竖向车道线与一条白色横杠），被一条自左下至右上的红色粗斜杠划掉；右下为白色文字“2 km”。分图号 a)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图281 图题：图 281　无编号的高速公路或城市快速路终点预告（路 58）。",
+    "task": "L58",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L58-003",
+    "type": "figure",
+    "page": 141,
+    "printed_page": 129,
+    "number": "图281",
+    "sub": "b",
+    "caption": "无编号的高速公路或城市快速路终点预告（路 58）",
+    "signs": [
+      "路58"
+    ],
+    "description": "版面构成与 a) 相同：绿色圆角矩形、白色内外边框，上部绿底白字“水官高速”与白色分隔横线，下部白色高速公路图形被自左下至右上的红色粗斜杠划掉；右下白色文字“1 km”。分图号 b)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L58",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L58-004",
+    "type": "figure",
+    "page": 141,
+    "printed_page": 129,
+    "number": "图281",
+    "sub": "c",
+    "caption": "无编号的高速公路或城市快速路终点预告（路 58）",
+    "signs": [
+      "路58"
+    ],
+    "description": "版面构成与 a) 相同：绿色圆角矩形、白色内外边框，上部绿底白字“水官高速”与白色分隔横线，下部白色高速公路图形被自左下至右上的红色粗斜杠划掉；右下为字号较大的白色文字“500 m”。分图号 c)。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L58",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L59-002",
+    "type": "figure",
+    "page": 141,
+    "printed_page": 129,
+    "number": "图282",
+    "sub": "a",
+    "caption": "国家高速公路、省级高速公路终点（路 59）",
+    "signs": [
+      "路59"
+    ],
+    "description": "圆角矩形绿底白字标志，白色双线圆角衬边。上部中央为红底白字“国家高速”编号牌，牌下方为白色编号“G15”；下部为白色公路终点图形：一条上窄下宽的公路带、中央竖向分隔带、一条两端带小竖墩的水平高架桥线，一条红色粗斜杠自左下向右上划过整个图形。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "route_shield": "红底白字"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "正文示例图未标注尺寸；尺寸见制作图例 E.226。",
+    "task": "L59",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L59-003",
+    "type": "figure",
+    "page": 141,
+    "printed_page": 129,
+    "number": "图282",
+    "sub": "b",
+    "caption": "国家高速公路、省级高速公路终点（路 59）",
+    "signs": [
+      "路59"
+    ],
+    "description": "与 a) 版面相同的绿底白字圆角矩形标志：上部为黄底深色字“省级高速”编号牌，牌下方为白色编号“S30”；下部为同一白色公路终点图形（上窄下宽的公路带、中央竖向分隔带、两端带小竖墩的水平高架桥线），一条红色粗斜杠自左下向右上划过图形。",
+    "dims": [],
+    "colors": {
+      "background": "绿",
+      "text": "白",
+      "border": "白",
+      "route_shield": "黄底深色字"
+    },
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "正文示例图未标注尺寸；尺寸见制作图例 E.226。",
+    "task": "L59",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L60-002",
+    "type": "figure",
+    "page": 141,
+    "printed_page": 129,
+    "number": "图283",
+    "sub": null,
+    "caption": "无编号的高速公路或城市快速路终点（路60）",
+    "signs": [
+      "路60"
+    ],
+    "description": "单个矩形圆角标志版面。上半部白底，居中一行绿色汉字“水官高速”；下半部绿底，中央为白色高速公路/立交桥图形符号（竖向渐宽道路与横向桥面，桥面两端各有一个小缺口），一条红色粗斜杠从左下到右上压在图形符号上。上下两部分之间有一条水平分隔线，外缘为绿色圆角边框。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L60",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L61-002",
+    "type": "figure",
+    "page": 142,
+    "printed_page": 130,
+    "number": "图284",
+    "sub": null,
+    "caption": "道路交通信息（路 61）",
+    "signs": [
+      "路61"
+    ],
+    "description": "圆角矩形标志：上半部为浅色区域，左侧是一个小方块加四条由短到长的弧线组成的无线电波符号，其下为绿色数字“1620”及较小的单位“kHz”；下半部为绿色区域，内为白色文字“道路交通信息”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L61",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L62-003",
+    "type": "figure",
+    "page": 142,
+    "printed_page": 130,
+    "number": "图285",
+    "sub": null,
+    "caption": "里程牌（路 62）",
+    "signs": [
+      "路62"
+    ],
+    "description": "绿底白字的里程牌：上部两个角为小圆角，下部两个角斜切，外围有白色双线边框。牌面上部为大号白色里程数字“2658”，下部为较小的白色公路编号“G15”。标志由一根黑色单柱式立柱支撑，柱底画有斜线填充的地面。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L62",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L63-003",
+    "type": "figure",
+    "page": 143,
+    "printed_page": 131,
+    "number": "图286",
+    "sub": null,
+    "caption": "无编号的高速公路或城市快速路里程牌（路63）",
+    "signs": [
+      "路63"
+    ],
+    "description": "绿底白字、下部两角削角的矩形标志，外围有白色双线边框。上部为大号里程数字“110”，下部为道路名称“水官高速”。标志由一根黑色单柱式立柱支撑，柱底画有斜线填充的地面。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L63",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L64-003",
+    "type": "figure",
+    "page": 143,
+    "printed_page": 131,
+    "number": "图287",
+    "sub": null,
+    "caption": "百米牌（路 64）",
+    "signs": [
+      "路64"
+    ],
+    "description": "两个百米牌设置示例。左图：绿底白色圆形百米牌，上部为大号白色数字“8”，下部为小号白色数字“238”，圆牌下方引出一条波浪线。右图：同样的圆形百米牌附设在一根黑白斜纹立柱的顶端，柱底为斜线填充的地面。两图均无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L64",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L65-002",
+    "type": "figure",
+    "page": 144,
+    "printed_page": 132,
+    "number": "图288",
+    "sub": null,
+    "caption": "停车领卡（路65）",
+    "signs": [
+      "路65"
+    ],
+    "description": "圆角矩形标志，外围为白色双线边框。版面上部由一条竖线分为左红右绿两半；右半上部有一张白色卡片自中上方向右下倾斜，右侧一只橙色手形从右向左伸入、掌心朝上对准卡片。上部图形区与下部文字区之间有一条水平分隔线；下部为浅灰白色底，中央一行四个绿色汉字“停车领卡”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L65",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L66-002",
+    "type": "figure",
+    "page": 144,
+    "printed_page": 132,
+    "number": "图289",
+    "sub": "a",
+    "caption": "特殊天气建议速度（路 66）",
+    "signs": [
+      "路66"
+    ],
+    "description": "绿底圆角矩形标志，外围白色双线边框与衬边。上部为雾天道路图形：灰色云状横带下两条向内弯曲的白色道路边线，中间有三个白色矩形车道标记；下部为一个黄色圆角矩形框，框内为黑色数字“50”，右侧小字“km/h”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L66",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L66-003",
+    "type": "figure",
+    "page": 144,
+    "printed_page": 132,
+    "number": "图289",
+    "sub": "b",
+    "caption": "特殊天气建议速度（路 66）",
+    "signs": [
+      "路66"
+    ],
+    "description": "与 a) 相同的绿底圆角矩形标志，白色双线边框与衬边，上部为云带、弯曲道路边线和三个白色矩形车道标记组成的雾天道路图形；下部黄色圆角矩形框内为黑色数字“60”，右侧小字“km/h”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L66",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L66-004",
+    "type": "figure",
+    "page": 145,
+    "printed_page": 133,
+    "number": "图290",
+    "sub": null,
+    "caption": "特殊天气建议速度标志设置示例",
+    "signs": [
+      "路66"
+    ],
+    "description": "多车道路段的设置示例：灰色路面绘有白色车道分界线，路面两侧分布多组白色半圆状车距确认线，中间车道上方散布绿色与橙色的雨雪图形。路段左上方一块路66 标志面向下方车流（画面上呈倒置），右下方一块路66 标志为绿底圆角矩形、白色双线边框，上部为雾中道路图形（灰色云带、两条弯曲白色道路边线和三个白色矩形车道标记），下部黄色圆角框内为“60 km/h”。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L66",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L67-002",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图291",
+    "sub": null,
+    "caption": "紧急电话（路 67）",
+    "signs": [
+      "路67"
+    ],
+    "description": "竖向矩形标志，绿底、四角圆角，外围白色双线边框与衬边；版面中央为一个白色方框，框内是黑色电话听筒图形。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L67",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L68-002",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图292",
+    "sub": "a",
+    "caption": "电话位置指示（路 68）",
+    "signs": [
+      "路68"
+    ],
+    "description": "绿底白边的单向箭头形标志，左端为尖角、右端为平边；白色电话图形符号在左，白色数字“400 m”在右。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L68",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L68-003",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图292",
+    "sub": "b",
+    "caption": "电话位置指示（路 68）",
+    "signs": [
+      "路68"
+    ],
+    "description": "绿底白边的单向箭头形标志，右端为尖角、左端为平边；白色数字“400 m”在左，白色电话图形符号在右。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L68",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L68-004",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图292",
+    "sub": "c",
+    "caption": "电话位置指示（路 68）",
+    "signs": [
+      "路68"
+    ],
+    "description": "绿底白边的双向箭头形标志，左右两端均为尖角；白色电话图形符号在左，白色数字“500 m”在右。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L68",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L69-002",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图293",
+    "sub": null,
+    "caption": "救援电话（路 69）",
+    "signs": [
+      "路69"
+    ],
+    "description": "绿底圆角矩形标志，外围白色双线边框与衬边；上部两行白色文字“救援”“12122”，右侧一个白色电话听筒图形。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L69",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L70-002",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图294",
+    "sub": "a",
+    "caption": "图 294　设有电子不停车收费(ETC)车道的收费站预告及收费站标志(路 70)",
+    "signs": [
+      "路70"
+    ],
+    "description": "圆角矩形标志牌，双层边框（绿色外框、白色内衬线）。上部黄色底：左侧黑字“电子收费”，其下为“ETC”，右侧为黑线绘制的收费道闸与收费员图形（人物坐姿、身前横杆）。中部一条白色横向分隔带。下部绿色底：白色大字“收费站”，右侧“1 km”（数字大、km 小）。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L70",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L70-003",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图294",
+    "sub": "b",
+    "caption": "图 294　设有电子不停车收费(ETC)车道的收费站预告及收费站标志(路 70)",
+    "signs": [
+      "路70"
+    ],
+    "description": "与 a) 版式相同：黄色上部为“电子收费”“ETC”和收费道闸/收费员图形，白色横向分隔带；下部绿色底白字“收费站”，右侧为“500 m”（数字大、m 小）。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L70",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L70-004",
+    "type": "figure",
+    "page": 146,
+    "printed_page": 134,
+    "number": "图294",
+    "sub": "c",
+    "caption": "图 294　设有电子不停车收费(ETC)车道的收费站预告及收费站标志(路 70)",
+    "signs": [
+      "路70"
+    ],
+    "description": "与 a)、b) 版式相同：黄色上部为“电子收费”“ETC”和收费道闸/收费员图形，白色横向分隔带；下部绿色底仅有白字“收费站”，无距离数值。无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L70",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L71-002",
+    "type": "figure",
+    "page": 147,
+    "printed_page": 135,
+    "number": "图295",
+    "sub": null,
+    "caption": "电子不停车收费(ETC)车道指引(路 71)",
+    "signs": [
+      "路71"
+    ],
+    "description": "绿色圆角矩形版面，白色边框；上部一排三个黄色直行（向上）箭头，每个箭头右侧有一条白色短竖条；右侧一条白色折线自右上斜向左下，到下部转为短竖线，把上部车道区与下部文字区分开；下部左侧为黄色“电子收费”字样，其下为黄色大号“ETC”字样。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L71",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L72-002",
+    "type": "figure",
+    "page": 147,
+    "printed_page": 135,
+    "number": "图296",
+    "sub": "a",
+    "caption": "电子不停车收费(ETC)车道(路 72)",
+    "signs": [
+      "路72"
+    ],
+    "description": "黄底黑字的圆角矩形标志，外围为黄色宽边和黑色细边框。上方一行小号黑体汉字“电子收费”，下方为大号“ETC”字样，两行文字上下居中排列。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L72",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L73-002",
+    "type": "figure",
+    "page": 147,
+    "printed_page": 135,
+    "number": "图296",
+    "sub": "b",
+    "caption": "电子不停车收费(ETC)车道、人工收费车道、绿色通道",
+    "signs": [
+      "路73"
+    ],
+    "description": "分图题：b） 人工收费车道(路 73)。黄色矩形标志，四角圆角，外缘一圈细黄色衬边，内侧一道黑色粗圆角边框。版面中央为一个黑色图形符号：收费窗口的框形轮廓（上、左、下三边，右侧开口），窗口内为一个坐姿人形（圆形头部、身体、右臂向右伸出），伸出的手臂前方另有一个黑色小矩形。标志内无文字、无编号牌、无箭头。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L73",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L74-002",
+    "type": "figure",
+    "page": 147,
+    "printed_page": 135,
+    "number": "图296",
+    "sub": "c",
+    "caption": "绿色通道(路 74)",
+    "signs": [
+      "路74"
+    ],
+    "description": "绿底白字的圆角矩形标志，外围为白色衬边和白色细边框。版面中央一行白色大字“绿色通道”，上下居中排列。图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L74",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L72-003",
+    "type": "figure",
+    "page": 147,
+    "printed_page": 135,
+    "number": "图297",
+    "sub": "b",
+    "caption": "收费车道标志设置示例",
+    "signs": [
+      "路72"
+    ],
+    "description": "竖向排列的三块收费车道标志，表示一个车道同时作三种用途时的设置示例：最上方为黄底黑字的“电子收费 ETC”标志（路72），中间为黄底黑字、带人形柜台图形的“人工收费”标志（路73），下方为绿底白字的“绿色通道”标志（路74）。三块标志上下分开、左边缘对齐，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图297a) 只含人工收费与绿色通道，不含路72，故不抽取。",
+    "task": "L72",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L74-003",
+    "type": "figure",
+    "page": 147,
+    "printed_page": 135,
+    "number": "图297",
+    "sub": "a",
+    "caption": "收费车道标志设置示例",
+    "signs": [
+      "路74"
+    ],
+    "description": "竖向排列的两块收费车道标志，表示一条车道同时作人工收费车道和绿色通道时的设置示例：上方为黄底黑字、带人形柜台图形的“人工收费”标志（路73），下方为绿底白字的“绿色通道”标志（路74）。两块标志上下分开、左边缘对齐，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L74",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L74-004",
+    "type": "figure",
+    "page": 147,
+    "printed_page": 135,
+    "number": "图297",
+    "sub": "b",
+    "caption": "收费车道标志设置示例",
+    "signs": [
+      "路74"
+    ],
+    "description": "竖向排列的三块收费车道标志，表示一条车道同时作三种用途时的设置示例：最上方为黄底黑字的“电子收费 ETC”标志（路72），中间为黄底黑字、带人形柜台图形的“人工收费”标志（路73），下方为绿底白字的“绿色通道”标志（路74）。三块标志上下分开、左边缘对齐，图中无尺寸标注。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L74",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-002",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "a",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为四个图形符号：停车 P、加油机、扳手、交叉刀叉（餐饮）；下一行为地名“天目湖”与距离“2 km”。为一般服务区 2 km 预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-003",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "b",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、交叉刀叉（餐饮）四个图形符号；下一行为地名“天目湖”与距离“1 km”。为一般服务区 1 km 预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-004",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "c",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、交叉刀叉（餐饮）四个图形符号；下一行为地名“天目湖”与指向右上方的斜向箭头。为一般服务区基准点处预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-005",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "d",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、床（住宿）四个图形符号；下一行为地名“东芦山”与距离“2 km”。为能提供住宿的服务区 2 km 预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-006",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "e",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、床（住宿）四个图形符号；下一行为地名“东芦山”与距离“1 km”。为能提供住宿的服务区 1 km 预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-007",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "f",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、床（住宿）四个图形符号；下一行为地名“东芦山”与指向右上方的斜向箭头。为能提供住宿的服务区基准点处预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-008",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "g",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "绿底白字、白色圆角外框的竖长方形版面。左侧上下两行文字“天目湖”“服务区”，右侧一个指向右上方的斜向箭头。为设在服务区入口处的标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-009",
+    "type": "figure",
+    "page": 148,
+    "printed_page": 136,
+    "number": "图298",
+    "sub": "h",
+    "caption": "服务区预告（路75）",
+    "signs": [
+      "路75"
+    ],
+    "description": "绿底白字、白色圆角外框的竖长方形版面。左侧上下两行文字“东芦山”“服务区”，右侧一个指向右上方的斜向箭头。为设在服务区入口处的标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L76-002",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图299",
+    "sub": "a",
+    "caption": "停车区预告（路76）",
+    "signs": [
+      "路76"
+    ],
+    "description": "绿底白图形符号与白字、白色圆角外框的两行版面。上一行为停车 P 和咖啡杯（餐饮）图形符号；下一行左侧为地名“浪网”，右侧为距离“1 km”。为距基准点 1 km 处的停车区预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L76",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L76-003",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图299",
+    "sub": "b",
+    "caption": "停车区预告（路76）",
+    "signs": [
+      "路76"
+    ],
+    "description": "绿底白图形符号与白字、白色圆角外框的两行版面。上一行为停车 P 和咖啡杯（餐饮）图形符号；下一行左侧为地名“浪网”，右侧为指向右上方的斜向箭头。为基准点处的停车区预告标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L76",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L76-004",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图299",
+    "sub": "c",
+    "caption": "停车区预告（路76）",
+    "signs": [
+      "路76"
+    ],
+    "description": "绿底白字、白色圆角外框的版面。上部两行文字“浪网”“停车区”，下方一个指向右上方的斜向箭头。为设在停车区入口处的标志。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L76",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L77-002",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图300",
+    "sub": "a",
+    "caption": "爬坡车道（路77）",
+    "signs": [
+      "路77"
+    ],
+    "description": "绿底白字矩形标志，白边框、四角圆角；版面两行文字，上行为“大型车辆”，下行为“爬坡车道”，无箭头或图形符号。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L77",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L77-003",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图300",
+    "sub": "b",
+    "caption": "爬坡车道（路77）",
+    "signs": [
+      "路77"
+    ],
+    "description": "绿底白字矩形标志，白边框、四角圆角；左侧为一个白色的爬坡车道图形符号（向上箭头与斜线组合），右侧两行文字，上行为“大型车辆”，下行为“爬坡车道”。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L77",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L77-004",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图300",
+    "sub": "c",
+    "caption": "爬坡车道（路77）",
+    "signs": [
+      "路77"
+    ],
+    "description": "绿底白字矩形标志，白边框、四角圆角；上排为“爬坡车道”四个字，下方中央为一个白色向下箭头（V 形）。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L77",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L77-005",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图300",
+    "sub": "d",
+    "caption": "爬坡车道（路77）",
+    "signs": [
+      "路77"
+    ],
+    "description": "绿底白字矩形标志，白边框、四角圆角；上排为“爬坡车道”四个字，右下角为“结束”两个字。",
+    "dims": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L77",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L77-006",
+    "type": "figure",
+    "page": 149,
+    "printed_page": 137,
+    "number": "图301",
+    "sub": null,
+    "caption": "爬坡车道标志设置示例",
+    "signs": [
+      "路77"
+    ],
+    "description": "道路纵断面示意：路面先上坡后下坡，坡顶附近为爬坡车道终点。沿路自左至右依次设置五块标志：绿底的“爬坡车道/结束”标志、黄底黑图案的警告标志、绿底“爬坡车道”加向下箭头的标志、绿底“大型车辆/爬坡车道”加图形符号的标志、绿底“大型车辆/爬坡车道”标志。",
+    "dims": [],
+    "confidence": "medium",
+    "uncertain": [
+      "图中黄底警告标志内部的黑色图案较小，未能完全辨认；仅按可见轮廓描述为黄底黑图案。"
+    ],
+    "task": "L77",
+    "task_kind": "sign"
+  }
+]

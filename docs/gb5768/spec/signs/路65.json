@@ -1,0 +1,141 @@
+{
+  "code": "路65",
+  "name": "停车领卡",
+  "clause": "9.4.6",
+  "usage": {
+    "id": "L65-004",
+    "type": "usage",
+    "page": 143,
+    "printed_page": 131,
+    "sign_code": "路65",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "路65 停车领卡标志版面固定：上部为左红右绿的图形式版面、白色卡片和伸入的手形，下部白色横条内为固定文字“停车领卡”，没有地名、编号牌、距离或可变箭头等可编辑内容。现有模板均以可编辑的文字、编号或箭头组合为核心，不适合套用。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L65",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L65-001",
+      "type": "clause",
+      "page": 143,
+      "printed_page": 131,
+      "clause": "9.4.6",
+      "title": "停车领卡标志（路65）",
+      "quote": "用以提示停车领卡，见图 288。设在进入高速公路收费站前适当位置。",
+      "level": "信息",
+      "topics": [
+        "info",
+        "placement"
+      ],
+      "signs": [
+        "路65"
+      ],
+      "refs": [
+        "图288"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L65",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L65-002",
+      "type": "figure",
+      "page": 144,
+      "printed_page": 132,
+      "number": "图288",
+      "sub": null,
+      "caption": "停车领卡（路65）",
+      "signs": [
+        "路65"
+      ],
+      "description": "圆角矩形标志，外围为白色双线边框。版面上部由一条竖线分为左红右绿两半；右半上部有一张白色卡片自中上方向右下倾斜，右侧一只橙色手形从右向左伸入、掌心朝上对准卡片。上部图形区与下部文字区之间有一条水平分隔线；下部为浅灰白色底，中央一行四个绿色汉字“停车领卡”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L65",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L65-003",
+      "type": "drawing",
+      "page": 327,
+      "printed_page": 315,
+      "figure": "E.232",
+      "sub": null,
+      "caption": "对应路65的制作图例",
+      "sign_codes": [
+        "路65"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "6h",
+        "height": "7h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "6h",
+          "values": [
+            "0.2h",
+            "5.6h",
+            "0.2h"
+          ],
+          "note": "最外侧一条横线，从左到右：左侧边框 0.2h、内框宽 5.6h、右侧边框 0.2h。两端 0.2h 因太窄，标注写在尺寸线外侧。"
+        },
+        {
+          "side": "left",
+          "total": "7h",
+          "values": [
+            "0.2h",
+            "4.7h",
+            "0.5h",
+            "1h",
+            "0.6h"
+          ],
+          "note": "从上到下：上边框 0.2h、上部图形区 4.7h、图形区到字格的间距 0.5h、字格高 1h、字格底到版面下缘 0.6h；右侧另有一条 7h 的总长标注。"
+        },
+        {
+          "side": "bottom",
+          "total": "6h",
+          "values": [
+            "0.7h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.7h"
+          ],
+          "note": "下部文字区一行四个字格：左边距 0.7h、四个 1h 字格、三个 0.2h 格间距、右边距 0.7h。尺寸线下方另有一条 6h 总长标注。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "圆角矩形版面，外缘为衬边和白色边框（合计 0.2h），图中画有多道轮廓线，圆角半径未标注",
+        "上部图形区由一条竖中线分为左右两半（彩色标志中左红右绿）；中上部有一个小横长方形，其下接一个向右下倾斜的长方形卡片",
+        "右侧一只手形从右向左伸入、掌心朝上对准卡片（彩色标志中手为橙色）",
+        "上部图形区与下部文字区之间有一条水平分隔线",
+        "下部文字区为一行四个空白汉字字格（每格 1h×1h，格间距 0.2h，两端边距 0.7h），图例中未印文字"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L65",
+      "task_kind": "sign"
+    }
+  ]
+}

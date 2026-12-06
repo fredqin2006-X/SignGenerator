@@ -1,0 +1,275 @@
+{
+  "code": "路53",
+  "name": "出口",
+  "clause": "9.3.10",
+  "usage": {
+    "id": "L53-006",
+    "type": "usage",
+    "page": 139,
+    "printed_page": 127,
+    "sign_code": "路53",
+    "fit": "exact",
+    "template": "standard-exit-sign",
+    "proposed_workspace": null,
+    "reason": "路53 为高速公路、城市快速路的出口标志（路径指引标志），版面为出口文字＋出口编号椭圆牌＋斜向出口箭头，与 standard-exit-sign“高速公路出口标志（含出口编号）”相同。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L53",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L53-001",
+      "type": "clause",
+      "page": 139,
+      "printed_page": 127,
+      "clause": "9.3.10",
+      "title": "出口标志（路53）",
+      "quote": "用以指引高速公路或城市快速路出口，设置在高速公路或城市快速路驶出匝道的分流鼻端部。见图 275。",
+      "level": "信息",
+      "topics": [
+        "placement",
+        "info"
+      ],
+      "signs": [
+        "路53"
+      ],
+      "refs": [
+        "图275"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "本页其后为 9.3.11（路54），不属本任务。",
+      "task": "L53",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L53-002",
+      "type": "figure",
+      "page": 139,
+      "printed_page": 127,
+      "number": "图275",
+      "sub": "a",
+      "caption": "出口（路53）",
+      "signs": [
+        "路53"
+      ],
+      "description": "绿底白字白边框的圆角矩形版面。上排两个字格写“出口”；中部白色椭圆内有一个长矩形，矩形内印出口编号“321”；下部一个白色方框内有向右上方倾斜的白色箭头（↗）。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L53",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L53-003",
+      "type": "figure",
+      "page": 139,
+      "printed_page": 127,
+      "number": "图275",
+      "sub": "b",
+      "caption": "出口（路53）",
+      "signs": [
+        "路53"
+      ],
+      "description": "绿底白字白边框的圆角矩形版面。上排先一个字格写“左”，其下并排两个字格写“出口”；中部白色椭圆内有一个长矩形，矩形内印出口编号“101”；下部一个白色方框内有向左下方倾斜的白色箭头（↙）。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L53",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L53-004",
+      "type": "drawing",
+      "page": 319,
+      "printed_page": 307,
+      "figure": "E.220",
+      "sub": "a",
+      "caption": "对应路53的制作图例",
+      "sign_codes": [
+        "路53"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "4h",
+        "height": "5.5h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "4h",
+          "values": [
+            "0.2h",
+            "0.9h",
+            "0.8h",
+            "0.2h",
+            "0.8h",
+            "0.9h",
+            "0.2h"
+          ],
+          "note": "上方尺寸线：两端为衬边 0.2h，中间为上排两个字格及其间距。之和 4h，与上方总长 4h 一致。"
+        },
+        {
+          "side": "left",
+          "total": "5.5h",
+          "values": [
+            "0.2h",
+            "0.4h",
+            "0.8h",
+            "0.4h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "0.2h"
+          ],
+          "sum_note": "原图各段之和为 5.6h，右侧印着的总长为 5.5h，相差 0.1h。已用 zoom 放大逐一核对刻度（12 个刻度、11 段）和每段标注，照抄原图数值，未改数凑数。",
+          "note": "从上到下：衬边 0.2h、白边框 0.4h、上排字格 0.8h、0.4h、0.4h、中部椭圆高 1h、0.4h、0.4h、下方箭头方格高 1h、0.4h、衬边 0.2h。总长 5.5h 印在版面右侧。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "0.2h",
+            "3.2h",
+            "0.2h"
+          ],
+          "note": "下方靠近版面的一排：两端衬边各 0.2h，中间 3.2h，之和 3.6h。下方无单独总长标注。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "1.3h",
+            "1h",
+            "1.3h"
+          ],
+          "note": "下方最外一排：从内侧边框量起，1.3h + 1h + 1.3h，之和 3.6h。"
+        }
+      ],
+      "dims": [
+        {
+          "label": "编号框宽度",
+          "value": "2.5h",
+          "where": "中部椭圆内的长矩形上，横向双向箭头标注"
+        }
+      ],
+      "elements": [
+        "圆角矩形版面，外缘为衬边（0.2h）和白边框（0.4h）",
+        "上排两个空白汉字字格（对应正文图中的“出口”）",
+        "中部一个白色椭圆，内含一个空白长矩形（出口编号框），横向标注 2.5h",
+        "下部一个空白方框，内有向右上方倾斜的箭头（↗）"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L53",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L53-005",
+      "type": "drawing",
+      "page": 319,
+      "printed_page": 307,
+      "figure": "E.220",
+      "sub": "b",
+      "caption": "对应路53的制作图例",
+      "sign_codes": [
+        "路53"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "4h",
+        "height": "6.5h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "4h",
+          "values": [
+            "0.2h",
+            "0.9h",
+            "0.8h",
+            "0.2h",
+            "0.8h",
+            "0.9h",
+            "0.2h"
+          ],
+          "note": "上方尺寸线：两端为衬边 0.2h，中间为字格及其间距。之和 4h，与上方总长 4h 一致。"
+        },
+        {
+          "side": "left",
+          "total": "6.5h",
+          "values": [
+            "0.2h",
+            "0.4h",
+            "0.8h",
+            "0.2h",
+            "0.8h",
+            "0.4h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "0.2h"
+          ],
+          "sum_note": "原图各段之和为 6.6h，右侧印着的总长为 6.5h，相差 0.1h。已用 zoom 放大逐一核对各段标注，照抄原图数值，未改数凑数。",
+          "note": "从上到下：衬边 0.2h、白边框 0.4h、顶部一个字格 0.8h、0.2h、第二排字格 0.8h、0.4h、0.4h、中部椭圆高 1h、0.4h、0.4h、下方箭头方格高 1h、0.4h、衬边 0.2h。总长 6.5h 印在版面右侧。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "0.2h",
+            "3.2h",
+            "0.2h"
+          ],
+          "note": "下方靠近版面的一排：两端衬边各 0.2h，中间 3.2h，之和 3.6h。下方无单独总长标注。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "1.3h",
+            "1h",
+            "1.3h"
+          ],
+          "note": "下方最外一排：从内侧边框量起，1.3h + 1h + 1.3h，之和 3.6h。"
+        }
+      ],
+      "dims": [
+        {
+          "label": "编号框宽度",
+          "value": "2.5h",
+          "where": "中部椭圆内的长矩形上，横向双向箭头标注"
+        }
+      ],
+      "elements": [
+        "圆角矩形版面，外缘为衬边（0.2h）和白边框（0.4h）",
+        "顶部居中一个空白汉字字格（对应正文图中的“左”），其下并排两个空白字格（对应“出口”）",
+        "中部一个白色椭圆，内含一个空白长矩形（出口编号框），横向标注 2.5h",
+        "下部一个空白方框，内有向左下方倾斜的箭头（↙）"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L53",
+      "task_kind": "sign"
+    }
+  ]
+}

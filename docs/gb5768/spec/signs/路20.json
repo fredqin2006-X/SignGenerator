@@ -1,0 +1,132 @@
+{
+  "code": "路20",
+  "name": "停车点",
+  "clause": "8.5.7",
+  "usage": {
+    "id": "L20-005",
+    "type": "usage",
+    "page": 115,
+    "printed_page": 103,
+    "sign_code": "路20",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "路20 停车点标志的版面固定：蓝底上半部为大写 P、男女图形符号与指向右上方的斜箭头，下半部白色横条内为“停车点”，没有地名、编号、距离等可编辑内容。现有模板都以可编辑的文字、编号或箭头组合为核心，不适合套用。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L20",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L20-001",
+      "type": "clause",
+      "page": 115,
+      "printed_page": 103,
+      "clause": "8.5.7",
+      "title": "停车点标志（路 20）",
+      "quote": "用以指引停车点的标志，设在停车点入口附近，见图 230。必要时，可设置 300 m 或 500 m 预告标志，示例见图 231。设置示例见附录 H。",
+      "level": "可",
+      "topics": [
+        "placement",
+        "info"
+      ],
+      "signs": [
+        "路20"
+      ],
+      "refs": [
+        "图230",
+        "图231",
+        "附录H"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L20",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L20-002",
+      "type": "figure",
+      "page": 115,
+      "printed_page": 103,
+      "number": "图230",
+      "sub": null,
+      "caption": "停车点（路 20）",
+      "signs": [
+        "路20"
+      ],
+      "description": "蓝底白字白边框的圆角矩形标志。上半部蓝色版面左侧为白色大写字母“P”，其右依次为白色男性人形、一条白色竖线、白色女性人形图形；中部为一个指向右上方的白色斜箭头；下半部为白色横条，内有蓝色“停车点”三个字。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L20",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L20-003",
+      "type": "figure",
+      "page": 116,
+      "printed_page": 104,
+      "number": "图231",
+      "sub": null,
+      "caption": "停车点加辅助标志示例",
+      "signs": [
+        "路20"
+      ],
+      "description": "上方为蓝底白字白边框的圆角矩形停车点标志：上半部蓝色版面左侧为白色大写字母“P”，其右为白色男性人形与女性人形图形（中间一条竖线分隔），下半部白色横条内为蓝色“停车点”；下方紧接一块白底黑字的矩形辅助标志，带黑色细边框，牌内文字“300 m”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L20",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L20-004",
+      "type": "drawing",
+      "page": 286,
+      "printed_page": 274,
+      "figure": "E.184",
+      "sub": null,
+      "caption": "对应路 20 的制作图例",
+      "sign_codes": [
+        "路20"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "5.3h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.53h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.53h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "上半区左侧为大写字母 P，其右依次为男性人形、一条竖线、女性人形图形",
+        "中部为一个指向右上方的斜向箭头",
+        "下半区由一条水平分隔线与上部隔开，内含三个并排的字格（用于写“停车点”）",
+        "无方位框、无编号牌"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 5.3h，已写入 outline.height；没有横向总长标注。右下方的 0.53h 是网格间距，单独一段尺寸线，不属于 h 单位尺寸链。本页下半部的图 E.185 对应路21，属其他任务，未抽取。",
+      "task": "L20",
+      "task_kind": "sign"
+    }
+  ]
+}

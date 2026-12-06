@@ -1,0 +1,3496 @@
+[
+  {
+    "code": "旅1",
+    "names": [
+      "旅游区距离"
+    ],
+    "clauses": [
+      "10.2"
+    ],
+    "figures": [
+      "图302"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅10",
+    "names": [
+      "钓鱼"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图311"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅11",
+    "names": [
+      "高尔夫球"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图312"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅12",
+    "names": [
+      "潜水"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图313"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅13",
+    "names": [
+      "游泳"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图314"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅14",
+    "names": [
+      "划船"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图315"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅15",
+    "names": [
+      "冬季游览区"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图316"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅16",
+    "names": [
+      "滑雪"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图317"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅17",
+    "names": [
+      "滑冰"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图318"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅2",
+    "names": [
+      "旅游区方向"
+    ],
+    "clauses": [
+      "10.2"
+    ],
+    "figures": [
+      "图303"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅3",
+    "names": [
+      "信息服务"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图304"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅4",
+    "names": [
+      "徒步"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图305"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅5",
+    "names": [
+      "索道"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图306"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅6",
+    "names": [
+      "野营地"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图307"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅7",
+    "names": [
+      "营火"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图308"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅8",
+    "names": [
+      "旅居车营地"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图309"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "旅9",
+    "names": [
+      "骑马"
+    ],
+    "clauses": [
+      "10.3"
+    ],
+    "figures": [
+      "图310"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示1",
+    "names": [
+      "直行"
+    ],
+    "clauses": [
+      "6.2"
+    ],
+    "figures": [
+      "图77"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示10",
+    "names": [
+      "单行路(向左或向右)"
+    ],
+    "clauses": [
+      "6.8"
+    ],
+    "figures": [
+      "图90"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示11",
+    "names": [
+      "单行路(直行)"
+    ],
+    "clauses": [
+      "6.8"
+    ],
+    "figures": [
+      "图91"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示12",
+    "names": [
+      "鸣喇叭"
+    ],
+    "clauses": [
+      "6.9"
+    ],
+    "figures": [
+      "图93"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示13",
+    "names": [
+      "开车灯"
+    ],
+    "clauses": [
+      "6.10"
+    ],
+    "figures": [
+      "图94"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示14",
+    "names": [
+      "最低限速"
+    ],
+    "clauses": [
+      "6.11"
+    ],
+    "figures": [
+      "图95"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示15",
+    "names": [
+      "会车先行"
+    ],
+    "clauses": [
+      "6.12"
+    ],
+    "figures": [
+      "图96"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示16",
+    "names": [
+      "人行横道"
+    ],
+    "clauses": [
+      "6.13"
+    ],
+    "figures": [
+      "图97"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示17",
+    "names": [
+      "右转车道"
+    ],
+    "clauses": [
+      "6.14"
+    ],
+    "figures": [
+      "图99"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示18",
+    "names": [
+      "左转车道"
+    ],
+    "clauses": [
+      "6.14"
+    ],
+    "figures": [
+      "图100"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示19",
+    "names": [
+      "直行车道"
+    ],
+    "clauses": [
+      "6.14"
+    ],
+    "figures": [
+      "图101"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示2",
+    "names": [
+      "向左转弯"
+    ],
+    "clauses": [
+      "6.3"
+    ],
+    "figures": [
+      "图79"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示20",
+    "names": [
+      "直行和右转合用车道"
+    ],
+    "clauses": [
+      "6.14"
+    ],
+    "figures": [
+      "图102"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示21",
+    "names": [
+      "直行和左转合用车道"
+    ],
+    "clauses": [
+      "6.14"
+    ],
+    "figures": [
+      "图103"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示22",
+    "names": [
+      "掉头车道"
+    ],
+    "clauses": [
+      "6.14"
+    ],
+    "figures": [
+      "图104"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示23",
+    "names": [
+      "掉头和左转合用车道"
+    ],
+    "clauses": [
+      "6.14"
+    ],
+    "figures": [
+      "图105"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示24",
+    "names": [
+      "机动车行驶"
+    ],
+    "clauses": [
+      "6.15"
+    ],
+    "figures": [
+      "图107"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示25",
+    "names": [
+      "机动车车道"
+    ],
+    "clauses": [
+      "6.16"
+    ],
+    "figures": [
+      "图108"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示26",
+    "names": [
+      "小型客车车道"
+    ],
+    "clauses": [
+      "6.17"
+    ],
+    "figures": [
+      "图109"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示27",
+    "names": [
+      "公交专用车道"
+    ],
+    "clauses": [
+      "6.18"
+    ],
+    "figures": [
+      "图110"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示28",
+    "names": [
+      "快速公交系统(BRT)专用车道"
+    ],
+    "clauses": [
+      "6.19"
+    ],
+    "figures": [
+      "图111"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示29",
+    "names": [
+      "有轨电车专用车道"
+    ],
+    "clauses": [
+      "6.20"
+    ],
+    "figures": [
+      "图112"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示3",
+    "names": [
+      "向右转弯"
+    ],
+    "clauses": [
+      "6.3"
+    ],
+    "figures": [
+      "图80"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示30",
+    "names": [
+      "多乘员车辆(HOV)专用车道"
+    ],
+    "clauses": [
+      "6.21"
+    ],
+    "figures": [
+      "图113"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示31",
+    "names": [
+      "非机动车行驶"
+    ],
+    "clauses": [
+      "6.22"
+    ],
+    "figures": [
+      "图114"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示32",
+    "names": [
+      "非机动车车道"
+    ],
+    "clauses": [
+      "6.23"
+    ],
+    "figures": [
+      "图115"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示33",
+    "names": [
+      "电动自行车行驶"
+    ],
+    "clauses": [
+      "6.24"
+    ],
+    "figures": [
+      "图116"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示34",
+    "names": [
+      "电动自行车车道"
+    ],
+    "clauses": [
+      "6.25"
+    ],
+    "figures": [
+      "图117"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示35",
+    "names": [
+      "行人"
+    ],
+    "clauses": [
+      "6.26"
+    ],
+    "figures": [
+      "图118"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示36",
+    "names": [
+      "非机动车与行人分开空间通行"
+    ],
+    "clauses": [
+      "6.27"
+    ],
+    "figures": [
+      "图119a,b"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示37",
+    "names": [
+      "非机动车与行人共享空间通行"
+    ],
+    "clauses": [
+      "6.27"
+    ],
+    "figures": [
+      "图119c"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示38",
+    "names": [
+      "非机动车推行"
+    ],
+    "clauses": [
+      "6.29"
+    ],
+    "figures": [
+      "图121"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示39",
+    "names": [
+      "靠右侧车道行驶"
+    ],
+    "clauses": [
+      "6.30"
+    ],
+    "figures": [
+      "图122"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示4",
+    "names": [
+      "直行和向左转弯"
+    ],
+    "clauses": [
+      "6.4"
+    ],
+    "figures": [
+      "图82"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示40",
+    "names": [
+      "停车位"
+    ],
+    "clauses": [
+      "6.31"
+    ],
+    "figures": [
+      "图124"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示41",
+    "names": [
+      "允许掉头"
+    ],
+    "clauses": [
+      "6.32"
+    ],
+    "figures": [
+      "图134"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示42",
+    "names": [
+      "硬路肩允许行驶"
+    ],
+    "clauses": [
+      "6.33"
+    ],
+    "figures": [
+      "图136"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示43",
+    "names": [
+      "货车通行"
+    ],
+    "clauses": [
+      "6.34"
+    ],
+    "figures": [
+      "图137"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示5",
+    "names": [
+      "直行和向右转弯"
+    ],
+    "clauses": [
+      "6.4"
+    ],
+    "figures": [
+      "图83"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示6",
+    "names": [
+      "向左和向右转弯"
+    ],
+    "clauses": [
+      "6.5"
+    ],
+    "figures": [
+      "图84"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示7",
+    "names": [
+      "分隔带右侧行驶"
+    ],
+    "clauses": [
+      "6.6"
+    ],
+    "figures": [
+      "图85"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示8",
+    "names": [
+      "分隔带左侧行驶"
+    ],
+    "clauses": [
+      "6.6"
+    ],
+    "figures": [
+      "图86"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "示9",
+    "names": [
+      "环岛行驶"
+    ],
+    "clauses": [
+      "6.7"
+    ],
+    "figures": [
+      "图88"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁1",
+    "names": [
+      "停车让行"
+    ],
+    "clauses": [
+      "5.2"
+    ],
+    "figures": [
+      "图10"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁10",
+    "names": [
+      "禁止挂车、半挂车驶入"
+    ],
+    "clauses": [
+      "5.10"
+    ],
+    "figures": [
+      "图26"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁11",
+    "names": [
+      "禁止拖拉机驶入"
+    ],
+    "clauses": [
+      "5.11"
+    ],
+    "figures": [
+      "图28"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁12",
+    "names": [
+      "禁止三轮汽车、低速货车驶入"
+    ],
+    "clauses": [
+      "5.12"
+    ],
+    "figures": [
+      "图29"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁13",
+    "names": [
+      "禁止摩托车驶入"
+    ],
+    "clauses": [
+      "5.13"
+    ],
+    "figures": [
+      "图30"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁14",
+    "names": [
+      "禁止非机动车进入"
+    ],
+    "clauses": [
+      "5.14"
+    ],
+    "figures": [
+      "图31"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁15",
+    "names": [
+      "禁止电动自行车进入"
+    ],
+    "clauses": [
+      "5.15"
+    ],
+    "figures": [
+      "图32"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁16",
+    "names": [
+      "禁止畜力车进入"
+    ],
+    "clauses": [
+      "5.16"
+    ],
+    "figures": [
+      "图33"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁17",
+    "names": [
+      "禁止三轮车驶入"
+    ],
+    "clauses": [
+      "5.17"
+    ],
+    "figures": [
+      "图34"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁18",
+    "names": [
+      "禁止人力客运三轮车进入"
+    ],
+    "clauses": [
+      "5.18"
+    ],
+    "figures": [
+      "图35"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁19",
+    "names": [
+      "禁止人力货运三轮车进入"
+    ],
+    "clauses": [
+      "5.18"
+    ],
+    "figures": [
+      "图36"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁2",
+    "names": [
+      "减速让行"
+    ],
+    "clauses": [
+      "5.3"
+    ],
+    "figures": [
+      "图12"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁20",
+    "names": [
+      "禁止人力车进入"
+    ],
+    "clauses": [
+      "5.19"
+    ],
+    "figures": [
+      "图37"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁21",
+    "names": [
+      "禁止行人进入"
+    ],
+    "clauses": [
+      "5.20"
+    ],
+    "figures": [
+      "图38"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁22",
+    "names": [
+      "禁止某两种车辆驶入"
+    ],
+    "clauses": [
+      "5.21"
+    ],
+    "figures": [
+      "图39"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁23",
+    "names": [
+      "禁止向左转弯"
+    ],
+    "clauses": [
+      "5.22"
+    ],
+    "figures": [
+      "图40"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁24",
+    "names": [
+      "禁止向右转弯"
+    ],
+    "clauses": [
+      "5.22"
+    ],
+    "figures": [
+      "图41"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁25",
+    "names": [
+      "禁止直行"
+    ],
+    "clauses": [
+      "5.23"
+    ],
+    "figures": [
+      "图44"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁26",
+    "names": [
+      "禁止向左和向右转弯"
+    ],
+    "clauses": [
+      "5.24"
+    ],
+    "figures": [
+      "图46"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁27",
+    "names": [
+      "禁止直行和向左转弯"
+    ],
+    "clauses": [
+      "5.25"
+    ],
+    "figures": [
+      "图48"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁28",
+    "names": [
+      "禁止直行和向右转弯"
+    ],
+    "clauses": [
+      "5.25"
+    ],
+    "figures": [
+      "图49"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁29",
+    "names": [
+      "禁止掉头"
+    ],
+    "clauses": [
+      "5.26"
+    ],
+    "figures": [
+      "图51"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁3",
+    "names": [
+      "会车让行"
+    ],
+    "clauses": [
+      "5.4"
+    ],
+    "figures": [
+      "图14"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁30",
+    "names": [
+      "禁止超车"
+    ],
+    "clauses": [
+      "5.27"
+    ],
+    "figures": [
+      "图52"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁31",
+    "names": [
+      "解除禁止超车"
+    ],
+    "clauses": [
+      "5.28"
+    ],
+    "figures": [
+      "图53"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁32",
+    "names": [
+      "禁止车辆停放"
+    ],
+    "clauses": [
+      "5.29"
+    ],
+    "figures": [
+      "图54"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁33",
+    "names": [
+      "禁止车辆长时停放"
+    ],
+    "clauses": [
+      "5.30"
+    ],
+    "figures": [
+      "图57"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁34",
+    "names": [
+      "禁止鸣喇叭"
+    ],
+    "clauses": [
+      "5.31"
+    ],
+    "figures": [
+      "图58"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁35",
+    "names": [
+      "限制宽度"
+    ],
+    "clauses": [
+      "5.32"
+    ],
+    "figures": [
+      "图59"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁36",
+    "names": [
+      "限制高度"
+    ],
+    "clauses": [
+      "5.33"
+    ],
+    "figures": [
+      "图60"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁37",
+    "names": [
+      "限制质量"
+    ],
+    "clauses": [
+      "5.34"
+    ],
+    "figures": [
+      "图62"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁38",
+    "names": [
+      "限制轴重"
+    ],
+    "clauses": [
+      "5.35"
+    ],
+    "figures": [
+      "图63"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁39",
+    "names": [
+      "限制速度"
+    ],
+    "clauses": [
+      "5.36"
+    ],
+    "figures": [
+      "图64"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁4",
+    "names": [
+      "禁止通行"
+    ],
+    "clauses": [
+      "5.5"
+    ],
+    "figures": [
+      "图16"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁40",
+    "names": [
+      "解除限制速度"
+    ],
+    "clauses": [
+      "5.37"
+    ],
+    "figures": [
+      "图66"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁41",
+    "names": [
+      "停车检查"
+    ],
+    "clauses": [
+      "5.38"
+    ],
+    "figures": [
+      "图67"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁42",
+    "names": [
+      "禁止危险物品运输车辆驶入"
+    ],
+    "clauses": [
+      "5.39"
+    ],
+    "figures": [
+      "图69"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁43",
+    "names": [
+      "区域限制速度"
+    ],
+    "clauses": [
+      "5.40"
+    ],
+    "figures": [
+      "图70"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁44",
+    "names": [
+      "区域限制速度解除"
+    ],
+    "clauses": [
+      "5.40"
+    ],
+    "figures": [
+      "图71"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁45",
+    "names": [
+      "区域禁止车辆长时停放"
+    ],
+    "clauses": [
+      "5.40"
+    ],
+    "figures": [
+      "图72"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁46",
+    "names": [
+      "区域禁止车辆长时停放解除"
+    ],
+    "clauses": [
+      "5.40"
+    ],
+    "figures": [
+      "图73"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁47",
+    "names": [
+      "区域禁止车辆停放"
+    ],
+    "clauses": [
+      "5.40"
+    ],
+    "figures": [
+      "图74"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁48",
+    "names": [
+      "区域禁止车辆停放解除"
+    ],
+    "clauses": [
+      "5.40"
+    ],
+    "figures": [
+      "图75"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁5",
+    "names": [
+      "禁止驶入"
+    ],
+    "clauses": [
+      "5.6"
+    ],
+    "figures": [
+      "图17"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁6",
+    "names": [
+      "禁止机动车驶入"
+    ],
+    "clauses": [
+      "5.7"
+    ],
+    "figures": [
+      "图19"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁7",
+    "names": [
+      "禁止大型载客汽车驶入"
+    ],
+    "clauses": [
+      "5.8"
+    ],
+    "figures": [
+      "图22"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁8",
+    "names": [
+      "禁止小型载客汽车驶入"
+    ],
+    "clauses": [
+      "5.8"
+    ],
+    "figures": [
+      "图23"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "禁9",
+    "names": [
+      "禁止载货汽车驶入"
+    ],
+    "clauses": [
+      "5.9"
+    ],
+    "figures": [
+      "图24"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警1",
+    "names": [
+      "交叉路口"
+    ],
+    "clauses": [
+      "7.2"
+    ],
+    "figures": [
+      "图139"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警10",
+    "names": [
+      "注意行人"
+    ],
+    "clauses": [
+      "7.11"
+    ],
+    "figures": [
+      "图157"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警11",
+    "names": [
+      "注意儿童"
+    ],
+    "clauses": [
+      "7.12"
+    ],
+    "figures": [
+      "图158"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警12",
+    "names": [
+      "注意残疾人"
+    ],
+    "clauses": [
+      "7.13"
+    ],
+    "figures": [
+      "图160"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警13",
+    "names": [
+      "注意非机动车"
+    ],
+    "clauses": [
+      "7.14"
+    ],
+    "figures": [
+      "图161"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警14",
+    "names": [
+      "注意电动自行车"
+    ],
+    "clauses": [
+      "7.15"
+    ],
+    "figures": [
+      "图162"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警15",
+    "names": [
+      "注意牲畜"
+    ],
+    "clauses": [
+      "7.16"
+    ],
+    "figures": [
+      "图163"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警16",
+    "names": [
+      "注意野生动物"
+    ],
+    "clauses": [
+      "7.17"
+    ],
+    "figures": [
+      "图164"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警17",
+    "names": [
+      "注意信号灯"
+    ],
+    "clauses": [
+      "7.18"
+    ],
+    "figures": [
+      "图165"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警18",
+    "names": [
+      "注意落石"
+    ],
+    "clauses": [
+      "7.19"
+    ],
+    "figures": [
+      "图166"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警19",
+    "names": [
+      "注意横风"
+    ],
+    "clauses": [
+      "7.20"
+    ],
+    "figures": [
+      "图167"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警2",
+    "names": [
+      "急弯路"
+    ],
+    "clauses": [
+      "7.3"
+    ],
+    "figures": [
+      "图141"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警20",
+    "names": [
+      "易滑"
+    ],
+    "clauses": [
+      "7.21"
+    ],
+    "figures": [
+      "图168"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警21",
+    "names": [
+      "傍山险路"
+    ],
+    "clauses": [
+      "7.22"
+    ],
+    "figures": [
+      "图169"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警22",
+    "names": [
+      "堤坝路"
+    ],
+    "clauses": [
+      "7.23"
+    ],
+    "figures": [
+      "图170"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警23",
+    "names": [
+      "村庄"
+    ],
+    "clauses": [
+      "7.24"
+    ],
+    "figures": [
+      "图171"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警24",
+    "names": [
+      "隧道"
+    ],
+    "clauses": [
+      "7.25"
+    ],
+    "figures": [
+      "图172"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警25",
+    "names": [
+      "驼峰桥"
+    ],
+    "clauses": [
+      "7.26"
+    ],
+    "figures": [
+      "图173"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警26",
+    "names": [
+      "路面不平"
+    ],
+    "clauses": [
+      "7.27"
+    ],
+    "figures": [
+      "图174"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警27",
+    "names": [
+      "减速丘"
+    ],
+    "clauses": [
+      "7.28"
+    ],
+    "figures": [
+      "图175"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警28",
+    "names": [
+      "过水路面(或漫水桥)"
+    ],
+    "clauses": [
+      "7.29"
+    ],
+    "figures": [
+      "图177"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警29",
+    "names": [
+      "有人看守铁路道口"
+    ],
+    "clauses": [
+      "7.30"
+    ],
+    "figures": [
+      "图178"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警3",
+    "names": [
+      "反向弯路"
+    ],
+    "clauses": [
+      "7.4"
+    ],
+    "figures": [
+      "图143"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警30",
+    "names": [
+      "无人看守铁路道口"
+    ],
+    "clauses": [
+      "7.30"
+    ],
+    "figures": [
+      "图179"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警31",
+    "names": [
+      "叉形符号"
+    ],
+    "clauses": [
+      "7.30"
+    ],
+    "figures": [
+      "图180"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警32",
+    "names": [
+      "斜杠符号"
+    ],
+    "clauses": [
+      "7.30"
+    ],
+    "figures": [
+      "图181"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警33",
+    "names": [
+      "事故易发路段"
+    ],
+    "clauses": [
+      "7.31"
+    ],
+    "figures": [
+      "图183"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警34",
+    "names": [
+      "注意障碍物"
+    ],
+    "clauses": [
+      "7.32"
+    ],
+    "figures": [
+      "图184"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警35",
+    "names": [
+      "注意危险"
+    ],
+    "clauses": [
+      "7.33"
+    ],
+    "figures": [
+      "图185"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警36",
+    "names": [
+      "施工"
+    ],
+    "clauses": [
+      "7.34"
+    ],
+    "figures": [
+      "图186"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警37",
+    "names": [
+      "交通事故管理"
+    ],
+    "clauses": [
+      "7.35"
+    ],
+    "figures": [
+      "图187"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警38",
+    "names": [
+      "建议速度"
+    ],
+    "clauses": [
+      "7.36"
+    ],
+    "figures": [
+      "图188"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警39",
+    "names": [
+      "注意潮汐车道"
+    ],
+    "clauses": [
+      "7.37"
+    ],
+    "figures": [
+      "图190"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警4",
+    "names": [
+      "连续弯路"
+    ],
+    "clauses": [
+      "7.5"
+    ],
+    "figures": [
+      "图146"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警40",
+    "names": [
+      "注意保持车距"
+    ],
+    "clauses": [
+      "7.38"
+    ],
+    "figures": [
+      "图191"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警41",
+    "names": [
+      "注意合流"
+    ],
+    "clauses": [
+      "7.39"
+    ],
+    "figures": [
+      "图192"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警42",
+    "names": [
+      "注意车道数变少"
+    ],
+    "clauses": [
+      "7.40"
+    ],
+    "figures": [
+      "图193"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警43",
+    "names": [
+      "避险车道"
+    ],
+    "clauses": [
+      "7.41"
+    ],
+    "figures": [
+      "图195"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警44",
+    "names": [
+      "注意路面结冰、注意雨(雪)天、注意雾天、注意不利气象条件"
+    ],
+    "clauses": [
+      "7.42"
+    ],
+    "figures": [
+      "图197"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警45",
+    "names": [
+      "注意前方车辆排队"
+    ],
+    "clauses": [
+      "7.43"
+    ],
+    "figures": [
+      "图198"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警46",
+    "names": [
+      "线形诱导标"
+    ],
+    "clauses": [
+      "7.44"
+    ],
+    "figures": [
+      "图199"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警47",
+    "names": [
+      "注意积水"
+    ],
+    "clauses": [
+      "7.45"
+    ],
+    "figures": [
+      "图201"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警5",
+    "names": [
+      "陡坡"
+    ],
+    "clauses": [
+      "7.6"
+    ],
+    "figures": [
+      "图149"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警6",
+    "names": [
+      "连续下坡"
+    ],
+    "clauses": [
+      "7.7"
+    ],
+    "figures": [
+      "图151"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警7",
+    "names": [
+      "窄路"
+    ],
+    "clauses": [
+      "7.8"
+    ],
+    "figures": [
+      "图152"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警8",
+    "names": [
+      "窄桥"
+    ],
+    "clauses": [
+      "7.9"
+    ],
+    "figures": [
+      "图155"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "警9",
+    "names": [
+      "双向交通"
+    ],
+    "clauses": [
+      "7.10"
+    ],
+    "figures": [
+      "图156"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "路1",
+    "names": [
+      "交叉路口图形式"
+    ],
+    "clauses": [
+      "8.3.2"
+    ],
+    "figures": [
+      "图205"
+    ],
+    "drawings": [
+      "E.167a",
+      "E.167b",
+      "E.167c",
+      "E.167d"
+    ]
+  },
+  {
+    "code": "路10",
+    "names": [
+      "行政区划分界"
+    ],
+    "clauses": [
+      "8.4.2"
+    ],
+    "figures": [
+      "图215"
+    ],
+    "drawings": [
+      "E.172"
+    ]
+  },
+  {
+    "code": "路11",
+    "names": [
+      "道路管理分界"
+    ],
+    "clauses": [
+      "8.4.2"
+    ],
+    "figures": [
+      "图216"
+    ],
+    "drawings": [
+      "E.175"
+    ]
+  },
+  {
+    "code": "路12",
+    "names": [
+      "地点识别"
+    ],
+    "clauses": [
+      "8.4.3"
+    ],
+    "figures": [
+      "图217"
+    ],
+    "drawings": [
+      "E.176a",
+      "E.176b",
+      "E.176c",
+      "E.176d",
+      "E.176e",
+      "E.176f"
+    ]
+  },
+  {
+    "code": "路13",
+    "names": [
+      "停车场(区)"
+    ],
+    "clauses": [
+      "8.5.1"
+    ],
+    "figures": [
+      "图219"
+    ],
+    "drawings": [
+      "E.177a",
+      "E.177b"
+    ]
+  },
+  {
+    "code": "路14",
+    "names": [
+      "错车道"
+    ],
+    "clauses": [
+      "8.5.2"
+    ],
+    "figures": [
+      "图221"
+    ],
+    "drawings": [
+      "E.178"
+    ]
+  },
+  {
+    "code": "路15",
+    "names": [
+      "港湾式紧急停车带"
+    ],
+    "clauses": [
+      "8.5.3"
+    ],
+    "figures": [
+      "图222"
+    ],
+    "drawings": [
+      "E.179"
+    ]
+  },
+  {
+    "code": "路16",
+    "names": [
+      "人行天桥"
+    ],
+    "clauses": [
+      "8.5.4"
+    ],
+    "figures": [
+      "图224"
+    ],
+    "drawings": [
+      "E.180"
+    ]
+  },
+  {
+    "code": "路17",
+    "names": [
+      "人行地下通道"
+    ],
+    "clauses": [
+      "8.5.4"
+    ],
+    "figures": [
+      "图225"
+    ],
+    "drawings": [
+      "E.181"
+    ]
+  },
+  {
+    "code": "路18",
+    "names": [
+      "无障碍设施"
+    ],
+    "clauses": [
+      "8.5.5"
+    ],
+    "figures": [
+      "图227"
+    ],
+    "drawings": [
+      "E.182"
+    ]
+  },
+  {
+    "code": "路19",
+    "names": [
+      "服务站"
+    ],
+    "clauses": [
+      "8.5.6"
+    ],
+    "figures": [
+      "图228"
+    ],
+    "drawings": [
+      "E.183"
+    ]
+  },
+  {
+    "code": "路2",
+    "names": [
+      "环岛图形式"
+    ],
+    "clauses": [
+      "8.3.2"
+    ],
+    "figures": [
+      "图206"
+    ],
+    "drawings": [
+      "E.168"
+    ]
+  },
+  {
+    "code": "路20",
+    "names": [
+      "停车点"
+    ],
+    "clauses": [
+      "8.5.7"
+    ],
+    "figures": [
+      "图230"
+    ],
+    "drawings": [
+      "E.184"
+    ]
+  },
+  {
+    "code": "路21",
+    "names": [
+      "观景台"
+    ],
+    "clauses": [
+      "8.5.8"
+    ],
+    "figures": [
+      "图232"
+    ],
+    "drawings": [
+      "E.185"
+    ]
+  },
+  {
+    "code": "路22",
+    "names": [
+      "应急避难设施(场所)"
+    ],
+    "clauses": [
+      "8.5.9"
+    ],
+    "figures": [
+      "图234"
+    ],
+    "drawings": [
+      "E.186"
+    ]
+  },
+  {
+    "code": "路23",
+    "names": [
+      "超限检测站"
+    ],
+    "clauses": [
+      "8.5.10"
+    ],
+    "figures": [
+      "图236"
+    ],
+    "drawings": [
+      "E.187a",
+      "E.187b"
+    ]
+  },
+  {
+    "code": "路24",
+    "names": [
+      "绕行"
+    ],
+    "clauses": [
+      "8.6.1"
+    ],
+    "figures": [
+      "图237"
+    ],
+    "drawings": [
+      "E.187b"
+    ]
+  },
+  {
+    "code": "路25",
+    "names": [
+      "此路不通"
+    ],
+    "clauses": [
+      "8.6.2"
+    ],
+    "figures": [
+      "图239"
+    ],
+    "drawings": [
+      "E.188"
+    ]
+  },
+  {
+    "code": "路26",
+    "names": [
+      "隧道出口距离"
+    ],
+    "clauses": [
+      "8.6.3"
+    ],
+    "figures": [
+      "图240"
+    ],
+    "drawings": [
+      "E.189a",
+      "E.189b",
+      "E.189c",
+      "E.189d",
+      "E.189e",
+      "E.189f"
+    ]
+  },
+  {
+    "code": "路27",
+    "names": [
+      "方向标志"
+    ],
+    "clauses": [
+      "8.6.4"
+    ],
+    "figures": [
+      "图241"
+    ],
+    "drawings": [
+      "E.190"
+    ]
+  },
+  {
+    "code": "路28",
+    "names": [
+      "里程牌"
+    ],
+    "clauses": [
+      "8.6.5"
+    ],
+    "figures": [
+      "图244"
+    ],
+    "drawings": [
+      "E.192"
+    ]
+  },
+  {
+    "code": "路29",
+    "names": [
+      "入口预告(进入后2个方向)"
+    ],
+    "clauses": [
+      "9.3.1"
+    ],
+    "figures": [
+      "图250"
+    ],
+    "drawings": [
+      "E.194a",
+      "E.194b",
+      "E.194c"
+    ]
+  },
+  {
+    "code": "路3",
+    "names": [
+      "堆叠式"
+    ],
+    "clauses": [
+      "8.3.2"
+    ],
+    "figures": [
+      "图207"
+    ],
+    "drawings": [
+      "E.169a",
+      "E.169b"
+    ]
+  },
+  {
+    "code": "路30",
+    "names": [
+      "入口预告(进入后1个方向)"
+    ],
+    "clauses": [
+      "9.3.1"
+    ],
+    "figures": [
+      "图251"
+    ],
+    "drawings": [
+      "E.195a",
+      "E.195b",
+      "E.195c"
+    ]
+  },
+  {
+    "code": "路31",
+    "names": [
+      "无编号高速公路或城市快速路入口预告"
+    ],
+    "clauses": [
+      "9.3.1"
+    ],
+    "figures": [
+      "图252"
+    ],
+    "drawings": [
+      "E.196a",
+      "E.196b",
+      "E.196c"
+    ]
+  },
+  {
+    "code": "路32",
+    "names": [
+      "两条高速公路路段重合的入口预告"
+    ],
+    "clauses": [
+      "9.3.1"
+    ],
+    "figures": [
+      "图253"
+    ],
+    "drawings": [
+      "E.197a",
+      "E.197b",
+      "E.197c",
+      "E.197d",
+      "E.197e",
+      "E.197f"
+    ]
+  },
+  {
+    "code": "路33",
+    "names": [
+      "地点、方向"
+    ],
+    "clauses": [
+      "9.3.2"
+    ],
+    "figures": [
+      "图254a"
+    ],
+    "drawings": [
+      "E.198a",
+      "E.198b"
+    ]
+  },
+  {
+    "code": "路34",
+    "names": [
+      "带编号信息的地点、方向"
+    ],
+    "clauses": [
+      "9.3.2"
+    ],
+    "figures": [
+      "图254b"
+    ],
+    "drawings": [
+      "E.199a",
+      "E.199b"
+    ]
+  },
+  {
+    "code": "路35",
+    "names": [
+      "带编号、方向信息的地点、方向"
+    ],
+    "clauses": [
+      "9.3.2"
+    ],
+    "figures": [
+      "图254c"
+    ],
+    "drawings": [
+      "E.200a",
+      "E.200b"
+    ]
+  },
+  {
+    "code": "路36",
+    "names": [
+      "命名编号"
+    ],
+    "clauses": [
+      "9.3.4"
+    ],
+    "figures": [
+      "图257"
+    ],
+    "drawings": [
+      "E.202a",
+      "E.202b"
+    ]
+  },
+  {
+    "code": "路37",
+    "names": [
+      "路名"
+    ],
+    "clauses": [
+      "9.3.5"
+    ],
+    "figures": [
+      "图259"
+    ],
+    "drawings": [
+      "E.203"
+    ]
+  },
+  {
+    "code": "路38",
+    "names": [
+      "地点距离"
+    ],
+    "clauses": [
+      "9.3.6"
+    ],
+    "figures": [
+      "图260"
+    ],
+    "drawings": [
+      "E.204a",
+      "E.204b"
+    ]
+  },
+  {
+    "code": "路39",
+    "names": [
+      "城市区域多个出口时地点距离"
+    ],
+    "clauses": [
+      "9.3.6"
+    ],
+    "figures": [
+      "图261"
+    ],
+    "drawings": [
+      "E.205a",
+      "E.205b"
+    ]
+  },
+  {
+    "code": "路4",
+    "names": [
+      "车道式"
+    ],
+    "clauses": [
+      "8.3.2"
+    ],
+    "figures": [
+      "图208"
+    ],
+    "drawings": [
+      "E.170"
+    ]
+  },
+  {
+    "code": "路40",
+    "names": [
+      "同时指引前方到达道路上的地点距离"
+    ],
+    "clauses": [
+      "9.3.6"
+    ],
+    "figures": [
+      "图262"
+    ],
+    "drawings": [
+      "E.206a",
+      "E.206b"
+    ]
+  },
+  {
+    "code": "路41",
+    "names": [
+      "出口编号"
+    ],
+    "clauses": [
+      "9.3.7"
+    ],
+    "figures": [
+      "图263"
+    ],
+    "drawings": [
+      "E.207a",
+      "E.207b",
+      "E.207c"
+    ]
+  },
+  {
+    "code": "路42",
+    "names": [
+      "一般互通式立体交叉出口后道路有编号的出口预告"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图264"
+    ],
+    "drawings": [
+      "E.208a",
+      "E.208b"
+    ]
+  },
+  {
+    "code": "路43",
+    "names": [
+      "一般互通式立体交叉出口后道路有编号的出口方向"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图264"
+    ],
+    "drawings": [
+      "E.209"
+    ]
+  },
+  {
+    "code": "路44",
+    "names": [
+      "一般互通式立体交叉出口后道路无编号的出口预告"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图265"
+    ],
+    "drawings": [
+      "E.210a",
+      "E.210b"
+    ]
+  },
+  {
+    "code": "路45",
+    "names": [
+      "一般互通式立体交叉出口后道路无编号的出口方向"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图265"
+    ],
+    "drawings": [
+      "E.211"
+    ]
+  },
+  {
+    "code": "路46",
+    "names": [
+      "枢纽互通式立体交叉的出口预告"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图266"
+    ],
+    "drawings": [
+      "E.212a",
+      "E.212b"
+    ]
+  },
+  {
+    "code": "路47",
+    "names": [
+      "枢纽互通式立体交叉出口方向"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图267"
+    ],
+    "drawings": [
+      "E.213a",
+      "E.213b",
+      "E.213c"
+    ]
+  },
+  {
+    "code": "路48",
+    "names": [
+      "直出车道出口方向"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图270"
+    ],
+    "drawings": [
+      "E.215a",
+      "E.215b"
+    ]
+  },
+  {
+    "code": "路49",
+    "names": [
+      "道路分岔预告"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图271a"
+    ],
+    "drawings": [
+      "E.216"
+    ]
+  },
+  {
+    "code": "路5",
+    "names": [
+      "道路编号"
+    ],
+    "clauses": [
+      "8.3.3"
+    ],
+    "figures": [
+      "图210"
+    ],
+    "drawings": [
+      "E.171"
+    ]
+  },
+  {
+    "code": "路50",
+    "names": [
+      "双出口枢纽式互通立体交叉的出口预告"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图271b"
+    ],
+    "drawings": [
+      "E.217"
+    ]
+  },
+  {
+    "code": "路51",
+    "names": [
+      "出口匝道为2条车道枢纽式互通立体交叉的出口方向"
+    ],
+    "clauses": [
+      "9.3.8"
+    ],
+    "figures": [
+      "图271c"
+    ],
+    "drawings": [
+      "E.218"
+    ]
+  },
+  {
+    "code": "路52",
+    "names": [
+      "300 m、200 m、100 m 出口预告"
+    ],
+    "clauses": [
+      "9.3.9"
+    ],
+    "figures": [
+      "图274"
+    ],
+    "drawings": [
+      "E.219a",
+      "E.219b"
+    ]
+  },
+  {
+    "code": "路53",
+    "names": [
+      "出口"
+    ],
+    "clauses": [
+      "9.3.10"
+    ],
+    "figures": [
+      "图275"
+    ],
+    "drawings": [
+      "E.220a",
+      "E.220b"
+    ]
+  },
+  {
+    "code": "路54",
+    "names": [
+      "下一出口预告"
+    ],
+    "clauses": [
+      "9.3.11"
+    ],
+    "figures": [
+      "图276"
+    ],
+    "drawings": [
+      "E.221a",
+      "E.221b"
+    ]
+  },
+  {
+    "code": "路55",
+    "names": [
+      "高速公路起点"
+    ],
+    "clauses": [
+      "9.4.1"
+    ],
+    "figures": [
+      "图278"
+    ],
+    "drawings": [
+      "E.222a",
+      "E.222b"
+    ]
+  },
+  {
+    "code": "路56",
+    "names": [
+      "无编号的高速公路或城市快速路起点"
+    ],
+    "clauses": [
+      "9.4.1"
+    ],
+    "figures": [
+      "图279"
+    ],
+    "drawings": [
+      "E.223"
+    ]
+  },
+  {
+    "code": "路57",
+    "names": [
+      "终点预告"
+    ],
+    "clauses": [
+      "9.4.2"
+    ],
+    "figures": [
+      "图280"
+    ],
+    "drawings": [
+      "E.224a",
+      "E.224b"
+    ]
+  },
+  {
+    "code": "路58",
+    "names": [
+      "无编号的高速公路或城市快速路终点预告"
+    ],
+    "clauses": [
+      "9.4.2"
+    ],
+    "figures": [
+      "图281"
+    ],
+    "drawings": [
+      "E.225a",
+      "E.225b"
+    ]
+  },
+  {
+    "code": "路59",
+    "names": [
+      "国家高速公路、省级高速公路终点"
+    ],
+    "clauses": [
+      "9.4.3"
+    ],
+    "figures": [
+      "图282"
+    ],
+    "drawings": [
+      "E.226"
+    ]
+  },
+  {
+    "code": "路6",
+    "names": [
+      "路名"
+    ],
+    "clauses": [
+      "8.3.3"
+    ],
+    "figures": [
+      "图211"
+    ],
+    "drawings": [
+      "E.172"
+    ]
+  },
+  {
+    "code": "路60",
+    "names": [
+      "无编号的高速公路或城市快速路终点"
+    ],
+    "clauses": [
+      "9.4.3"
+    ],
+    "figures": [
+      "图283"
+    ],
+    "drawings": [
+      "E.227"
+    ]
+  },
+  {
+    "code": "路61",
+    "names": [
+      "道路交通信息"
+    ],
+    "clauses": [
+      "9.4.4"
+    ],
+    "figures": [
+      "图284"
+    ],
+    "drawings": [
+      "E.228"
+    ]
+  },
+  {
+    "code": "路62",
+    "names": [
+      "里程牌"
+    ],
+    "clauses": [
+      "9.4.5"
+    ],
+    "figures": [
+      "图285"
+    ],
+    "drawings": [
+      "E.229"
+    ]
+  },
+  {
+    "code": "路63",
+    "names": [
+      "无编号的高速公路或城市快速路里程牌"
+    ],
+    "clauses": [
+      "9.4.5"
+    ],
+    "figures": [
+      "图286"
+    ],
+    "drawings": [
+      "E.230"
+    ]
+  },
+  {
+    "code": "路64",
+    "names": [
+      "百米牌"
+    ],
+    "clauses": [
+      "9.4.5"
+    ],
+    "figures": [
+      "图287"
+    ],
+    "drawings": [
+      "E.231a",
+      "E.231b"
+    ]
+  },
+  {
+    "code": "路65",
+    "names": [
+      "停车领卡"
+    ],
+    "clauses": [
+      "9.4.6"
+    ],
+    "figures": [
+      "图288"
+    ],
+    "drawings": [
+      "E.232"
+    ]
+  },
+  {
+    "code": "路66",
+    "names": [
+      "特殊天气建议速度"
+    ],
+    "clauses": [
+      "9.4.7"
+    ],
+    "figures": [
+      "图289"
+    ],
+    "drawings": [
+      "E.233"
+    ]
+  },
+  {
+    "code": "路67",
+    "names": [
+      "紧急电话"
+    ],
+    "clauses": [
+      "9.5.1"
+    ],
+    "figures": [
+      "图291"
+    ],
+    "drawings": [
+      "E.234"
+    ]
+  },
+  {
+    "code": "路68",
+    "names": [
+      "电话位置指示"
+    ],
+    "clauses": [
+      "9.5.1"
+    ],
+    "figures": [
+      "图292"
+    ],
+    "drawings": [
+      "E.235a",
+      "E.235b",
+      "E.235c"
+    ]
+  },
+  {
+    "code": "路69",
+    "names": [
+      "救援电话"
+    ],
+    "clauses": [
+      "9.5.2"
+    ],
+    "figures": [
+      "图293"
+    ],
+    "drawings": [
+      "E.236"
+    ]
+  },
+  {
+    "code": "路7",
+    "names": [
+      "道路名称方向"
+    ],
+    "clauses": [
+      "8.3.3"
+    ],
+    "figures": [
+      "图212"
+    ],
+    "drawings": [
+      "E.173a",
+      "E.173b",
+      "E.173c",
+      "E.173d"
+    ]
+  },
+  {
+    "code": "路70",
+    "names": [
+      "设有电子不停车收费(ETC)车道的收费站预告及收费站"
+    ],
+    "clauses": [
+      "9.5.3"
+    ],
+    "figures": [
+      "图294"
+    ],
+    "drawings": [
+      "E.237a",
+      "E.237b",
+      "E.237c"
+    ]
+  },
+  {
+    "code": "路71",
+    "names": [
+      "电子不停车收费(ETC)车道指引"
+    ],
+    "clauses": [
+      "9.5.4"
+    ],
+    "figures": [
+      "图295"
+    ],
+    "drawings": [
+      "E.238"
+    ]
+  },
+  {
+    "code": "路72",
+    "names": [
+      "电子不停车收费(ETC)车道"
+    ],
+    "clauses": [
+      "9.5.5"
+    ],
+    "figures": [
+      "图296a"
+    ],
+    "drawings": [
+      "E.239"
+    ]
+  },
+  {
+    "code": "路73",
+    "names": [
+      "人工收费车道"
+    ],
+    "clauses": [
+      "9.5.5"
+    ],
+    "figures": [
+      "图296b"
+    ],
+    "drawings": [
+      "E.240"
+    ]
+  },
+  {
+    "code": "路74",
+    "names": [
+      "绿色通道"
+    ],
+    "clauses": [
+      "9.5.5"
+    ],
+    "figures": [
+      "图296c"
+    ],
+    "drawings": [
+      "E.241"
+    ]
+  },
+  {
+    "code": "路75",
+    "names": [
+      "服务区预告"
+    ],
+    "clauses": [
+      "9.5.6"
+    ],
+    "figures": [
+      "图298"
+    ],
+    "drawings": [
+      "E.242a",
+      "E.242b",
+      "E.242c"
+    ]
+  },
+  {
+    "code": "路76",
+    "names": [
+      "停车区预告"
+    ],
+    "clauses": [
+      "9.5.7"
+    ],
+    "figures": [
+      "图299"
+    ],
+    "drawings": [
+      "E.243a",
+      "E.243b",
+      "E.243c"
+    ]
+  },
+  {
+    "code": "路77",
+    "names": [
+      "爬坡车道"
+    ],
+    "clauses": [
+      "9.5.8"
+    ],
+    "figures": [
+      "图300"
+    ],
+    "drawings": [
+      "E.244a",
+      "E.244b",
+      "E.244c",
+      "E.244d"
+    ]
+  },
+  {
+    "code": "路8",
+    "names": [
+      "地点距离"
+    ],
+    "clauses": [
+      "8.3.4"
+    ],
+    "figures": [
+      "图213"
+    ],
+    "drawings": [
+      "E.174a",
+      "E.174b"
+    ]
+  },
+  {
+    "code": "路9",
+    "names": [
+      "地名"
+    ],
+    "clauses": [
+      "8.4.1"
+    ],
+    "figures": [
+      "图214"
+    ],
+    "drawings": [
+      "E.172"
+    ]
+  },
+  {
+    "code": "辅1",
+    "names": [
+      "时间范围"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图325"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅10",
+    "names": [
+      "向右100 m"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图334"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅11",
+    "names": [
+      "某区域内"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图335"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅12",
+    "names": [
+      "距离某地200 m"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图336"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅13",
+    "names": [
+      "长度"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图337"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅14",
+    "names": [
+      "学校"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图339"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅15",
+    "names": [
+      "海关"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图340"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅16",
+    "names": [
+      "事故"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图341"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅17",
+    "names": [
+      "塌方"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图342"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅18",
+    "names": [
+      "教练车行驶路线"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图343"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅19",
+    "names": [
+      "驾驶考试路线"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图344"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅2",
+    "names": [
+      "公交车除外"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图326"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅20",
+    "names": [
+      "组合辅助标志"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图345"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅3",
+    "names": [
+      "机动车"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图327"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅4",
+    "names": [
+      "货车"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图328"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅5",
+    "names": [
+      "货车、拖拉机"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图329"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅6",
+    "names": [
+      "行驶方向"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图330"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅7",
+    "names": [
+      "向前200 m"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图331"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅8",
+    "names": [
+      "向左100 m"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图332"
+    ],
+    "drawings": []
+  },
+  {
+    "code": "辅9",
+    "names": [
+      "向左、向右"
+    ],
+    "clauses": [
+      "12.2"
+    ],
+    "figures": [
+      "图333"
+    ],
+    "drawings": []
+  }
+]

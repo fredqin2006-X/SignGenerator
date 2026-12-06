@@ -1,0 +1,412 @@
+{
+  "code": "路26",
+  "name": "隧道出口距离",
+  "clause": "8.6.3",
+  "usage": {
+    "id": "L26-014",
+    "type": "usage",
+    "page": 118,
+    "printed_page": 106,
+    "sign_code": "路26",
+    "fit": "new",
+    "template": null,
+    "proposed_workspace": "地点距离标识",
+    "reason": "路26 隧道出口距离标志的版面为隧道拱图形（分右弯、直行、左弯）加距离数字“3 km/2 km/1 km”，并有横向、竖向两种版式；现有模板中没有隧道图形，destination-distance 是多行“地名+距离”，无法画出该版面，建议在地点距离标识工作区新增模板。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L26-001",
+      "type": "clause",
+      "page": 118,
+      "printed_page": 106,
+      "clause": "8.6.3",
+      "title": "隧道出口距离标志（路 26）",
+      "quote": "用以告知到前方隧道出口的距离，见图 240。长度超过 5 km 的特长隧道内，从距离隧道出口 3 km 处起，可设置 3 km、2 km、1 km 的隧道出口距离标志。图 240a)、图 240b)和图 240c)可设在隧道顶部，图 240d)、图 240e)和图 240f)可设在隧道侧壁或紧急停车带迎车面的洞壁。版面中隧道曲线的转弯方向应与实际情况相对应。",
+      "level": "可",
+      "topics": [
+        "info",
+        "placement",
+        "symbol"
+      ],
+      "signs": [
+        "路26"
+      ],
+      "refs": [
+        "图240"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "条款完整结束于第 118 页；数字与 km 之间的空格按图照录。",
+      "task": "L26",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L26-002",
+      "type": "figure",
+      "page": 119,
+      "printed_page": 107,
+      "number": "图240",
+      "sub": "a",
+      "caption": "隧道出口距离（路 26）",
+      "signs": [
+        "路26"
+      ],
+      "description": "横向圆角矩形版面，蓝底、白色衬边与白色边框。左侧为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内右弯，路上有白色虚线中心线；右侧为大号白色数字“2”和“km”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-003",
+      "type": "figure",
+      "page": 119,
+      "printed_page": 107,
+      "number": "图240",
+      "sub": "b",
+      "caption": "隧道出口距离（路 26）",
+      "signs": [
+        "路26"
+      ],
+      "description": "横向圆角矩形版面，蓝底、白色衬边与白色边框。左侧为蓝色隧道图形：半圆形隧道拱，拱内一条白色直行道路，白色虚线中心线居中；右侧为大号白色数字“2”和“km”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-004",
+      "type": "figure",
+      "page": 119,
+      "printed_page": 107,
+      "number": "图240",
+      "sub": "c",
+      "caption": "隧道出口距离（路 26）",
+      "signs": [
+        "路26"
+      ],
+      "description": "横向圆角矩形版面，蓝底、白色衬边与白色边框。左侧为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内左弯，路上有白色虚线中心线；右侧为大号白色数字“2”和“km”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-005",
+      "type": "figure",
+      "page": 119,
+      "printed_page": 107,
+      "number": "图240",
+      "sub": "d",
+      "caption": "隧道出口距离（路 26）",
+      "signs": [
+        "路26"
+      ],
+      "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内右弯，路上有白色虚线中心线；下半部左侧为大号白色数字“2”，右侧为“km”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-006",
+      "type": "figure",
+      "page": 119,
+      "printed_page": 107,
+      "number": "图240",
+      "sub": "e",
+      "caption": "隧道出口距离（路 26）",
+      "signs": [
+        "路26"
+      ],
+      "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部为蓝色隧道图形：半圆形隧道拱，拱内一条白色直行道路，白色虚线中心线居中；下半部左侧为大号白色数字“2”，右侧为“km”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-007",
+      "type": "figure",
+      "page": 119,
+      "printed_page": 107,
+      "number": "图240",
+      "sub": "f",
+      "caption": "隧道出口距离（路 26）",
+      "signs": [
+        "路26"
+      ],
+      "description": "竖向圆角矩形版面，蓝底、白色衬边与白色边框。上半部为蓝色隧道图形：半圆形隧道拱，拱内一条白色道路向隧道内左弯，路上有白色虚线中心线；下半部左侧为大号白色数字“2”，右侧为“km”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L26",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L26-008",
+      "type": "drawing",
+      "page": 289,
+      "printed_page": 277,
+      "figure": "E.189",
+      "sub": "a",
+      "caption": "对应路 26 的制作图例",
+      "sign_codes": [
+        "路26"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "1.6h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.16h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.16h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "左侧为半圆形隧道拱图形，拱内一条道路向隧道内右弯，路上有白色虚线中心线（对应图 240a)）",
+        "右侧一个竖长方形框和一个横长方形框，对应“2 km”文字位置"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 1.6h，已写入 outline.height；右下方 0.16h 为网格间距，单独一段尺寸线，不属于 h 尺寸链。",
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-009",
+      "type": "drawing",
+      "page": 289,
+      "printed_page": 277,
+      "figure": "E.189",
+      "sub": "b",
+      "caption": "对应路 26 的制作图例",
+      "sign_codes": [
+        "路26"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "1.6h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.16h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.16h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "左侧为半圆形隧道拱图形，拱内一条直行道路，白色虚线中心线居中（对应图 240b)）",
+        "右侧一个竖长方形框和一个横长方形框，对应“2 km”文字位置"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 1.6h，已写入 outline.height；右下方 0.16h 为网格间距，单独一段尺寸线，不属于 h 尺寸链。",
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-010",
+      "type": "drawing",
+      "page": 289,
+      "printed_page": 277,
+      "figure": "E.189",
+      "sub": "c",
+      "caption": "对应路 26 的制作图例",
+      "sign_codes": [
+        "路26"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "1.6h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.16h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.16h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "左侧为半圆形隧道拱图形，拱内一条道路向隧道内左弯，路上有白色虚线中心线（对应图 240c)）",
+        "右侧一个竖长方形框和一个横长方形框，对应“2 km”文字位置"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 1.6h，已写入 outline.height；右下方 0.16h 为网格间距，单独一段尺寸线，不属于 h 尺寸链。",
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-011",
+      "type": "drawing",
+      "page": 290,
+      "printed_page": 278,
+      "figure": "E.189",
+      "sub": "d",
+      "caption": "对应路 26 的制作图例（续）",
+      "sign_codes": [
+        "路26"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "2.8h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.28h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.28h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "上半部为半圆形隧道拱图形，拱内一条道路向隧道内右弯，路上有白色虚线中心线（对应图 240d)）",
+        "下半部左侧一个竖长方形框、右侧一个横长方形框，对应“2 km”文字位置"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 2.8h，已写入 outline.height；右下方 0.28h 为网格间距，单独一段尺寸线。",
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-012",
+      "type": "drawing",
+      "page": 290,
+      "printed_page": 278,
+      "figure": "E.189",
+      "sub": "e",
+      "caption": "对应路 26 的制作图例（续）",
+      "sign_codes": [
+        "路26"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "2.8h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.28h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.28h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "上半部为半圆形隧道拱图形，拱内一条直行道路，白色虚线中心线居中（对应图 240e)）",
+        "下半部左侧一个竖长方形框、右侧一个横长方形框，对应“2 km”文字位置"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 2.8h，已写入 outline.height；右下方 0.28h 为网格间距，单独一段尺寸线。",
+      "task": "L26",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L26-013",
+      "type": "drawing",
+      "page": 291,
+      "printed_page": 279,
+      "figure": "E.189",
+      "sub": "f",
+      "caption": "对应路 26 的制作图例（续）",
+      "sign_codes": [
+        "路26"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "2.8h",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "0.28h",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 0.28h",
+        "矩形版面，四角圆角，外缘为衬边与白色内边框（宽度未标注）",
+        "上半部为半圆形隧道拱图形，拱内一条道路向隧道内左弯，路上有白色虚线中心线（对应图 240f)）",
+        "下半部左侧一个竖长方形框、右侧一个横长方形框，对应“2 km”文字位置"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "无横向总长标注，outline.width 为 null"
+      ],
+      "notes": "图上仅左侧有一条总尺寸线，标注 2.8h，已写入 outline.height；右下方 0.28h 为网格间距。同页下方 E.190、E.191、E.192 属其他标志，未抽取。",
+      "task": "L26",
+      "task_kind": "sign"
+    }
+  ]
+}

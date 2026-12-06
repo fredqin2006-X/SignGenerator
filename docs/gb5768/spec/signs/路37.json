@@ -1,0 +1,130 @@
+{
+  "code": "路37",
+  "name": "路名",
+  "clause": "9.3.5",
+  "usage": {
+    "id": "L37-004",
+    "type": "usage",
+    "page": 129,
+    "printed_page": 117,
+    "sign_code": "路37",
+    "fit": "exact",
+    "template": "urban-expressway-road-name",
+    "proposed_workspace": null,
+    "reason": "路37 为城市快速路的路名标志，图259 给出绿底白字圆角矩形内一排路名文字（如“北四环”）的版式；与 urban-expressway-road-name 模板（无编号城市快速路的路名标志）完全对应。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L37",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L37-001",
+      "type": "clause",
+      "page": 129,
+      "printed_page": 117,
+      "clause": "9.3.5",
+      "title": "路名标志（路 37）",
+      "quote": "用以表明城市快速路的名称，见图 259。设在城市快速路互通式立体交叉加速车道的渐变段终点后适当位置作为确认标志，也可在主线重复设置。",
+      "level": "可",
+      "topics": [
+        "info",
+        "placement"
+      ],
+      "signs": [
+        "路37"
+      ],
+      "refs": [
+        "图259"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L37",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L37-002",
+      "type": "figure",
+      "page": 129,
+      "printed_page": 117,
+      "number": "图259",
+      "sub": null,
+      "caption": "路名（路 37）",
+      "signs": [
+        "路37"
+      ],
+      "description": "路名标志示例：绿底白字的圆角矩形版面，带白色衬边和白色边框，版面中央一排三个白色汉字“北四环”。本图无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L37",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L37-003",
+      "type": "drawing",
+      "page": 305,
+      "printed_page": 293,
+      "figure": "E.203",
+      "sub": null,
+      "caption": "对应路 37 的制作图例",
+      "sign_codes": [
+        "路37"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "4.6h",
+        "height": "2.2h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "4.6h",
+          "values": [
+            "0.2h",
+            "0.4h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.4h",
+            "0.2h"
+          ],
+          "note": "从左到右：衬边 0.2h、白边框 0.4h、第一个字格 1h、字格间距 0.2h、第二个字格 1h、字格间距 0.2h、第三个字格 1h、白边框 0.4h、衬边 0.2h。两端的 0.2h 很窄，标注写在尺寸线外侧并用箭头指入。之和 4.6h，与下方总长一致。"
+        },
+        {
+          "side": "left",
+          "total": "2.2h",
+          "values": [
+            "0.2h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "0.2h"
+          ],
+          "note": "从上到下：衬边 0.2h、白边框 0.4h、字格高 1h、白边框 0.4h、衬边 0.2h。两端 0.2h 的标注用箭头指入。之和 2.2h，与右侧总长一致。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，4.6h×2.2h，四角圆角（未标注半径），外缘为衬边和白边框",
+        "版面内一排三个 1h×1h 的空白字格，字格间距 0.2h，左右两侧至边框各 0.4h，上下两侧至边框各 0.4h",
+        "无箭头、无方位框、无分隔线；制作图为黑白线稿，未标注颜色"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图右侧标注总高 2.2h、下方标注总长 4.6h，已分别写入 outline.height / outline.width 及对应链的 total。图题在制作图下方为“图 E.203　对应路 37 的制作图例”。",
+      "task": "L37",
+      "task_kind": "sign"
+    }
+  ]
+}

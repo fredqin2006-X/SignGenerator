@@ -1,0 +1,193 @@
+{
+  "code": "路13",
+  "name": "停车场(区)",
+  "clause": "8.5.1",
+  "usage": {
+    "id": "L13-007",
+    "type": "usage",
+    "page": 112,
+    "printed_page": 100,
+    "sign_code": "路13",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "路13 停车场（区）标志的版面固定：蓝色圆角正方形内为白色“P”，或“P”上方加一个向上箭头，没有地名、编号、距离等可编辑内容。现有模板都以可编辑的文字、编号或箭头组合为核心，不适合套用。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L13",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L13-001",
+      "type": "clause",
+      "page": 112,
+      "printed_page": 100,
+      "clause": "8.5.1",
+      "title": "停车场（区）标志（路 13）",
+      "quote": "用以指引停车场（区），设在停车场（区）入口附近。图 219a)为露天停车场；图 219b)为室内停车场。必要时，可设置预告标志，示例见图 220。",
+      "level": "可",
+      "topics": [
+        "info",
+        "placement"
+      ],
+      "signs": [
+        "路13"
+      ],
+      "refs": [
+        "图219",
+        "图220"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L13",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L13-002",
+      "type": "figure",
+      "page": 112,
+      "printed_page": 100,
+      "number": "图219",
+      "sub": "a",
+      "caption": "停车场（区）（路 13）",
+      "signs": [
+        "路13"
+      ],
+      "description": "蓝底白字白边框的圆角正方形标志，版面中央为一个白色大写字母“P”，表示露天停车场。无汉字、无箭头、无编号牌、无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L13",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L13-003",
+      "type": "figure",
+      "page": 112,
+      "printed_page": 100,
+      "number": "图219",
+      "sub": "b",
+      "caption": "停车场（区）（路 13）",
+      "signs": [
+        "路13"
+      ],
+      "description": "蓝底白字白边框的圆角正方形标志，版面中央为一个白色向上箭头，箭头下方为一个白色大写字母“P”，表示室内停车场。无编号牌、无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L13",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L13-004",
+      "type": "figure",
+      "page": 112,
+      "printed_page": 100,
+      "number": "图220",
+      "sub": null,
+      "caption": "停车场标志加辅助标志示例",
+      "signs": [
+        "路13"
+      ],
+      "description": "上方为蓝底白字白边框的圆角正方形停车场标志，中央白色大写字母“P”；下方紧接一块白色矩形辅助标志，带黑色细边框，牌内黑色文字“200 m”。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L13",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L13-005",
+      "type": "drawing",
+      "page": 282,
+      "printed_page": 270,
+      "figure": "E.177",
+      "sub": "a",
+      "caption": "对应路 13 的制作图例",
+      "sign_codes": [
+        "路13"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "80",
+        "(60)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "80, (60)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "4, (3)",
+          "unit": "cm",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 4, (3) cm",
+        "三层同心圆角方框：外框、白色内边框、标志版面边界；四角圆角未标注半径",
+        "版面中央为一个白色大写字母“P”",
+        "无汉字、无箭头、无编号牌、无方位框"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图上仅左侧有一条总尺寸线，标注 80, (60)，已写入 outline.height；没有横向总长标注，故 outline.width 为 null。右下方的 4, (3) 是网格间距，单独一段尺寸线，不属于 h 单位尺寸链。",
+      "task": "L13",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L13-006",
+      "type": "drawing",
+      "page": 282,
+      "printed_page": 270,
+      "figure": "E.177",
+      "sub": "b",
+      "caption": "对应路 13 的制作图例",
+      "sign_codes": [
+        "路13"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "100",
+        "(80)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "100, (80)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "5, (4)",
+          "unit": "cm",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 5, (4) cm",
+        "三层同心圆角方框：外框、白色内边框、标志版面边界；四角圆角未标注半径",
+        "版面中央为一个白色向上箭头，箭头下方为一个白色大写字母“P”",
+        "无汉字、无编号牌、无方位框"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图上仅左侧有一条总尺寸线，标注 100, (80)，已写入 outline.height；没有横向总长标注，故 outline.width 为 null。右下方的 5, (4) 是网格间距，单独一段尺寸线，不属于 h 单位尺寸链。",
+      "task": "L13",
+      "task_kind": "sign"
+    }
+  ]
+}

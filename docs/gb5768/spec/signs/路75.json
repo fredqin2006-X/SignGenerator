@@ -1,0 +1,434 @@
+{
+  "code": "路75",
+  "name": "服务区预告",
+  "clause": "9.5.6",
+  "usage": {
+    "id": "L75-013",
+    "type": "usage",
+    "page": 148,
+    "printed_page": 136,
+    "sign_code": "路75",
+    "fit": "new",
+    "template": null,
+    "proposed_workspace": "新工作区",
+    "reason": "服务区预告标志为绿底矩形版面，由固定的图形符号行（停车、加油、维修、住宿或餐饮）、服务区地名、距离数字或斜向入口箭头组成；现有模板中 destination-distance 只有地名与距离、free-mode 不含这些固定图形符号，均不能完整覆盖该版式。图 E.242 已给出完整制作尺寸，适合新增模板。",
+    "confidence": "medium",
+    "uncertain": [],
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L75-001",
+      "type": "clause",
+      "page": 148,
+      "printed_page": 136,
+      "clause": "9.5.6",
+      "title": "服务区预告标志",
+      "quote": "9.5.6 服务区预告标志（路75）\n用以预告服务区的位置，分别设在距基准点 2 km、1 km、基准点及服务区入口处。图 298a)、图 298b)、图 298c)、图 298d)、图 298e)、图 298f) 为服务区 2 km、1 km、基准点处预告标志，其中图 298a)、图 298b)、图 298c) 为一般服务区预告标志，图 298d)、图 298e)、图 298f) 为能够提供住宿的服务区预告标志。图 298g)、图 298h) 为设置在服务区入口处的标志。如有需要，可在距服务区 500 m 或路段适当位置增设一块预告标志。当服务区间距大于 25 km 时，可在距最近的服务区前 3 km 处设置连续预告下两个或三个服务区的预告标志。",
+      "level": "可",
+      "topics": [
+        "placement",
+        "info"
+      ],
+      "signs": [
+        "路75"
+      ],
+      "refs": [
+        "图298"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "本页条款下半为 9.5.7 停车区预告标志（路76），不属本任务。",
+      "task": "L75",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L75-002",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "a",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为四个图形符号：停车 P、加油机、扳手、交叉刀叉（餐饮）；下一行为地名“天目湖”与距离“2 km”。为一般服务区 2 km 预告标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-003",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "b",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、交叉刀叉（餐饮）四个图形符号；下一行为地名“天目湖”与距离“1 km”。为一般服务区 1 km 预告标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-004",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "c",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、交叉刀叉（餐饮）四个图形符号；下一行为地名“天目湖”与指向右上方的斜向箭头。为一般服务区基准点处预告标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-005",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "d",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、床（住宿）四个图形符号；下一行为地名“东芦山”与距离“2 km”。为能提供住宿的服务区 2 km 预告标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-006",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "e",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、床（住宿）四个图形符号；下一行为地名“东芦山”与距离“1 km”。为能提供住宿的服务区 1 km 预告标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-007",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "f",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "两行版面，绿底白图形符号与白字，白色圆角外框。上一行为停车 P、加油机、扳手、床（住宿）四个图形符号；下一行为地名“东芦山”与指向右上方的斜向箭头。为能提供住宿的服务区基准点处预告标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-008",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "g",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "绿底白字、白色圆角外框的竖长方形版面。左侧上下两行文字“天目湖”“服务区”，右侧一个指向右上方的斜向箭头。为设在服务区入口处的标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-009",
+      "type": "figure",
+      "page": 148,
+      "printed_page": 136,
+      "number": "图298",
+      "sub": "h",
+      "caption": "服务区预告（路75）",
+      "signs": [
+        "路75"
+      ],
+      "description": "绿底白字、白色圆角外框的竖长方形版面。左侧上下两行文字“东芦山”“服务区”，右侧一个指向右上方的斜向箭头。为设在服务区入口处的标志。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L75-010",
+      "type": "drawing",
+      "page": 332,
+      "printed_page": 320,
+      "figure": "E.242",
+      "sub": "a",
+      "caption": "对应路75的制作图例",
+      "sign_codes": [
+        "路75"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "7h",
+        "height": "5h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "7h",
+          "values": [
+            "0.6h",
+            "5.9h",
+            "0.5h"
+          ],
+          "note": "最外一层总长 7h；内排从左到右三段：左边距 0.6h、内部宽度 5.9h、右边距 0.5h。",
+          "confidence": "high"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": [
+            "0.6h",
+            "1.7h",
+            "0.5h",
+            "0.5h",
+            "1h",
+            "0.7h"
+          ],
+          "note": "从上到下：顶边距 0.6h、图形符号区 1.7h、两处 0.5h、字格高 1h、底边距 0.7h；之和 5h，全高 5h 标注在右侧总长线上。"
+        },
+        {
+          "side": "right",
+          "total": null,
+          "values": [
+            "1h",
+            "0.7h"
+          ],
+          "note": "右侧另有一根总长线标注 5h（已写入 outline.height）；这根线量字格高 1h 与底边距 0.7h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "0.2h",
+            "0.4h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.6h",
+            "0.6h",
+            "1h",
+            "0.4h",
+            "0.2h"
+          ],
+          "note": "从左到右：衬边 0.2h、边框 0.4h、三个字格（各 1h，间隔 0.2h）、0.6h、0.6h、字格 1h、边框 0.4h、衬边 0.2h；两端 0.2h 标在尺寸线下方。"
+        }
+      ],
+      "dims": [
+        {
+          "label": "右下小框高度",
+          "value": "0.5h",
+          "where": "版面右下角小框内侧的竖排标注"
+        }
+      ],
+      "elements": [
+        "矩形版面，白底，四角圆角（未标注半径），外缘为衬边与白边框",
+        "上部一排四个黑色图形符号：停车 P、加油机、扳手、交叉刀叉（餐饮）",
+        "下部一排三个汉字字格，右侧一个带斜线的小方框，最右一个竖向 0.5h 标注框"
+      ],
+      "colors": null,
+      "confidence": "medium",
+      "uncertain": [
+        "底部尺寸链第二个 0.6h 与 1h 之间可见两条紧挨的刻度，似还有一段窄段，但该段未见数字标注；已标注各段之和为 6.8h，与 7h 总长相差 0.2h，未自行补数。"
+      ],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-011",
+      "type": "drawing",
+      "page": 333,
+      "printed_page": 321,
+      "figure": "E.242",
+      "sub": "b",
+      "caption": "对应路75的制作图例（续）",
+      "sign_codes": [
+        "路75"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "7h",
+        "height": "5h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "7h",
+          "values": [
+            "0.5h",
+            "6h",
+            "0.5h"
+          ],
+          "note": "最外一层总长 7h；内排从左到右三段：左边距 0.5h、内部宽度 6h、右边距 0.5h。"
+        },
+        {
+          "side": "left",
+          "total": "5h",
+          "values": [
+            "0.1h",
+            "0.5h",
+            "1.7h",
+            "0.5h",
+            "0.5h",
+            "1h",
+            "0.5h",
+            "0.2h"
+          ],
+          "note": "从上到下：衬边 0.1h、0.5h、图形符号区 1.7h、0.5h、0.5h、字格高 1h、0.5h、衬边 0.2h；之和 5h，全高 5h 标注在右侧总长线上。"
+        },
+        {
+          "side": "right",
+          "total": null,
+          "values": [
+            "1h",
+            "0.7h"
+          ],
+          "note": "右侧一根总长线标注 5h（已写入 outline.height）；另一处标字格高 1h 与底边距 0.7h。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "0.2h",
+            "0.4h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.2h",
+            "1h",
+            "1.4h",
+            "1h",
+            "0.4h",
+            "0.2h"
+          ],
+          "note": "从左到右：衬边 0.2h、边框 0.4h、三个字格（各 1h，间隔 0.2h）、1.4h、一个字格 1h、边框 0.4h、衬边 0.2h；两端 0.2h 标在尺寸线下方。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，白底，四角圆角（未标注半径），外缘为衬边与白边框",
+        "上部一排四个黑色图形符号：停车 P、加油机、扳手、交叉刀叉（餐饮）",
+        "下部一排三个汉字字格，右侧一个带左转箭头的小方框"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L75-012",
+      "type": "drawing",
+      "page": 333,
+      "printed_page": 321,
+      "figure": "E.242",
+      "sub": "c",
+      "caption": "对应路75的制作图例（续）",
+      "sign_codes": [
+        "路75"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "4.6h",
+        "height": "5h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "left",
+          "total": "5h",
+          "values": [
+            "0.2h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "1h",
+            "0.4h",
+            "0.2h"
+          ],
+          "note": "从上到下：顶边距 0.2h，三排字格各 0.4h+1h+0.4h，底边距 0.2h；之和 5h。右侧有总长标注 5h。"
+        },
+        {
+          "side": "bottom",
+          "total": "4.6h",
+          "values": [
+            "0.2h",
+            "1.6h",
+            "1h",
+            "1.6h",
+            "0.2h"
+          ],
+          "note": "从左到右：衬边 0.2h、1.6h、一格 1h、1.6h、衬边 0.2h；总长 4.6h 标注在这排下方。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，白底，四角圆角（未标注半径），外缘为衬边与白边框",
+        "上部两排各三个汉字字格",
+        "下部一排一个带斜向箭头的小方框，与上一排之间有一条白色分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L75",
+      "task_kind": "sign"
+    }
+  ]
+}

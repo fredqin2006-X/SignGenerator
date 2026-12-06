@@ -1,0 +1,256 @@
+{
+  "code": "路4",
+  "name": "车道式",
+  "clause": "8.3.2",
+  "usage": {
+    "id": "L04-008",
+    "type": "usage",
+    "page": 107,
+    "printed_page": 95,
+    "sign_code": "路4",
+    "fit": "partial",
+    "template": "intersection-guidance",
+    "proposed_workspace": null,
+    "reason": "路4 是一般道路交叉路口预告标志的车道式：蓝底白字白边框，竖向虚线分为左右车道，上排写“东莞/深圳”，下排按车道画直行与右转箭头。与 intersection-guidance 同属交叉路口指路标志、都用箭头和地名，但该模板是图形式（中心路名、左/直/右三方向、方位框），缺车道式分列和车道箭头，故为 partial。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L04",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L01-001",
+      "type": "clause",
+      "page": 107,
+      "printed_page": 95,
+      "clause": "8.3.2",
+      "title": "交叉路口预告标志",
+      "quote": "交叉路口预告标志（路1、路2、路3、路4）",
+      "level": "信息",
+      "topics": [
+        "info"
+      ],
+      "signs": [
+        "路1",
+        "路2",
+        "路3",
+        "路4"
+      ],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L01",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L01-002",
+      "type": "clause",
+      "page": 107,
+      "printed_page": 95,
+      "clause": "8.3.2.1",
+      "title": null,
+      "quote": "用以预告前方交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+      "level": "信息",
+      "topics": [
+        "info"
+      ],
+      "signs": [],
+      "refs": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L01",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L01-003",
+      "type": "clause",
+      "page": 107,
+      "printed_page": 95,
+      "clause": "8.3.2.2",
+      "title": null,
+      "quote": "交叉路口预告标志版面形式有三种形式：图形式、堆叠式、车道式，见图205、图206、图207和图208。丁字路口、十字路口、环岛的预告标志版面上，向左和向右方向的指引信息应放在路径下方或路径指向端部，不应放在路径上方，见图205、图206。交叉路口间距较大且速度较高的道路上，交叉路口预告标志可增加前方路口的距离信息。",
+      "level": "应",
+      "topics": [
+        "layout",
+        "arrow",
+        "info"
+      ],
+      "signs": [],
+      "refs": [
+        "图205",
+        "图206",
+        "图207",
+        "图208"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L01",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L01-004",
+      "type": "clause",
+      "page": 108,
+      "printed_page": 96,
+      "clause": "8.3.2.3",
+      "title": null,
+      "quote": "可采用单柱标志预告前方交叉道路编号，示例见图209。当两条或多条路线有路段重合时，应同时指引各条路线。道路编号应按行政等级的高低，从上到下或从左到右的顺序排列。行政等级相同时，道路编号应从小到大，按从上到下或从左到右的顺序排列。",
+      "level": "应",
+      "topics": [
+        "info",
+        "layout"
+      ],
+      "signs": [],
+      "refs": [
+        "图209"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L01",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L01-005",
+      "type": "clause",
+      "page": 109,
+      "printed_page": 97,
+      "clause": "8.3.2.4",
+      "title": null,
+      "quote": "交叉路口预告标志宜设在交叉路口前 120 m～300 m 处。具体位置应综合考虑设计速度或运行速度、路侧条件、道路线形等因素确定。设置在城市道路上时，如条件受限，可向交叉路口适当移动，但距交叉路口不应少于 100 m 且不应遮挡交叉路口告知标志。设置示例见附录 H。",
+      "level": "应",
+      "topics": [
+        "placement",
+        "size",
+        "info"
+      ],
+      "signs": [],
+      "refs": [
+        "附录H"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L01",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L04-004",
+      "type": "figure",
+      "page": 108,
+      "printed_page": 96,
+      "number": "图208",
+      "sub": null,
+      "caption": "车道式（路4）",
+      "signs": [
+        "路4"
+      ],
+      "description": "蓝底白字白边框，四角圆角；版面由一条白色竖向虚线分隔为左右两列，分上下两行。上排左侧“东莞”、右侧“深圳”；下排左侧为直行（向上）箭头，右侧为向右转弯箭头。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L04",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L04-007",
+      "type": "drawing",
+      "page": 276,
+      "printed_page": 264,
+      "figure": "E.170",
+      "sub": null,
+      "caption": "对应路4的制作图例",
+      "sign_codes": [
+        "路4"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "6.4h",
+        "height": "4h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": "6.4h",
+          "values": [
+            "0.1h",
+            "0.1h",
+            "0.4h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.3h",
+            "0.2h",
+            "0.3h",
+            "1h",
+            "0.2h",
+            "1h",
+            "0.4h",
+            "0.1h",
+            "0.1h"
+          ],
+          "note": "上排：衬边、白边框、汉字字格1（1h）、0.2h、字格2（1h）、0.3h 竖向窄框、0.2h、字格3（1h）、0.2h、字格4（1h）、白边框、衬边。两端的第二个 0.1h 标注写在尺寸线外侧并用箭头指入。"
+        },
+        {
+          "side": "left",
+          "total": "4h",
+          "values": [
+            "0.1h",
+            "0.1h",
+            "0.4h",
+            "1h",
+            "0.3h",
+            "1.5h",
+            "0.4h",
+            "0.1h",
+            "0.1h"
+          ],
+          "note": "从上到下：衬边、白边框、上排版面（0.4h+1h+0.4h）、行间 0.3h、下排版面 1.5h、下边距 0.4h、白边框、衬边。两端的第二个 0.1h 标注写在尺寸线外侧并用箭头指入。"
+        },
+        {
+          "side": "right",
+          "total": null,
+          "values": [
+            "0.5h",
+            "0.6h",
+            "0.6h",
+            "0.6h",
+            "0.6h",
+            "0.6h",
+            "0.5h"
+          ],
+          "note": "右侧一条连续竖尺寸线，上、下各 0.5h，中间五段各 0.6h，之和 4h；该侧无单独总长标注。尺寸线顶端上方的 0.1h 属于顶链的末端段。"
+        },
+        {
+          "side": "bottom",
+          "total": null,
+          "values": [
+            "1.2h",
+            "1h",
+            "1.75h",
+            "1.5h",
+            "0.95h"
+          ],
+          "note": "下排：左外缘到直行箭头 1.2h、直行箭头与竖向窄框间距 1h、窄框区域 1.75h、向右转弯箭头 1.5h、右端余量 0.95h；之和 6.4h，下方无单独总长标注。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，外缘为衬边和白边框（各 0.1h），四角圆角（未标注半径）",
+        "两行版面，中间由一列竖向窄框（宽 0.3h，上下各一段，对应虚线分隔线）分为左右两部分",
+        "上排：左侧两个汉字字格（各 1h×1h），中间竖向窄框，右侧两个汉字字格（各 1h×1h）",
+        "下排：左侧直行（向上）箭头，中间竖向窄框，右侧向右转弯箭头"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L04",
+      "task_kind": "sign"
+    }
+  ]
+}

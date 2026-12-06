@@ -1,0 +1,113 @@
+{
+  "code": "路14",
+  "name": "错车道",
+  "clause": "8.5.2",
+  "usage": {
+    "id": "L14-004",
+    "type": "usage",
+    "page": 112,
+    "printed_page": 100,
+    "sign_code": "路14",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "错车道标志的版面是固定图形符号：左侧一条竖直直线、右侧一条中部向右折出的折线，表示前方可供避让来车的处所，没有文字、编号牌或箭头等可编辑内容。现有模板（包括自由模式）都以可编辑的文字、编号或箭头为核心，不适合套用。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L14",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L14-001",
+      "type": "clause",
+      "page": 112,
+      "printed_page": 100,
+      "clause": "8.5.2",
+      "title": "错车道标志（路 14）",
+      "quote": "用以指引前方设有避让来车的处所，见图 221。宜设在双向错车困难路段上错车起点处。",
+      "level": "宜",
+      "topics": [
+        "placement",
+        "info"
+      ],
+      "signs": [
+        "路14"
+      ],
+      "refs": [
+        "图221"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L14",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L14-002",
+      "type": "figure",
+      "page": 113,
+      "printed_page": 101,
+      "number": "图221",
+      "sub": null,
+      "caption": "错车道（路 14）",
+      "signs": [
+        "路14"
+      ],
+      "description": "蓝底白图形、白色双线边框的圆角正方形标志。版面中央左侧一条竖直白色直线条；右侧一条两端竖直、中部向右折出再折回的白色折线条，示意避让车道的轮廓。无汉字、无编号牌、无箭头、无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L14",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L14-003",
+      "type": "drawing",
+      "page": 283,
+      "printed_page": 271,
+      "figure": "E.178",
+      "sub": null,
+      "caption": "对应路 14 的制作图例",
+      "sign_codes": [
+        "路14"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "80",
+        "(60)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": null,
+        "height": "80, (60)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "网格边长",
+          "value": "4, (3)",
+          "unit": "cm",
+          "where": "图的右下方，相邻两条网格线之间，用两个相向箭头标出"
+        }
+      ],
+      "elements": [
+        "整幅图覆盖正方形网格，网格边长 4, (3) cm",
+        "三层同心圆角方框：外框、白色内边框、标志版面边界；四角圆角未标注半径",
+        "版面内左侧一条竖直白色长条（表示车道边线）",
+        "版面内右侧一条上、下两端竖直、中段向右折出再折回的白色折线条（表示避让车道的轮廓）",
+        "无汉字、无编号牌、无方位框、无箭头"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图上仅左侧有一条总尺寸线，标注 80, (60)，已写入 outline.height；没有横向总长标注，故 outline.width 为 null。右下方的 4, (3) 是网格间距，单独一段尺寸线，不是 h 单位尺寸链。",
+      "task": "L14",
+      "task_kind": "sign"
+    }
+  ]
+}

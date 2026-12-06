@@ -1,0 +1,6212 @@
+[
+  {
+    "id": "T01-001",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "1",
+    "title": "范围",
+    "quote": "本文件规定了道路交通标志的分类、颜色、形状、字符、尺寸、图形、设置、使用和维护以及制作等要求。\n本文件适用于公路、城市道路和虽在单位管辖范围但允许社会机动车通行的地方，包括广场、公共停车场等用于公众通行的场所等各类道路上交通标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-002",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "2",
+    "title": "规范性引用文件",
+    "quote": "下列文件中的内容通过文中的规范性引用而构成本文件必不可少的条款。其中，注日期的引用文件，仅该日期对应的版本适用于本文件；不注日期的引用文件，其最新版本（包括所有的修改单）适用于本文件。\nGB 5768.1 道路交通标志和标线 第 1 部分：总则\nGB 17733 地名 标志",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "GB 5768.1",
+      "GB 17733"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-003",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "3",
+    "title": "术语和定义",
+    "quote": "本文件没有需要界定的术语和定义。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-004",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "4.1.1",
+    "title": null,
+    "quote": "道路交通标志以颜色、形状、字符、图形等向道路使用者传递交通控制、引导信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-005",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "4.1.2",
+    "title": null,
+    "quote": "道路交通标志应符合以下原则：\na）满足道路使用者需求；\nb）引起道路使用者关注；\nc）传递明确、简洁的含义；\nd）获得道路使用者的遵从；\ne）给道路使用者的合理反应提供充足的时间。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-006",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "4.1.3",
+    "title": null,
+    "quote": "应防止出现信息不足或过载的现象。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-007",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "4.1.4",
+    "title": null,
+    "quote": "重要的信息可合理重复。",
+    "level": "可",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-008",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "4.1.5",
+    "title": null,
+    "quote": "标志和标线配合使用时，应含义一致、互为补充，不应产生歧义，并与其他设施相协调，不应与信号灯矛盾。\n注：本文件示例图中道路交通标线仅为示意。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-009",
+    "type": "clause",
+    "page": 13,
+    "printed_page": 1,
+    "clause": "4.2.1",
+    "title": null,
+    "quote": "道路交通标志按作用分类，分为主标志和辅助标志两大类：\na）主标志包括：\n1）禁令标志：禁止或限制道路使用者交通行为的标志；\n2）指示标志：指示道路使用者应遵循的标志；\n3）警告标志：警告道路使用者注意道路、交通的标志；\n4）指路标志：传递道路方向、地点、距离信息的标志；\n5）旅游区标志：提供旅游景点方向、距离的标志；\n6）告示标志：告知路外设施、安全行驶信息以及其他信息的标志。\nb）辅助标志设在主标志下方，对其进行辅助说明的标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "列项 a）b）在第 14 页续完，page 仍写起始页 13。",
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-010",
+    "type": "clause",
+    "page": 14,
+    "printed_page": 2,
+    "clause": "4.2.2",
+    "title": null,
+    "quote": "道路交通标志按显示位置分类，分为路侧标志和路上方标志。",
+    "level": "信息",
+    "topics": [
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-011",
+    "type": "clause",
+    "page": 14,
+    "printed_page": 2,
+    "clause": "4.2.3",
+    "title": null,
+    "quote": "道路交通标志按版面内容显示方式分类，分为静态标志和可变信息标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-012",
+    "type": "clause",
+    "page": 14,
+    "printed_page": 2,
+    "clause": "4.2.4",
+    "title": null,
+    "quote": "道路交通标志按光学特性分类，分为逆反射标志、照明标志和发光标志三种，其中照明标志按光源安装位置又分为内部照明标志和外部照明标志。",
+    "level": "信息",
+    "topics": [
+      "material"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-013",
+    "type": "clause",
+    "page": 14,
+    "printed_page": 2,
+    "clause": "4.2.5",
+    "title": null,
+    "quote": "道路交通标志按设置的时效分类，分为永久性标志和临时性标志。由于施工作业或交通事故管理导致道路使用条件改变的区域，所使用的道路交通标志是临时性标志。",
+    "level": "信息",
+    "topics": [
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-014",
+    "type": "clause",
+    "page": 14,
+    "printed_page": 2,
+    "clause": "4.2.6",
+    "title": null,
+    "quote": "道路交通标志按标志传递信息的强制性程度分类，分为必须遵守标志和非必须遵守标志。\n禁令标志、指示标志为道路使用者必须遵守标志；其他标志仅提供信息，如指路标志、旅游区标志。\n禁令标志中的停车让行标志、减速让行标志不应套用。其他禁令标志、指示标志不宜套用。除停车让行标志与减速让行标志外的禁令标志、指示标志套用于白色无边框的底板上，为必须遵守标志。\n禁令标志、指示标志套用于其他标志上，仅表示提供相关禁止、限制和遵行信息，作为补充说明或预告，为非必须遵守标志。",
+    "level": "不应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-015",
+    "type": "clause",
+    "page": 14,
+    "printed_page": 2,
+    "clause": "4.3.1",
+    "title": null,
+    "quote": "交通标志颜色的基本含义见表 1。",
+    "level": "信息",
+    "topics": [
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "表1"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-017",
+    "type": "clause",
+    "page": 14,
+    "printed_page": 2,
+    "clause": "4.3.2",
+    "title": null,
+    "quote": "交通标志颜色的对应使用应符合表 2 的规定。交通标志颜色白天夜间应保持一致。",
+    "level": "应",
+    "topics": [
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "表2"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T01-019",
+    "type": "clause",
+    "page": 15,
+    "printed_page": 3,
+    "clause": "4.4",
+    "title": "形状",
+    "quote": "道路交通标志形状应符合如下规定：\na）正八边形：用于禁令标志中的停车让行标志；\nb）倒等边三角形：用于禁令标志中的减速让行标志；\nc）圆形：用于禁令标志和指示标志；\nd）正等边三角形：用于警告标志；\ne）叉形：用于“叉形符号”警告标志；\nf）矩形：用于指路标志、旅游区标志、告示标志和辅助标志，以及部分禁令标志、指示标志和警告标志等。\n注：矩形包括正方形和长方形。",
+    "level": "应",
+    "topics": [
+      "shape"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条起始于第 15 页，c）～f）及“注”在第 16 页续完。",
+    "task": "T01",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-001",
+    "type": "clause",
+    "page": 16,
+    "printed_page": 4,
+    "clause": "4.5.1",
+    "title": null,
+    "quote": "道路交通标志的字符包含以下要求。\na）规范、无歧义。\nb）按从左至右、从上至下顺序排列。一个地名不应写成两行或两列；一块标志上文字不应既有横排又有竖排。\nc）根据需要，可并用汉字和其他少数民族文字。标志上文字不应超过 2 种。除有特殊规定之外，汉字应排在其他文字上方。\nd）标志上使用英文时，地名用汉语拼音，应按照 GB 17733 的规定执行，第一个字母大写，其余小写；交通标志专用名词宜全部大写，如“EXIT”。交通标志专用名词的中英对照见附录 A。\ne）出口标志上的字母应大写。\nf）汉字、字母、阿拉伯数字等应采用道路交通标志字体，见附录 B。",
+    "level": "应",
+    "topics": [
+      "font",
+      "info",
+      "layout",
+      "other"
+    ],
+    "signs": [],
+    "refs": [
+      "GB 17733",
+      "附录A",
+      "附录B"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-002",
+    "type": "clause",
+    "page": 16,
+    "printed_page": 4,
+    "clause": "4.5.2",
+    "title": null,
+    "quote": "除特殊规定外，指路标志汉字高度一般值应根据设计速度按表 3 选取。字高可根据设置路段的自由流第 85 位速度（v85）进行调整。路上方指路标志、单向三车道及以上道路路侧的指路标志字高可增大 5 cm～10 cm。汉字字宽和字高应相等。",
+    "level": "应",
+    "topics": [
+      "char-height",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "表3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-004",
+    "type": "clause",
+    "page": 16,
+    "printed_page": 4,
+    "clause": "4.5.3",
+    "title": null,
+    "quote": "除特殊规定外，指路标志的阿拉伯数字和其他文字的高度应根据汉字高度确定，其与汉字高度的关系宜符合表 4 的规定。特殊情况下，高度经论证可降低，但不应低于规定值的 80%。小数点后的阿拉伯数字高度宜为汉字高度的 1/2～2/3。",
+    "level": "宜",
+    "topics": [
+      "char-height",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "表4"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-006",
+    "type": "clause",
+    "page": 16,
+    "printed_page": 4,
+    "clause": "4.5.4",
+    "title": null,
+    "quote": "道路编号标志的字高有以下规定。\na）道路编号标志中，国家高速公路编号标志、省高速公路编号标志、国道编号标志、省道编号标志、县道编号标志、乡道编号标志的字母与数字等高，高度应符合表 5 的规定；城市绕城高速、联络线和并行线的识别号和顺序号的字高，按表 5 规定值的 2/3 选取；高速公路编号标志字高按附录 C 的规定。\nb）出口编号标志中的数字与字母高度不等高，其高度应根据设计速度按表 5 选取。\nc）一般道路指路标志箭杆中的道路编号或道路名称，字高可适当减小，一般取表 3 规定值的 50%～70%，但汉字高度不应小于 20 cm，字母和数字高度不应小于 15 cm。\nd）设置在指路标志版面中的方向标志的字高可适当减小，但不应小于表 3 规定值的 50%。",
+    "level": "应",
+    "topics": [
+      "char-height",
+      "route-shield",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "表5",
+      "表3",
+      "附录C"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条第 16 页开头，列项 a）～d）在第 17 页续完。",
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-008",
+    "type": "clause",
+    "page": 17,
+    "printed_page": 5,
+    "clause": "4.5.5",
+    "title": null,
+    "quote": "指路标志汉字的间隔、行距等宜符合表 6 的规定。",
+    "level": "宜",
+    "topics": [
+      "spacing"
+    ],
+    "signs": [],
+    "refs": [
+      "表6"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-010",
+    "type": "clause",
+    "page": 17,
+    "printed_page": 5,
+    "clause": "4.5.6",
+    "title": null,
+    "quote": "除本文件规定的禁令标志、指示标志和警告标志外，用文字表示的禁令标志、指示标志和警告标志的字高应按表 3 确定。特殊情况下，警告标志的字高经论证可适当降低，但不应小于表 3 字高下限值的 60%。",
+    "level": "应",
+    "topics": [
+      "char-height",
+      "font"
+    ],
+    "signs": [],
+    "refs": [
+      "表3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-011",
+    "type": "clause",
+    "page": 17,
+    "printed_page": 5,
+    "clause": "4.5.7",
+    "title": null,
+    "quote": "旅游区标志的字高宜取表 3 的下限值；用于指路标志上的旅游区标志字符高度应按表 3 确定。",
+    "level": "宜",
+    "topics": [
+      "char-height"
+    ],
+    "signs": [],
+    "refs": [
+      "表3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-012",
+    "type": "clause",
+    "page": 17,
+    "printed_page": 5,
+    "clause": "4.5.8",
+    "title": null,
+    "quote": "辅助标志和告示标志的字高一般值可按照表 3 规定值的 50%确定，但最小值不应小于 10 cm。",
+    "level": "可",
+    "topics": [
+      "char-height"
+    ],
+    "signs": [],
+    "refs": [
+      "表3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-013",
+    "type": "clause",
+    "page": 17,
+    "printed_page": 5,
+    "clause": "4.6.1",
+    "title": null,
+    "quote": "禁令标志和指示标志的尺寸代号，见图 1。其各部分尺寸的一般值应根据设计速度按表 7 选取。可根据设置路段的自由流第 85 位速度（v85）进行调整。设置空间受限制时，如果采用柱式标志可采用最小值。",
+    "level": "应",
+    "topics": [
+      "size",
+      "border",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图1",
+      "表7"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-016",
+    "type": "clause",
+    "page": 19,
+    "printed_page": 7,
+    "clause": "4.6.2",
+    "title": null,
+    "quote": "警告标志的尺寸代号，见图 2。其边长、边宽的一般值应根据设计速度按表 8 选取。可根据设置路段的自由流第 85 位速度（v85）进行调整。设置空间受限制时，如果采用柱式标志可采用最小值。",
+    "level": "应",
+    "topics": [
+      "size",
+      "shape"
+    ],
+    "signs": [],
+    "refs": [
+      "图2",
+      "表8"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-019",
+    "type": "clause",
+    "page": 20,
+    "printed_page": 8,
+    "clause": "4.6.3",
+    "title": null,
+    "quote": "设置空间受限制而采用柱式标志的禁令标志、指示标志小于最小值时，其他禁令标志、指示标志小于表 7 规定的一般值时，仅表示信息告知。",
+    "level": "信息",
+    "topics": [
+      "size",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "表7"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-020",
+    "type": "clause",
+    "page": 20,
+    "printed_page": 8,
+    "clause": "4.6.4",
+    "title": null,
+    "quote": "旅游指引标志、告示标志和辅助标志的大小应根据字高、字数及图形排列情况确定。旅游符号标志尺寸宜采用 60 cm×60 cm，速度低、交通量小的道路上可采用 45 cm×45 cm。",
+    "level": "宜",
+    "topics": [
+      "size",
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-021",
+    "type": "clause",
+    "page": 20,
+    "printed_page": 8,
+    "clause": "4.6.5",
+    "title": null,
+    "quote": "指路标志、旅游指引标志、告示标志和辅助标志的边框和衬边的尺寸，见图 3。",
+    "level": "信息",
+    "topics": [
+      "border",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "图3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-023",
+    "type": "clause",
+    "page": 20,
+    "printed_page": 8,
+    "clause": "4.6.6",
+    "title": null,
+    "quote": "矩形标志板的四个端角宜为圆弧形端角，指路标志、旅游指引标志、告示标志和辅助标志板的圆弧半径如图 3 所示，其他标志板圆弧半径为 4 cm。",
+    "level": "宜",
+    "topics": [
+      "shape",
+      "border",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "图3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-024",
+    "type": "clause",
+    "page": 20,
+    "printed_page": 8,
+    "clause": "4.6.7",
+    "title": null,
+    "quote": "临时性标志尺寸可根据作业区或交通事件管理区的限制速度确定。",
+    "level": "可",
+    "topics": [
+      "size",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T02-025",
+    "type": "clause",
+    "page": 20,
+    "printed_page": 8,
+    "clause": "4.6.8",
+    "title": null,
+    "quote": "设置于隧道内的指路标志，字高按设计速度或限制速度选取。净空受限时，经论证可减少信息、或将一块标志内容合理拆分设置。",
+    "level": "信息",
+    "topics": [
+      "char-height",
+      "placement",
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T02",
+    "task_kind": "text"
+  },
+  {
+    "id": "T04-004",
+    "type": "clause",
+    "page": 374,
+    "printed_page": 362,
+    "clause": "7.35",
+    "title": null,
+    "quote": "四、将 7.35 中“粉红色底或荧光粉红色底”改为“荧光火红色底”，并修改图 187 的底色。修改后的 7.35 及图 187 为：用以警告前方路段正在进行道路交通事故管理，车辆驾驶人应减速慢行、停车等候或绕道行驶。见图 187。该标志为荧光火红色底、黑文字。作为临时性标志支设在进行交通事故管理的路段前适当位置。",
+    "level": "应",
+    "topics": [
+      "color",
+      "info",
+      "placement",
+      "symbol"
+    ],
+    "signs": [
+      "警37"
+    ],
+    "refs": [
+      "图187"
+    ],
+    "amendment": "第1号修改单",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T04",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-001",
+    "type": "clause",
+    "page": 103,
+    "printed_page": 91,
+    "clause": "8.1.1",
+    "title": null,
+    "quote": "指路标志表示道路信息的指引，为驾驶人提供去往目的地所经过的道路、沿途相关城镇、重要公共设施、服务设施、地点、距离和行车方向等信息。指路标志不应指引私人专属或商用目的地信息。",
+    "level": "不应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-002",
+    "type": "clause",
+    "page": 103,
+    "printed_page": 91,
+    "clause": "8.1.2",
+    "title": null,
+    "quote": "指路标志上使用禁令标志和指示标志时，一个方向上使用的禁令标志和指示标志不应多于1块，整块标志上使用的禁令标志和指示标志不应多于2块。",
+    "level": "不应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-003",
+    "type": "clause",
+    "page": 103,
+    "printed_page": 91,
+    "clause": "8.1.3",
+    "title": null,
+    "quote": "指路标志信息应依据重要程度、道路等级、服务功能等因素分层：\na） A 层信息：高速公路、普通国道、城市快速路，直辖市、省会、自治区首府、地级行政区等控制性城市及其他本区域内相对重要的信息；\nb） B 层信息：普通省道、城市主干道路，县级行政区及其他本区域内相对较重要的信息；\nc） C 层信息：县道、乡道、城市次干道路、支路，乡、镇、村及其他本区域内的一般信息。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-004",
+    "type": "clause",
+    "page": 103,
+    "printed_page": 91,
+    "clause": "8.1.4",
+    "title": null,
+    "quote": "指路标志信息选取应遵循以下原则，路径指引标志设置的信息选取见附录 G。\na） 关联、有序、连续。\nb） 便于不熟悉路网、但对出行路线有所规划的道路使用者确定当前位置，选取适合路径到达目的地。\nc） 信息量适中：同一横断面指路标志上路名、路名编号、地名信息数量之和一般为3个～4个，不宜超过6个；交叉路口预告标志和交叉路口告知标志版面中，同一个方向指示的目的地信息数量不应超过2个；同一方向选取两个信息时，应在一行或两行内按照信息由近到远的顺序由左至右或由上至下排列，且指直行方向信息不宜竖向排列，示例见图202。\nd） 地名信息宜省略属性信息：如，省（自治区、直辖市）、市、县、乡、村。当省略属性信息可能造成误解时，可使用属性信息。\ne） 跨境公路，指引邻国地名信息时，应使用国家信息。\nf） 在一个平面交叉口，同一地名信息的指引方向应唯一。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "附录G",
+      "图202"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "a）b）c）在第 103 页，d）e）f）在第 104 页续完；示例图 202 见第 104 页。",
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-006",
+    "type": "clause",
+    "page": 104,
+    "printed_page": 92,
+    "clause": "8.1.5",
+    "title": null,
+    "quote": "指引信息是有编号的道路时，蓝底上应使用道路编号；指引信息是无编号的高速公路、城市快速路时，蓝底上应使用绿底白字的道路名称；指引信息是旅游景区时，蓝底上应使用棕底白字白图案的旅游景区名称或图形。",
+    "level": "应",
+    "topics": [
+      "color",
+      "route-shield",
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-007",
+    "type": "clause",
+    "page": 104,
+    "printed_page": 92,
+    "clause": "8.1.6",
+    "title": null,
+    "quote": "一条路的标志版面设计风格应一致，指路标志的图形选取应简洁、清晰、明了，不宜使用图形表示复杂的路线交叉。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "symbol"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-008",
+    "type": "clause",
+    "page": 104,
+    "printed_page": 92,
+    "clause": "8.1.7",
+    "title": null,
+    "quote": "指路标志中信息的含义如下：\na） 见图203a)所示指路标志应按直行、向左、向右的顺序排列，并且直行、向左的箭头应在文字的左侧，向右的箭头应在文字的右侧；可以只有其中一个或两个信息，排列顺序应不变。见图203b)所示指路标志，向右的箭头应在文字的右侧或正下方，向左的箭头应在文字的左侧或正下方。\nb） 见图203c)、图203d)所示指路标志，箭杆上信息应为交叉道路的编号或名称；指向的信息应为达到的地名、道路编号或名称。",
+    "level": "应",
+    "topics": [
+      "arrow",
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图203a)",
+      "图203b)",
+      "图203c)",
+      "图203d)"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-014",
+    "type": "clause",
+    "page": 105,
+    "printed_page": 93,
+    "clause": "8.1.8",
+    "title": null,
+    "quote": "指路标志中的箭头包括 6 种方向指示，见图 204。各方向的含义应符合以下要求：\n——“a”表示向右方向；\n——“b”表示右侧出口方向或斜向右方向；\n——“c”表示前进方向；\n——“d”表示左侧出口方向或斜向左方向；\n——“e”表示向左方向；\n——“f”指示当前车道并仅应用于路上方标志中，此时箭头向下对着车道，所指信息为此车道达到的地点。\n每一车道使用向下箭头时应只使用一个并对着车道中心附近，距离车道中心不宜超过 1/4 车道宽度。斜向箭头的倾斜角宜为 45°。",
+    "level": "应",
+    "topics": [
+      "arrow",
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图204"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-015",
+    "type": "clause",
+    "page": 105,
+    "printed_page": 93,
+    "clause": "8.1.9",
+    "title": null,
+    "quote": "指路标志上距离的数值确定应符合以下要求。\na） 指引信息为一般道路时，若所指道路与当前道路直接相交，则以平面交叉口作为计算基准点；若通过其他道路相连，则以连接道路与所指道路的平面交叉口作为计算基准点。\nb） 指引信息为高速公路或城市快速路时，以一般道路与高速公路、城市快速路的连接线平面交叉口或减速车道渐变段起点作为计算基准点。\nc） 指引信息为地区信息时，若为有环线的特大城市或大城市，以中心环线的入口作为计算基准点；若为无环线的特大城市或大城市，中、小城市（区、县）或乡村，以中心区（老城区）或政府所在地作为计算基准点。\nd） 指引信息为旅游景区、交通枢纽等较大型地物时，以距其建筑物本身或外围大门最近的交叉口作为计算基准点。\ne） 距离的数值为标志设置点与相关信息的计算基准点的间距。标志设置点与计算基准点间存在多条路径时，以习惯路径计算距离，所选取的习惯路径应统一。\nf） 距离的数值一般以 km 为单位，并四舍五入取整，距离不足 1 km 的以 1 km 计。城市道路可以百米为单位计，但整个城市距离表示方法宜统一。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "a）b）c）在第 105 页，d）e）f）在第 106 页续完。",
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-016",
+    "type": "clause",
+    "page": 106,
+    "printed_page": 94,
+    "clause": "8.2.1",
+    "title": null,
+    "quote": "指路标志分为路径指引标志、地点指引标志、道路沿线设施指引标志、其他道路信息指引标志。其中路径指引标志设置在平面交叉口前后。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-017",
+    "type": "clause",
+    "page": 106,
+    "printed_page": 94,
+    "clause": "8.2.2",
+    "title": null,
+    "quote": "路径指引标志包括：\na） 交叉路口预告标志；\nb） 交叉路口告知标志；\nc） 确认标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-018",
+    "type": "clause",
+    "page": 106,
+    "printed_page": 94,
+    "clause": "8.2.3",
+    "title": null,
+    "quote": "地点指引标志包括：\na） 地名标志；\nb） 分界标志；\nc） 地点识别标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-019",
+    "type": "clause",
+    "page": 106,
+    "printed_page": 94,
+    "clause": "8.2.4",
+    "title": null,
+    "quote": "道路沿线设施指引标志包括：\na） 停车场(区)标志；\nb） 错车道标志；\nc） 港湾式紧急停车带标志；\nd） 人行天桥标志和人行地下通道标志；\ne） 无障碍设施标志；\nf） 服务站标志；\ng） 停车点标志；\nh） 观景台标志；\ni） 应急避难设施(场所)标志；\nj） 超限检测站标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T10-020",
+    "type": "clause",
+    "page": 106,
+    "printed_page": 94,
+    "clause": "8.2.5",
+    "title": null,
+    "quote": "其他道路信息指引标志包括：\na） 绕行标志；\nb） 此路不通标志；\nc） 隧道出口距离标志；\nd） 方向标志；\ne） 里程碑、里程牌；\nf） 百米桩；\ng） 公路界碑；\nh） 道口标柱。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T10",
+    "task_kind": "text"
+  },
+  {
+    "id": "T11-001",
+    "type": "clause",
+    "page": 106,
+    "printed_page": 94,
+    "clause": "8.3.1",
+    "title": "路径指引标志配置",
+    "quote": "路径指引标志配置见表 19。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "表19"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L01-001",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2",
+    "title": "交叉路口预告标志",
+    "quote": "交叉路口预告标志（路1、路2、路3、路4）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路1",
+      "路2",
+      "路3",
+      "路4"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L02-001",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2",
+    "title": "交叉路口预告标志",
+    "quote": "交叉路口预告标志（路1、路2、路3、路4）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路1",
+      "路2",
+      "路3",
+      "路4"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L02",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L03-001",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2",
+    "title": "交叉路口预告标志（路1、路2、路3、路4）",
+    "quote": "交叉路口预告标志（路1、路2、路3、路4）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [
+      "路1",
+      "路2",
+      "路3",
+      "路4"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，正文为 8.3.2.1～8.3.2.4。",
+    "task": "L03",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L04-001",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2",
+    "title": "交叉路口预告标志（路1、路2、路3、路4）",
+    "quote": "交叉路口预告标志（路1、路2、路3、路4）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [
+      "路1",
+      "路2",
+      "路3",
+      "路4"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，正文为 8.3.2.1～8.3.2.4。",
+    "task": "L04",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L01-002",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.1",
+    "title": null,
+    "quote": "用以预告前方交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L02-002",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.1",
+    "title": null,
+    "quote": "用以预告前方交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L02",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L03-002",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.1",
+    "title": null,
+    "quote": "用以预告前方交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L03",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L04-002",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.1",
+    "title": null,
+    "quote": "用以预告前方交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L04",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-003",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.1",
+    "title": null,
+    "quote": "用以预告前方交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "所属条款 8.3.2 交叉路口预告标志（路 1、路 2、路 3、路 4）。",
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L01-003",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.2",
+    "title": null,
+    "quote": "交叉路口预告标志版面形式有三种形式：图形式、堆叠式、车道式，见图205、图206、图207和图208。丁字路口、十字路口、环岛的预告标志版面上，向左和向右方向的指引信息应放在路径下方或路径指向端部，不应放在路径上方，见图205、图206。交叉路口间距较大且速度较高的道路上，交叉路口预告标志可增加前方路口的距离信息。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "arrow",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图205",
+      "图206",
+      "图207",
+      "图208"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L02-003",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.2",
+    "title": null,
+    "quote": "交叉路口预告标志版面形式有三种形式：图形式、堆叠式、车道式，见图205、图206、图207和图208。丁字路口、十字路口、环岛的预告标志版面上，向左和向右方向的指引信息应放在路径下方或路径指向端部，不应放在路径上方，见图205、图206。交叉路口间距较大且速度较高的道路上，交叉路口预告标志可增加前方路口的距离信息。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "arrow",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图205",
+      "图206",
+      "图207",
+      "图208"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L02",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L03-003",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.2",
+    "title": null,
+    "quote": "交叉路口预告标志版面形式有三种形式：图形式、堆叠式、车道式，见图 205、图 206、图 207 和图 208。丁字路口、十字路口、环岛的预告标志版面上，向左和向右方向的指引信息应放在路径下方或路径指向端部，不应放在路径上方，见图 205、图 206。交叉路口间距较大且速度较高的道路上，交叉路口预告标志可增加前方路口的距离信息。",
+    "level": "不应",
+    "topics": [
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图205",
+      "图206",
+      "图207",
+      "图208"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 205（路1）、图 206（路2）、图 208（路4）属其他任务；图 207 见 L03-004、L03-005。",
+    "task": "L03",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L04-003",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.2",
+    "title": null,
+    "quote": "交叉路口预告标志版面形式有三种形式：图形式、堆叠式、车道式，见图 205、图 206、图 207 和图 208。丁字路口、十字路口、环岛的预告标志版面上，向左和向右方向的指引信息应放在路径下方或路径指向端部，不应放在路径上方，见图 205、图 206。交叉路口间距较大且速度较高的道路上，交叉路口预告标志可增加前方路口的距离信息。",
+    "level": "不应",
+    "topics": [
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图205",
+      "图206",
+      "图207",
+      "图208"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 205（路1）、图 206（路2）、图 207（路3）属其他任务；图 208 见 L04-004。",
+    "task": "L04",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-004",
+    "type": "clause",
+    "page": 107,
+    "printed_page": 95,
+    "clause": "8.3.2.2",
+    "title": null,
+    "quote": "交叉路口预告标志版面形式有三种形式：图形式、堆叠式、车道式，见图 205、图 206、图 207 和图 208。丁字路口、十字路口、环岛的预告标志版面上，向左和向右方向的指引信息应放在路径下方或路径指向端部，不应放在路径上方，见图 205、图 206。交叉路口间距较大且速度较高的道路上，交叉路口预告标志可增加前方路口的距离信息。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "图205",
+      "图206",
+      "图207",
+      "图208"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L01-004",
+    "type": "clause",
+    "page": 108,
+    "printed_page": 96,
+    "clause": "8.3.2.3",
+    "title": null,
+    "quote": "可采用单柱标志预告前方交叉道路编号，示例见图209。当两条或多条路线有路段重合时，应同时指引各条路线。道路编号应按行政等级的高低，从上到下或从左到右的顺序排列。行政等级相同时，道路编号应从小到大，按从上到下或从左到右的顺序排列。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图209"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L02-004",
+    "type": "clause",
+    "page": 108,
+    "printed_page": 96,
+    "clause": "8.3.2.3",
+    "title": null,
+    "quote": "可采用单柱标志预告前方交叉道路编号，示例见图209。当两条或多条路线有路段重合时，应同时指引各条路线。道路编号应按行政等级的高低，从上到下或从左到右的顺序排列。行政等级相同时，道路编号应从小到大，按从上到下或从左到右的顺序排列。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图209"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L02",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L03-006",
+    "type": "clause",
+    "page": 108,
+    "printed_page": 96,
+    "clause": "8.3.2.3",
+    "title": null,
+    "quote": "可采用单柱标志预告前方交叉道路编号，示例见图 209。当两条或更多条路线有路段重合时，应同时指引各条路线。道路编号应按行政等级的高低，从上到下或从左到右的顺序排列。行政等级相同时，道路编号应从小到大，按从上到下或从左到右的顺序排列。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "info",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图209"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 209 为预告前方交叉道路编号的示例，不是路3 专属示例图，未抽。",
+    "task": "L03",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L04-005",
+    "type": "clause",
+    "page": 108,
+    "printed_page": 96,
+    "clause": "8.3.2.3",
+    "title": null,
+    "quote": "可采用单柱标志预告前方交叉道路编号，示例见图 209。当两条或更多条路线有路段重合时，应同时指引各条路线。道路编号应按行政等级的高低，从上到下或从左到右的顺序排列。行政等级相同时，道路编号应从小到大，按从上到下或从左到右的顺序排列。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "info",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图209"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 209 为预告前方交叉道路编号的示例，不是路4 专属示例图，未抽。",
+    "task": "L04",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-013",
+    "type": "clause",
+    "page": 108,
+    "printed_page": 96,
+    "clause": "8.3.2.3",
+    "title": null,
+    "quote": "可采用单柱标志预告前方交叉道路编号，示例见图 209。当两条或多条路线有路段重合时，应同时指引各条路线。道路编号应按行政等级的高低，从上到下或从左到右的顺序排列。行政等级相同时，道路编号应从小到大，按从上到下或从左到右的顺序排列。",
+    "level": "应",
+    "topics": [
+      "route-shield",
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图209"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L01-005",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.2.4",
+    "title": null,
+    "quote": "交叉路口预告标志宜设在交叉路口前 120 m～300 m 处。具体位置应综合考虑设计速度或运行速度、路侧条件、道路线形等因素确定。设置在城市道路上时，如条件受限，可向交叉路口适当移动，但距交叉路口不应少于 100 m 且不应遮挡交叉路口告知标志。设置示例见附录 H。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "size",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L01",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L02-005",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.2.4",
+    "title": null,
+    "quote": "交叉路口预告标志宜设在交叉路口前 120 m～300 m 处。具体位置应综合考虑设计速度或运行速度、路侧条件、道路线形等因素确定。设置在城市道路上时，如条件受限，可向交叉路口适当移动，但距交叉路口不应少于 100 m 且不应遮挡交叉路口告知标志。设置示例见附录 H。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "size",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L02",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L03-007",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.2.4",
+    "title": null,
+    "quote": "交叉路口预告标志宜设在交叉路口前 120 m～300 m 处。具体位置应综合考虑设计速度或运行速度、路侧条件、道路线形等因素确定。设置在城市道路上时，如条件受限，可向交叉路口适当移动，但距交叉路口不应少于 100 m 且不应遮挡交叉路口告知标志。设置示例见附录 H。",
+    "level": "不应",
+    "topics": [
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L03",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L04-006",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.2.4",
+    "title": null,
+    "quote": "交叉路口预告标志宜设在交叉路口前 120 m～300 m 处。具体位置应综合考虑设计速度或运行速度、路侧条件、道路线形等因素确定。设置在城市道路上时，如条件受限，可向交叉路口适当移动，但距交叉路口不应少于 100 m 且不应遮挡交叉路口告知标志。设置示例见附录 H。",
+    "level": "不应",
+    "topics": [
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L04",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-016",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.2.4",
+    "title": null,
+    "quote": "交叉路口预告标志宜设在交叉路口前 120 m～300 m 处。具体位置应综合考虑设计速度或运行速度、路侧条件、道路线形等因素确定。设置在城市道路上时，如条件受限，可向交叉路口适当移动，但距交叉路口不应小于 100 m 且不应遮挡交叉路口告知标志。设置示例见附录 H。",
+    "level": "宜",
+    "topics": [
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L05-001",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3",
+    "title": "交叉路口告知标志",
+    "quote": "交叉路口告知标志（路5、路6、路7）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路5",
+      "路6",
+      "路7"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-001",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3",
+    "title": "交叉路口告知标志",
+    "quote": "交叉路口告知标志（路5、路6、路7）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路5",
+      "路6",
+      "路7"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L05-002",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.1",
+    "title": null,
+    "quote": "用以告知交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-001",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.1",
+    "title": null,
+    "quote": "用以告知交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-002",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.1",
+    "title": null,
+    "quote": "用以告知交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-017",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.1",
+    "title": null,
+    "quote": "用以告知交叉路口形式、交叉道路的编号或名称、通往方向、路线方向等信息。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "所属条款 8.3.3 交叉路口告知标志（路 5、路 6、路 7）。",
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L05-003",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.2",
+    "title": null,
+    "quote": "设在交叉路口前的交叉路口告知标志，形式同 8.3.2.2。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "8.3.2.2"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-002",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.2",
+    "title": null,
+    "quote": "设在交叉路口前的交叉路口告知标志，形式同 8.3.2.2。",
+    "level": "信息",
+    "topics": [
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "8.3.2.2"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-003",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.2",
+    "title": null,
+    "quote": "设在交叉路口前的交叉路口告知标志，形式同 8.3.2.2。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "8.3.2.2"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-018",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.2",
+    "title": null,
+    "quote": "设在交叉路口前的交叉路口告知标志，形式同 8.3.2.2。",
+    "level": "信息",
+    "topics": [
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "8.3.2.2"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L05-004",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.3",
+    "title": null,
+    "quote": "设在交叉路口处的交叉路口告知标志应为道路编号、路名、道路名称方向标志，可与路口公共设施的杆件共杆设置。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-003",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.3",
+    "title": null,
+    "quote": "设在交叉路口处的交叉路口告知标志应为道路编号、路名、道路名称方向标志，可与路口公共设施的杆件共杆设置。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-004",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.3",
+    "title": null,
+    "quote": "设在交叉路口处的交叉路口告知标志应为道路编号、路名、道路名称方向标志，可与路口公共设施的杆件共杆设置。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-019",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.3",
+    "title": null,
+    "quote": "设在交叉路口处的交叉路口告知标志应为道路编号、路名、道路名称方向标志，可与路口公共设施的杆件共杆设置。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L05-005",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.4",
+    "title": null,
+    "quote": "道路编号标志见图 210，图 210a)为国道编号标志，颜色应为红底白字白边框；图 210b)为省道编号标志，颜色应为黄底黑字黑边框；图 210c)为县道编号标志，颜色应为白底黑字黑边框；图 210d)为乡道编号标志，颜色应为白底黑字黑边框。",
+    "level": "应",
+    "topics": [
+      "color",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图210"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-004",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.4",
+    "title": null,
+    "quote": "道路编号标志见图 210，图 210a)为国道编号标志，颜色应为红底白字白边框；图 210b)为省道编号标志，颜色应为黄底黑字黑边框；图 210c)为县道编号标志，颜色应为白底黑字黑边框；图 210d)为乡道编号标志，颜色应为白底黑字黑边框。",
+    "level": "应",
+    "topics": [
+      "color",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图210"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-005",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.4",
+    "title": null,
+    "quote": "道路编号标志见图 210，图 210a)为国道编号标志，颜色应为红底白字白边框；图 210b)为省道编号标志，颜色应为黄底黑字黑边框；图 210c)为县道编号标志，颜色应为白底黑字黑边框；图 210d)为乡道编号标志，颜色应为白底黑字黑边框。",
+    "level": "应",
+    "topics": [
+      "color",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图210"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-020",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.4",
+    "title": null,
+    "quote": "道路编号标志见图 210，图 210a)为国道编号标志，颜色应为红底白字白边框；图 210b)为省道编号标志，颜色应为黄底黑字黑边框；图 210c)为县道编号标志，颜色应为白底黑字黑边框；图 210d)为乡道编号标志，颜色应为白底黑字黑边框。",
+    "level": "应",
+    "topics": [
+      "route-shield",
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "图210"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L05-006",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.5",
+    "title": null,
+    "quote": "路名标志见图 211，颜色应为蓝底白字白边框；道路名称方向标志见图 212，颜色应为蓝底白字白边框。",
+    "level": "应",
+    "topics": [
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "图211",
+      "图212"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-005",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.5",
+    "title": null,
+    "quote": "路名标志见图 211，颜色应为蓝底白字白边框；道路名称方向标志见图 212，颜色应为蓝底白字白边框。",
+    "level": "应",
+    "topics": [
+      "color",
+      "shape"
+    ],
+    "signs": [],
+    "refs": [
+      "图211",
+      "图212"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-006",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.5",
+    "title": null,
+    "quote": "路名标志见图 211，颜色应为蓝底白字白边框；道路名称方向标志见图 212，颜色应为蓝底白字白边框。",
+    "level": "应",
+    "topics": [
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "图211",
+      "图212"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-021",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.5",
+    "title": null,
+    "quote": "路名标志见图 211，颜色应为蓝底白字白边框；道路名称方向标志见图 212，颜色应为蓝底白字白边框。",
+    "level": "应",
+    "topics": [
+      "color",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图211",
+      "图212"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L05-007",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.6",
+    "title": null,
+    "quote": "表示被交道路编号或道路名称时，见图 210、图 211、图 212a)和图 212b)。表示直行方向道路编号或道路名称时，在道路编号或名称左侧加直行箭头，见图 212c)、图 212d)。通常设在路口信号灯杆下，设置示例见附录 H。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "arrow",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图210",
+      "图211",
+      "图212",
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L05",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L06-006",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.6",
+    "title": null,
+    "quote": "表示被交道路编号或道路名称时，见图 210、图 211、图 212a)和图 212b)。表示直行方向道路编号或道路名称时，在道路编号或名称左侧加直行箭头，见图 212c)、图 212d)。通常设在路口信号灯灯杆下，设置示例见附录 H。",
+    "level": "信息",
+    "topics": [
+      "layout",
+      "arrow",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图210",
+      "图211",
+      "图212",
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L07-007",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.6",
+    "title": null,
+    "quote": "表示被交道路编号或道路名称时，见图 210、图 211、图 212a)和图 212b)。表示直行方向道路编号或道路名称时，在道路编号或名称左侧加直行箭头，见图 212c)、图 212d)。通常设在路口信号灯杆下，设置示例见附录 H。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "arrow",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图210",
+      "图211",
+      "图212",
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L07",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-022",
+    "type": "clause",
+    "page": 109,
+    "printed_page": 97,
+    "clause": "8.3.3.6",
+    "title": null,
+    "quote": "表示被交道路编号或道路名称时，见图 210、图 211、图 212a)和图 212b)。表示直行方向道路编号或道路名称时，在道路编号或名称左侧加直行箭头，见图 212c)、图 212d)。通常设在路口信号灯灯杆下，设置示例见附录 H。",
+    "level": "信息",
+    "topics": [
+      "arrow",
+      "route-shield",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图210",
+      "图211",
+      "图212",
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L08-001",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4",
+    "title": "确认标志",
+    "quote": "确认标志（路5、路6、路8）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路5",
+      "路6",
+      "路8"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条下分 8.3.4.1～8.3.4.4 四个下级条款，另见对应记录。",
+    "task": "L08",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L08-002",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.1",
+    "title": null,
+    "quote": "用以确认当前所行驶的道路信息及前方通往方向信息。包括道路编号标志、路名标志、地点距离标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L08",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-032",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.1",
+    "title": null,
+    "quote": "用以确认当前所行驶的道路信息及前方通往方向信息。包括道路编号标志、路名标志、地点距离标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "所属条款 8.3.4 确认标志（路 5、路 6、路 8）。",
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L08-003",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.2",
+    "title": null,
+    "quote": "道路编号标志表示当前道路编号，应设在交叉路口后 10 m～60 m 范围内。道路编号标志见图 210。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图210"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L08",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-033",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.2",
+    "title": null,
+    "quote": "道路编号标志表示当前道路编号，应设在交叉路口后 10 m～60 m 范围内。道路编号标志见图 210。",
+    "level": "应",
+    "topics": [
+      "route-shield",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图210"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L08-004",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.3",
+    "title": null,
+    "quote": "路名标志表示当前道路名称，设在交叉路口后 10 m～60 m 范围内。标志板应正对行车方向。标志版面中的文字宜按从左到右方式排列，不宜竖排，一个道路名称不应排成两行。见图 211。特殊情况下，标志版面中的文字可竖排，仅用于一个路名时，并应从上到下排成一列。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "layout",
+      "font"
+    ],
+    "signs": [],
+    "refs": [
+      "图211"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L08",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-034",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.3",
+    "title": null,
+    "quote": "路名标志表示当前道路名称，设在交叉路口后 10 m～60 m 范围内。标志板应正对行车方向。标志版面中的文字宜按从左到右方式排列，不宜竖排，一个道路名称不应排成两行。见图 211。特殊情况下，标志版面中的文字可竖排，仅用于一个路名时，并应从上到下排成一列。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图211"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L08-005",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.4",
+    "title": null,
+    "quote": "地点距离标志指引前方经过的重要道路编号、道路名称、地名和距离。设在交叉路口后约 100 m 处。两交叉路口间距较大时，可重复设置。地点距离信息应由近及远，按自上而下的顺序排列。地点距离信息不宜超过三行。见图 213。设置示例见附录 H。地点距离标志上信息应与交叉路口告知标志上的信息相呼应。国、省道上的地点距离标志宜含有 A 层信息。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图213",
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L08",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-035",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.3.4.4",
+    "title": null,
+    "quote": "地点距离标志指引前方经过的重要道路编号、道路名称、地名和距离。设在交叉路口后约 100 m 处。两交叉路口间距较大时，可重复设置。地点距离信息应由近及远，按自上而下的顺序排列。地点距离信息不宜超过三行。见图 213。设置示例见附录 H。\n地点距离标志上信息应与交叉路口告知标志上的信息相呼应。国、省道上的地点距离标志宜含有 A 层信息。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图213",
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L06-008",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.4.1",
+    "title": "地名标志（路9）",
+    "quote": "设在道路沿线经过的市、县(区)、镇(乡)、村的边缘处，见图 214。",
+    "level": "信息",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路9"
+    ],
+    "refs": [
+      "图214"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-038",
+    "type": "clause",
+    "page": 110,
+    "printed_page": 98,
+    "clause": "8.4.1",
+    "title": "地名标志",
+    "quote": "设在道路沿线经过的市、县（区）、镇（乡）、村的边缘处，见图 214。",
+    "level": "信息",
+    "topics": [
+      "placement"
+    ],
+    "signs": [
+      "路9"
+    ],
+    "refs": [
+      "图214"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L06-012",
+    "type": "clause",
+    "page": 111,
+    "printed_page": 99,
+    "clause": "8.4.2",
+    "title": "分界标志（路10、路11）",
+    "quote": "设在行政区划的分界处，板面正对行车方向；或设在道路养护段、道班管辖分界处，板面与行车方向平行，见图 215 和图 216。当表示道路管理分界时，字高宜采用表 3 规定字高的一半。",
+    "level": "宜",
+    "topics": [
+      "placement",
+      "char-height"
+    ],
+    "signs": [
+      "路10",
+      "路11"
+    ],
+    "refs": [
+      "图215",
+      "图216",
+      "表3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L06",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L11-001",
+    "type": "clause",
+    "page": 111,
+    "printed_page": 99,
+    "clause": "8.4.2",
+    "title": "分界标志（路 10、路 11）",
+    "quote": "设在行政区划的分界处，板面正对行车方向；或设在道路养护段、道班管辖分界处，板面与行车方向平行；见图 215 和图 216。当表示道路管理分界时，字高宜采用表 3 规定字高的一半。",
+    "level": "宜",
+    "topics": [
+      "placement",
+      "char-height"
+    ],
+    "signs": [
+      "路10",
+      "路11"
+    ],
+    "refs": [
+      "图215",
+      "图216",
+      "表3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L11",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-042",
+    "type": "clause",
+    "page": 111,
+    "printed_page": 99,
+    "clause": "8.4.2",
+    "title": "分界标志",
+    "quote": "设在行政区划的分界处，板面正对行车方向；或设在道路养护段、道班管辖分界处，板面与行车方向平行；见图 215 和图 216。当表示道路管理分界时，字高宜采用表 3 规定字高的一半。",
+    "level": "宜",
+    "topics": [
+      "placement",
+      "char-height"
+    ],
+    "signs": [
+      "路10",
+      "路11"
+    ],
+    "refs": [
+      "图215",
+      "图216",
+      "表3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L12-001",
+    "type": "clause",
+    "page": 111,
+    "printed_page": 99,
+    "clause": "8.4.3",
+    "title": "地点识别标志（路 12）",
+    "quote": "为道路使用者提供各种重要场所的识别和指向，设在所识别场所前适当位置。地点识别标志中的图形符号应选用 GB 5768.1 中所规定的图形。图 217a)为急救站识别标志；图 217b)为飞机场识别标志，机头方向同通往飞机场的道路出口方向；图 217c)表示某一方向上有多个重要场所的地点识别标志；图 217d)为加油站识别标志；图 217e)为电动汽车充电站识别标志；图 217f)为地铁识别标志。地点识别标志可与辅助标志配合使用，示例见图 218；也可用于指路标志中。",
+    "level": "应",
+    "topics": [
+      "symbol",
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路12"
+    ],
+    "refs": [
+      "GB 5768.1",
+      "图217",
+      "图218"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款在本页写全；图217、图218 均在本页及第 112 页。段落另起一行处在此拼为一个字符串。",
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T11-045",
+    "type": "clause",
+    "page": 111,
+    "printed_page": 99,
+    "clause": "8.4.3",
+    "title": "地点识别标志",
+    "quote": "为道路使用者提供各种重要场所的识别和指向，设在所识别场所前适当位置。地点识别标志中的图形符号应选用 GB 5768.1 中所规定的图形。图 217a)为急救站识别标志；图 217b)为飞机场识别标志，机头方向同通往飞机场的道路出口方向；图 217c)表示某一方向上有多个重要场所的地点识别标志；图 217d)为加油站识别标志；图 217e)为电动汽车充电站识别标志；图 217f)为地铁识别标志。\n地点识别标志可与辅助标志配合使用，示例见图 218；也可用于指路标志中。",
+    "level": "信息",
+    "topics": [
+      "symbol",
+      "placement"
+    ],
+    "signs": [
+      "路12"
+    ],
+    "refs": [
+      "GB 5768.1",
+      "图217",
+      "图218"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 218 在上下文页 112，按归属规则不抽。",
+    "task": "T11",
+    "task_kind": "text"
+  },
+  {
+    "id": "L13-001",
+    "type": "clause",
+    "page": 112,
+    "printed_page": 100,
+    "clause": "8.5.1",
+    "title": "停车场（区）标志（路 13）",
+    "quote": "用以指引停车场（区），设在停车场（区）入口附近。图 219a)为露天停车场；图 219b)为室内停车场。必要时，可设置预告标志，示例见图 220。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路13"
+    ],
+    "refs": [
+      "图219",
+      "图220"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L13",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L14-001",
+    "type": "clause",
+    "page": 112,
+    "printed_page": 100,
+    "clause": "8.5.2",
+    "title": "错车道标志（路 14）",
+    "quote": "用以指引前方设有避让来车的处所，见图 221。宜设在双向错车困难路段上错车起点处。",
+    "level": "宜",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路14"
+    ],
+    "refs": [
+      "图221"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L14",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L15-001",
+    "type": "clause",
+    "page": 113,
+    "printed_page": 101,
+    "clause": "8.5.3",
+    "title": "港湾式紧急停车带标志（路 15）",
+    "quote": "用以指引港湾式紧急停车带的位置，见图 222。设在港湾式紧急停车带前适当位置。必要时，可设置预告标志，示例见图 223。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路15"
+    ],
+    "refs": [
+      "图222",
+      "图223"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L15",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L16-001",
+    "type": "clause",
+    "page": 113,
+    "printed_page": 101,
+    "clause": "8.5.4",
+    "title": "人行天桥标志和人行地下通道标志（路 16、路 17）",
+    "quote": "用以指引行人通往天桥或地下通道入口的位置，见图 224 和图 225。设在天桥或地下通道入口附近，并可设辅助标志指示其入口方向或距离。示例见图 226。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路16",
+      "路17"
+    ],
+    "refs": [
+      "图224",
+      "图225",
+      "图226"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款标题同时含路 16 和路 17，照录全文；本任务只取路16相关内容。",
+    "task": "L16",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L17-001",
+    "type": "clause",
+    "page": 113,
+    "printed_page": 101,
+    "clause": "8.5.4",
+    "title": "人行天桥标志和人行地下通道标志（路 16、路 17）",
+    "quote": "用以指引行人通往天桥或地下通道入口的位置，见图 224 和图 225。设在天桥或地下通道入口附近，并可设辅助标志指示其入口方向或距离。示例见图 226。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路16",
+      "路17"
+    ],
+    "refs": [
+      "图224",
+      "图225",
+      "图226"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条同时规定路16和路17，按原文完整照录；条文全在第113页，第114页起为图224～图226。",
+    "task": "L17",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L18-001",
+    "type": "clause",
+    "page": 114,
+    "printed_page": 102,
+    "clause": "8.5.5",
+    "title": "无障碍设施标志（路 18）",
+    "quote": "用以指引无障碍设施的位置，见图 227。设在无障碍设施附近适当位置。道路上连续设置的无障碍设施不需要设置此标志。",
+    "level": "信息",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路18"
+    ],
+    "refs": [
+      "图227"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条文原文无“应/宜/可”等规范用语，故 level 记为信息；条文全在本页。",
+    "task": "L18",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L19-001",
+    "type": "clause",
+    "page": 114,
+    "printed_page": 102,
+    "clause": "8.5.6",
+    "title": "服务站标志（路 19）",
+    "quote": "用以指引服务站的标志，设在服务站入口附近，见图 228。必要时，可设置 300 m 或 500 m 预告标志，示例见图 229。",
+    "level": "可",
+    "topics": [
+      "placement"
+    ],
+    "signs": [
+      "路19"
+    ],
+    "refs": [
+      "图228",
+      "图229"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L19",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L20-001",
+    "type": "clause",
+    "page": 115,
+    "printed_page": 103,
+    "clause": "8.5.7",
+    "title": "停车点标志（路 20）",
+    "quote": "用以指引停车点的标志，设在停车点入口附近，见图 230。必要时，可设置 300 m 或 500 m 预告标志，示例见图 231。设置示例见附录 H。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路20"
+    ],
+    "refs": [
+      "图230",
+      "图231",
+      "附录H"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L20",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L21-001",
+    "type": "clause",
+    "page": 116,
+    "printed_page": 104,
+    "clause": "8.5.8",
+    "title": "观景台标志（路 21）",
+    "quote": "用以指引观景台的标志，设在观景台起点附近，见图 232。必要时，可设置 300 m 或 500 m 预告标志，示例见图 233。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路21"
+    ],
+    "refs": [
+      "图232",
+      "图233"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L21",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L22-001",
+    "type": "clause",
+    "page": 116,
+    "printed_page": 104,
+    "clause": "8.5.9",
+    "title": "应急避难设施（场所）标志（路 22）",
+    "quote": "用以指引应急避难设施的位置，见图 234。配合辅助标志示例见图 235。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路22"
+    ],
+    "refs": [
+      "图234",
+      "图235"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本页仅此一句正文，全条在此结束；本页其余内容（图231、8.5.8、图232、图233）属其他标志，未抽。",
+    "task": "L22",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-001",
+    "type": "clause",
+    "page": 117,
+    "printed_page": 105,
+    "clause": "8.5.10",
+    "title": "超限检测站标志（路 23）",
+    "quote": "用以预告和指引超限检测站。图 236a)设在距超限检测站 500 m 处；图 236b)设在超限检测站入口处。",
+    "level": "信息",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路23"
+    ],
+    "refs": [
+      "图236"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L23-004",
+    "type": "clause",
+    "page": 117,
+    "printed_page": 105,
+    "clause": "8.6.1",
+    "title": "绕行标志（路 24）",
+    "quote": "用以指引前方路口车辆需绕行的路线,见图 237。设在路口前适当位置。标志为蓝底、白色道路图案,绕行路线为黑色。根据需要可在绕行标志上绘制相应的禁令标志和指示标志图形。设置示例见图 238。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "layout",
+      "color",
+      "symbol"
+    ],
+    "signs": [
+      "路24"
+    ],
+    "refs": [
+      "图237",
+      "图238"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "原文两处逗号在图上印为半角“,”（已按图照录）；条文完整结束于第 117 页。",
+    "task": "L23",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L25-001",
+    "type": "clause",
+    "page": 118,
+    "printed_page": 106,
+    "clause": "8.6.2",
+    "title": "此路不通标志（路 25）",
+    "quote": "用以表明前方道路无出口，不能通行，见图 239。标志为蓝底、白色街区、红色图形。该标志可与其他指路标志配合使用。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "color",
+      "shape",
+      "symbol"
+    ],
+    "signs": [
+      "路25"
+    ],
+    "refs": [
+      "图239"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L25",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L26-001",
+    "type": "clause",
+    "page": 118,
+    "printed_page": 106,
+    "clause": "8.6.3",
+    "title": "隧道出口距离标志（路 26）",
+    "quote": "用以告知到前方隧道出口的距离，见图 240。长度超过 5 km 的特长隧道内，从距离隧道出口 3 km 处起，可设置 3 km、2 km、1 km 的隧道出口距离标志。图 240a)、图 240b)和图 240c)可设在隧道顶部，图 240d)、图 240e)和图 240f)可设在隧道侧壁或紧急停车带迎车面的洞壁。版面中隧道曲线的转弯方向应与实际情况相对应。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement",
+      "symbol"
+    ],
+    "signs": [
+      "路26"
+    ],
+    "refs": [
+      "图240"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款完整结束于第 118 页；数字与 km 之间的空格按图照录。",
+    "task": "L26",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L27-001",
+    "type": "clause",
+    "page": 119,
+    "printed_page": 107,
+    "clause": "8.6.4",
+    "title": "方向标志（路 27）",
+    "quote": "用以指引道路路线方向，与指路标志一起使用，包括“东”“南”“西”“北”四个方向，每个方向的角度范围为正向左右各 30°，超过 30°的，不宜设方向标志。见图 241。设置在指路标志版面中时，为白底、蓝字。示例见图 242。",
+    "level": "不宜",
+    "topics": [
+      "info",
+      "placement",
+      "color"
+    ],
+    "signs": [
+      "路27"
+    ],
+    "refs": [
+      "图241",
+      "图242"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L27",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L28-001",
+    "type": "clause",
+    "page": 119,
+    "printed_page": 107,
+    "clause": "8.6.5",
+    "title": "里程碑、里程牌（路 28）",
+    "quote": "用以表明公路的里程。里程碑设在公路桩号递增方向的右侧，每隔 1 km 设一块，正、反面均应有道路编号及里程。里程碑表面为白色，国道编号用红字，省道编号用蓝字，县道、乡道编号用黑字，可使用反光材料，见图 243。如路侧条件受限无法设置里程碑时，可设置里程牌，见图 244，里程牌宜采用单柱形式。",
+    "level": "应",
+    "topics": [
+      "info",
+      "color",
+      "placement",
+      "material",
+      "route-shield"
+    ],
+    "signs": [
+      "路28"
+    ],
+    "refs": [
+      "图243",
+      "图244"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款标题中的“（路 28）”按原图空格照录。",
+    "task": "L28",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T13-001",
+    "type": "clause",
+    "page": 121,
+    "printed_page": 109,
+    "clause": "9.1.1",
+    "title": null,
+    "quote": "指路标志表示道路信息的指引，按8.1.1。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "8.1.1"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-002",
+    "type": "clause",
+    "page": 121,
+    "printed_page": 109,
+    "clause": "9.1.2",
+    "title": null,
+    "quote": "信息分层按8.1.3。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "8.1.3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-003",
+    "type": "clause",
+    "page": 121,
+    "printed_page": 109,
+    "clause": "9.1.3",
+    "title": null,
+    "quote": "指路标志信息选取应遵循以下原则。\na) 关联、有序、连续。\nb) 便于不熟悉路网、但对出行路线有所规划的道路使用者确定当前位置，选取适合路径到达目的地。\nc) 信息量适中：同一横断面指路标志不宜超过3块，地名信息数量之和不宜超过3个，示例见图248。\nd) 地名信息宜省略属性信息；如，省（自治区、直辖市）、市。当省略属性信息可能造成误解时，可使用属性信息。\ne) 跨境公路，指引邻国地名信息时，应使用国家信息。\nf) 同一个出口的不同方向，地名信息应不同。\ng) 当道路路线方位走向较为明确时，可增加地理方位信息。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图248"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条自第121页起，a）～c）在第121页，d）～g）在第122页续完。",
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-005",
+    "type": "clause",
+    "page": 122,
+    "printed_page": 110,
+    "clause": "9.1.4",
+    "title": null,
+    "quote": "指引信息是有编号的道路时，绿底上使用道路编号；指引信息是无编号的一般道路时，绿底上使用蓝底白字的道路名称；指引信息是无编号的高速公路或城市快速路时，绿底上使用白底绿字的道路名称；指引信息是旅游景区时，绿底上使用棕底白字白图案的旅游景区名称或图形。",
+    "level": "信息",
+    "topics": [
+      "color",
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-006",
+    "type": "clause",
+    "page": 122,
+    "printed_page": 110,
+    "clause": "9.1.5",
+    "title": null,
+    "quote": "箭头使用按8.1.8。",
+    "level": "信息",
+    "topics": [
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "8.1.8"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-007",
+    "type": "clause",
+    "page": 122,
+    "printed_page": 110,
+    "clause": "9.1.6",
+    "title": null,
+    "quote": "计算基准点选取按以下原则。\na) 入口预告标志，以一般道路与高速公路连接线或城市快速路相交的平面交叉口或减速车道渐变段起点作为计算基准点。\nb) 出口预告标志及出口方向标志、服务区或停车区预告标志：\n——直接式单车道，以出口的渐变段起点为计算基准点，见图249a)；\n——平行式单车道，以出口的减速车道起点为计算基准点，见图249b)；\n——设辅助车道的平行式双车道，以出口的减速车道起点为计算基准点，见图249c)；\n——设辅助车道的直接式双车道，以出口的减速车道起点为计算基准点，见图249d)；\n——主线分岔，以渐变段起点（有共用车道）或分流点（无共用车道）为计算基准点，见图249e)、图249f)；\n——复杂情况下，经论证可使用部分硬路肩作为渐变段、辅助车道，计算基准点同上；\n——按车道指引时，出口方向标志移至一个车道或两个车道宽度起点处，计算基准点同上。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图249a",
+      "图249b",
+      "图249c",
+      "图249d",
+      "图249e",
+      "图249f"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-014",
+    "type": "clause",
+    "page": 124,
+    "printed_page": 112,
+    "clause": "9.2.1",
+    "title": null,
+    "quote": "分为路径指引标志、沿线信息指引标志、沿线设施指引标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-015",
+    "type": "clause",
+    "page": 124,
+    "printed_page": 112,
+    "clause": "9.2.2",
+    "title": null,
+    "quote": "路径指引标志如下：\na) 入口指引标志，包括入口预告标志，地点、方向标志，命名编号标志，路名标志；\nb) 确认标志，包括地点距离标志、命名编号标志、路名标志；\nc) 出口指引标志，包括出口预告标志、出口方向标志、出口标志及下一出口预告标志。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-016",
+    "type": "clause",
+    "page": 124,
+    "printed_page": 112,
+    "clause": "9.2.3",
+    "title": null,
+    "quote": "沿线信息指引标志如下：\na) 起点标志；\nb) 终点预告标志；\nc) 终点标志；\nd) 地名标志，参见8.4.1；\ne) 分界标志，参见8.4.2；\nf) 交通信息标志；\ng) 里程牌和百米牌；\nh) 停车领卡标志；\ni) 特殊天气建议速度标志；\nj) 隧道出口距离标志，参见8.6.3；\nk) 方向标志，参见8.6.4。\n注：凡参见第8章标志，标志底色为绿色。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "8.4.1",
+      "8.4.2",
+      "8.6.3",
+      "8.6.4"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "T13-017",
+    "type": "clause",
+    "page": 124,
+    "printed_page": 112,
+    "clause": "9.2.4",
+    "title": null,
+    "quote": "沿线设施指引标志如下：\na) 紧急电话标志；\nb) 救援电话标志；\nc) 收费站预告及收费站标志；\nd) 电子不停车收费(ETC)车道指引标志；\ne) 电子不停车收费(ETC)车道、人工收费车道、绿色通道标志；\nf) 停车场(区)标志，参见8.5.1，一般用于服务区、停车区内停车场指引；\ng) 港湾式紧急停车带标志，参见8.5.3；\nh) 服务区预告标志；\ni) 停车区预告标志；\nj) 爬坡车道标志；\nk) 超限检测站标志，参见8.5.10。\n注：凡参见第8章标志，标志底色为绿色。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "8.5.1",
+      "8.5.3",
+      "8.5.10"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条自第124页起，d）～k）及注在第125页（上下文页）续完。",
+    "task": "T13",
+    "task_kind": "text"
+  },
+  {
+    "id": "L29-001",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1",
+    "title": "入口预告标志",
+    "quote": "入口预告标志（路29、路30、路31、路32）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路29",
+      "路30",
+      "路31",
+      "路32"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条下分 9.3.1.1～9.3.1.4 四个下级条款，另见对应记录。",
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-001",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1",
+    "title": "入口预告标志",
+    "quote": "入口预告标志（路29、路30、路31、路32）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路29",
+      "路30",
+      "路31",
+      "路32"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-001",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1",
+    "title": "入口预告标志（路 29、路 30、路 31、路 32）",
+    "quote": "入口预告标志（路 29、路 30、路 31、路 32）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路29",
+      "路30",
+      "路31",
+      "路32"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条为标题条，下级条款 9.3.1.1–9.3.1.4 分别抽取。",
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-001",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1",
+    "title": "入口预告标志",
+    "quote": "入口预告标志（路29、路30、路31、路32）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路29",
+      "路30",
+      "路31",
+      "路32"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L29-002",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.1",
+    "title": null,
+    "quote": "用以指引进入高速公路或城市快速路的入口，设在驶入高速公路或城市快速路前的一般道路上适当位置，也可以在一般道路上的指路标志上指引。入口预告标志第一行是进入高速公路的编号或城市快速路的名称；第二行是进入道路的方向，一般以 A 层信息要素为主。如果进入的道路是到达一个方向的，应取 1 个地名，地名后宜增加“方向”；如果进入的道路是到达两个方向的，应取 2 个地名。",
+    "level": "宜",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-002",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.1",
+    "title": null,
+    "quote": "用以指引进入高速公路或城市快速路的入口，设在驶入高速公路或城市快速路前的一般道路上适当位置，也可以在一般道路上的指路标志上指引。入口预告标志第一行是进入高速公路的编号或城市快速路的名称；第二行是进入道路的方向，一般以 A 层信息要素为主。如果进入的道路是到达一个方向的，应取 1 个地名，地名后宜增加“方向”；如果进入的道路是到达两个方向的，应取 2 个地名。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-002",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.1",
+    "title": null,
+    "quote": "用以指引进入高速公路或城市快速路的入口，设在驶入高速公路或城市快速路前的一般道路上适当位置，也可以在一般道路上的指路标志上指引。入口预告标志第一行是进入高速公路的编号或城市快速路的名称；第二行是进入道路的方向，一般以 A 层信息要素为主。如果进入的道路是到达一个方向的，应取 1 个地名，地名后宜增加“方向”；如果进入的道路是到达两个方向的，应取 2 个地名。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-002",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.1",
+    "title": null,
+    "quote": "用以指引进入高速公路或城市快速路的入口，设在驶入高速公路或城市快速路前的一般道路上适当位置，也可以在一般道路上的指路标志上指引。入口预告标志第一行是进入高速公路的编号或城市快速路的名称；第二行是进入道路的方向，一般以 A 层信息要素为主。如果进入的道路是到达一个方向的，应取 1 个地名，地名后宜增加“方向”；如果进入的道路是到达两个方向的，应取 2 个地名。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L29-003",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.2",
+    "title": null,
+    "quote": "高速公路或城市快速路入口周边是县级以上城市、较大乡镇聚居地、著名地点或国道、省道、城市主干道，驶入高速公路或城市快速路前 1 个或 2 个主要交叉路口的指路标志上应指示前方高速公路或城市快速路信息。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-003",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.2",
+    "title": null,
+    "quote": "高速公路或城市快速路入口周边是县级以上城市、较大乡镇聚居地、著名地点或国道、省道、城市主干道，驶入高速公路或城市快速路前 1 个或 2 个主要交叉路口的指路标志上应指示前方高速公路或城市快速路信息。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-003",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.2",
+    "title": null,
+    "quote": "高速公路或城市快速路入口周边是县级以上城市、较大乡镇聚居地、著名地点或国道、省道、城市主干道，驶入高速公路或城市快速路前 1 个或 2 个主要交叉路口的指路标志上应指示前方高速公路或城市快速路信息。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-003",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.2",
+    "title": null,
+    "quote": "高速公路或城市快速路入口周边是县级以上城市、较大乡镇聚居地、著名地点或国道、省道、城市主干道，驶入高速公路或城市快速路前 1 个或 2 个主要交叉路口的指路标志上应指示前方高速公路或城市快速路信息。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L29-004",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.3",
+    "title": null,
+    "quote": "由一级公路、二级公路、城市主干路或城市快速路进入高速公路时，宜在距基准点前 500 m 处设置 500 m 入口预告标志，应在基准点处设置带行车方向指引的入口预告标志。图 250a)、图 250b)、图 250c)分别为入口后去往两个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；图 251a)、图 251b)、图 251c)分别为入口后去往一个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；无编号的高速公路或城市快速路入口预告标志，道路名称位于版面上部，为白底绿字，示例见图 252a)、图 252b)、图 252c)。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "color"
+    ],
+    "signs": [],
+    "refs": [
+      "图250",
+      "图251",
+      "图252"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图 250～图 252 的说明段紧接 9.3.1.3，按无编号段落照录在该条 quote 中。",
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-004",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.3",
+    "title": null,
+    "quote": "由一级公路、二级公路、城市主干路或城市快速路进入高速公路时，宜在距基准点前 500 m 处设置 500 m 入口预告标志，应在基准点处设置带行车方向指引的入口预告标志。图 250a)、图 250b)、图 250c)分别为入口后去往两个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；图 251a)、图 251b)、图 251c)分别为入口后去往一个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；无编号的高速公路或城市快速路入口预告标志，道路名称位于版面上部，为白底绿字，示例见图 252a)、图 252b)、图 252c)。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图250",
+      "图251",
+      "图252"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-004",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.3",
+    "title": null,
+    "quote": "由一级公路、二级公路、城市主干路或城市快速路进入高速公路时，宜在距基准点前 500 m 处设置 500 m 入口预告标志，应在基准点处设置带行车方向指引的入口预告标志。\n图 250a)、图 250b)、图 250c)分别为入口后去往两个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；图 251a)、图 251b)、图 251c)分别为入口后去往一个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；无编号的高速公路或城市快速路入口预告标志，道路名称位于版面上部，为白底绿字，示例见图 252a)、图 252b)、图 252c)。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "color",
+      "layout"
+    ],
+    "signs": [
+      "路31"
+    ],
+    "refs": [
+      "图250",
+      "图251",
+      "图252"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "第二段为条款后紧接的未编号说明段，照录在本条 quote 中；它引出了图250—图252。",
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-004",
+    "type": "clause",
+    "page": 125,
+    "printed_page": 113,
+    "clause": "9.3.1.3",
+    "title": null,
+    "quote": "由一级公路、二级公路、城市主干路或城市快速路进入高速公路时，宜在距基准点前 500 m 处设置 500 m 入口预告标志，应在基准点处设置带行车方向指引的入口预告标志。图 250a)、图 250b)、图 250c)分别为入口后去往两个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；图 251a)、图 251b)、图 251c)分别为入口后去往一个方向的 500 m 入口预告标志、带行车方向指引的入口预告标志；无编号的高速公路或城市快速路入口预告标志，道路名称位于版面上部，为白底绿字，示例见图 252a)、图 252b)、图 252c)。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图250",
+      "图251",
+      "图252"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L29-005",
+    "type": "clause",
+    "page": 126,
+    "printed_page": 114,
+    "clause": "9.3.1.4",
+    "title": null,
+    "quote": "驶入的高速公路或城市快速路为两条路重合路段，入口预告标志应同时指出两条路的编号信息及驶入道路的方向信息，见图 253a)、图 253b)、图 253c)。如果重合路段较短，需要选择重合路段之外的地名作为方向信息时，可使用图 253d)、图 253e)、图 253f)。",
+    "level": "应",
+    "topics": [
+      "info",
+      "route-shield",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图253"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条对应路32（两条高速公路路段重合的入口预告），因归入 9.3.1 而照录全文。",
+    "task": "L29",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L30-005",
+    "type": "clause",
+    "page": 126,
+    "printed_page": 114,
+    "clause": "9.3.1.4",
+    "title": null,
+    "quote": "驶入的高速公路或城市快速路为两条公路重合路段，入口预告标志应同时指出两条路的编号信息及驶入道路的方向信息，见图253a)、图253b)、图253c)。如果重合路段较短，需要选择重合路段之外的地名作为方向信息时，可使用图253d)、图253e)、图253f)。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图253"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条为 9.3.1 的下级条款，条文引用图253（路32），按条款归属规则一并照录；图253 属其他任务，不抽。",
+    "task": "L30",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L31-005",
+    "type": "clause",
+    "page": 126,
+    "printed_page": 114,
+    "clause": "9.3.1.4",
+    "title": null,
+    "quote": "驶入的高速公路或城市快速路为两条路重合路段，入口预告标志应同时指出两条路的编号信息及驶入道路的方向信息，见图 253a)、图 253b)、图 253c)。如果重合路段较短，需要选择重合路段之外的地名作为方向信息时，可使用图 253d)、图 253e)、图 253f)。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图253"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L31",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L32-005",
+    "type": "clause",
+    "page": 126,
+    "printed_page": 114,
+    "clause": "9.3.1.4",
+    "title": null,
+    "quote": "驶入的高速公路或城市快速路为两条路重合路段，入口预告标志应同时指出两条路的编号信息及驶入道路的方向信息，见图 253a)、图 253b)、图 253c)。如果重合路段较短，需要选择重合路段之外的地名作为方向信息时，可使用图 253d)、图 253e)、图 253f)。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图253"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条为 9.3.1 的下级条款，条文引用图253（路32），按条款归属规则一并照录。",
+    "task": "L32",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L33-001",
+    "type": "clause",
+    "page": 126,
+    "printed_page": 114,
+    "clause": "9.3.2",
+    "title": "地点、方向标志（路33、路34、路35）",
+    "quote": "用以指引高速公路或城市快速路两个行驶方向，设在驶入高速公路或城市快速路的匝道分岔点处。该标志版面内容应与预告标志相对应，见图 254a）。可增加高速公路的编号信息，见图 254b），也可增加高速公路的方向信息，见图 254c）。当分流点到分流鼻距离大于 100 m 时，宜在分流点处设置路上方的地点、方向标志，示例见图 255。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [
+      "路33",
+      "路34",
+      "路35"
+    ],
+    "refs": [
+      "图254a",
+      "图254b",
+      "图254c",
+      "图255"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款全文在本页结束，图 254、图 255 在下一页。",
+    "task": "L33",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L34-001",
+    "type": "clause",
+    "page": 126,
+    "printed_page": 114,
+    "clause": "9.3.2",
+    "title": "地点、方向标志（路33、路34、路35）",
+    "quote": "用以指引高速公路或城市快速路两个行驶方向，设在驶入高速公路或城市快速路的匝道分岔点处。该标志版面内容应与预告标志相对应，见图 254a）。可增加高速公路的编号信息，见图 254b），也可增加高速公路的方向信息，见图 254c）。当分流点到分流鼻距离大于 100 m 时，宜在分流点处设置路上方的地点、方向标志，示例见图 255。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [
+      "路33",
+      "路34",
+      "路35"
+    ],
+    "refs": [
+      "图254a",
+      "图254b",
+      "图254c",
+      "图255"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款全文在本页结束，图 254、图 255 在下一页。",
+    "task": "L34",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L35-001",
+    "type": "clause",
+    "page": 126,
+    "printed_page": 114,
+    "clause": "9.3.2",
+    "title": "地点、方向标志",
+    "quote": "用以指引高速公路或城市快速路两个行驶方向，设在驶入高速公路或城市快速路的匝道分岔点处。该标志版面内容应与预告标志相对应，见图 254a）。可增加高速公路的编号信息，见图 254b），也可增加高速公路的方向信息，见图 254c）。当分流点到分流鼻距离大于 100 m 时，宜在分流点处设置路上方的地点、方向标志，示例见图 255。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [
+      "路33",
+      "路34",
+      "路35"
+    ],
+    "refs": [
+      "图254a",
+      "图254b",
+      "图254c",
+      "图255"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L35",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L36-001",
+    "type": "clause",
+    "page": 128,
+    "printed_page": 116,
+    "clause": "9.3.4",
+    "title": "命名编号标志（路36）",
+    "quote": "用以指引高速公路的名称与编号，设在高速公路互通式立体交叉加速车道的渐变段终点后适当位置作为确认标志，也可在主线重复设置。图 257a)与图 257b)为国家高速公路和省级高速公路命名编号标志。根据路线总体走向可增加地理方位信息，也可增加地点表示的方向信息。示例见图 258，图 258a)为高速公路命名编号标志增加了地理方位信息，图 258b)为高速公路命名编号标志增加了地理方位信息、地点表示的方向信息，图 258c)为重合路段高速公路命名编号标志增加了地理方位信息。",
+    "level": "可",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [
+      "路36"
+    ],
+    "refs": [
+      "图257a",
+      "图257b",
+      "图258a",
+      "图258b",
+      "图258c"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款全文在本页结束。图 258 为增加地理方位、方向信息的示例，索引和制作图例编目均未把它归入路36，故未抽取。",
+    "task": "L36",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L37-001",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.5",
+    "title": "路名标志（路 37）",
+    "quote": "用以表明城市快速路的名称，见图 259。设在城市快速路互通式立体交叉加速车道的渐变段终点后适当位置作为确认标志，也可在主线重复设置。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路37"
+    ],
+    "refs": [
+      "图259"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L37",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-001",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6",
+    "title": "地点距离标志（路38、路39、路40）",
+    "quote": "城市区域多个出口时，宜表明前方城市的出口数量及相应的地点距离信息。图261a)设置在该城市第一个互通式立体交叉的第一块出口预告标志前，表明前方城市出口数量；图261b)设置在图261a)标志后。如互通式立体交叉间距较近，可不设图261a)标志。",
+    "level": "宜",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图261"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "9.3.6 标题之下的无编号段落，位于 9.3.6.3 与 9.3.6.4 之间，专门说明路39的图261。",
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L38-001",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.1",
+    "title": null,
+    "quote": "用以预告前方要经过的重要地点、道路名称或编号以及距离，设在互通式立体交叉加速车道的渐变段终点后 1 km 附近适当位置作为确认标志。互通式立体交叉间距大于 5 km 时应设置该标志，互通式立体交叉间距大于 10 km 时，可重复设置。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L38",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-002",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.1",
+    "title": null,
+    "quote": "用以预告前方要经过的重要地点、道路名称或编号以及距离，设在互通式立体交叉加速车道的渐变段终点后 1 km 附近适当位置作为确认标志。互通式立体交叉间距大于 5 km 时应设置该标志，互通式立体交叉间距大于 10 km 时，可重复设置。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L40-001",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.1",
+    "title": null,
+    "quote": "用以预告前方要经过的重要地点、道路名称或编号以及距离，设在互通式立体交叉加速车道的渐变段终点后 1 km 附近适当位置作为确认标志。互通式立体交叉间距大于 5 km 时应设置该标志，互通式立体交叉间距大于 10 km 时，可重复设置。",
+    "level": "应",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L40",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L38-002",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.2",
+    "title": null,
+    "quote": "地点距离标志上地点距离信息不宜超过三行，地点、道路信息由近及远按自上而下的顺序排列。地点距离标志的信息应与入口指引标志、出口指引标志信息相呼应，重复设置的地点距离标志应保持信息的一致性。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L38",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-003",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.2",
+    "title": null,
+    "quote": "地点距离标志上地点距离信息不宜超过三行，地点、道路信息由近及远按自上而下的顺序排列。地点距离标志的信息应与入口指引标志、出口指引标志信息相呼应，重复设置的地点距离标志应保持信息的一致性。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L40-002",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.2",
+    "title": null,
+    "quote": "地点距离标志上地点距离信息不宜超过三行，地点、道路信息由近及远按自上而下的顺序排列。地点距离标志的信息应与入口指引标志、出口指引标志信息相呼应，重复设置的地点距离标志应保持信息的一致性。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L40",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L38-003",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.3",
+    "title": null,
+    "quote": "地点距离标志见图 260。第一行地点距离信息应为经由前方互通式立体交叉的目的地信息，第二行与第三行地点距离信息宜分别为前方互通式立体交叉后路线前进方向上最近的 B 层信息及 A 层信息。城市区域多个出口时，宜表明前方城市的出口数量及相应的地点距离信息。图 261a) 设置在该城市第一个互通式立体交叉的第一块出口预告标志前，表明前方城市出口数量；图 261b) 设置在图 261a) 标志后。如互通式立体交叉间距较近，可不设图 261a) 标志。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [
+      "路38"
+    ],
+    "refs": [
+      "图260",
+      "图261"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "图260 下方另有一段未编号文字（关于图261），按原文一并照录在图260 所属条款 9.3.6.3 内；图261 属于路39，未单独抽图。",
+    "task": "L38",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-004",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.3",
+    "title": null,
+    "quote": "地点距离标志见图 260。第一行地点距离信息应为经由前方互通式立体交叉的目的地信息，第二行与第三行地点距离信息宜分别为前方互通式立体交叉后路线前进方向上最近的 B 层信息及 A 层信息。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图260"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条同时讲了路38的图260，按归属规则照录全文。",
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L40-003",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.3",
+    "title": null,
+    "quote": "地点距离标志见图 260。第一行地点距离信息应为经由前方互通式立体交叉的目的地信息，第二行与第三行地点距离信息宜分别为前方互通式立体交叉后路线前进方向上最近的 B 层信息及 A 层信息。城市区域多个出口时，宜表明前方城市的出口数量及相应的地点距离信息。图 261a)设置在该城市第一个互通式立体交叉的第一块出口预告标志前，表明前方城市出口数量；图 261b)设置在图 261a)标志后。如互通式立体交叉间距较近，可不设图 261a)标志。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图260",
+      "图261"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L40",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L38-004",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.4",
+    "title": null,
+    "quote": "除了当前高速公路到达的地点距离信息外，还需同时指引前方到达道路上的地点距离信息时，地点距离标志见图 262。当前道路上的地点距离信息、前方到达道路上地点距离信息以横线分开，当前道路地点距离信息在上，前方到达道路上地点距离信息在下，并应给出道路编号。注 1：图中横线表示当前道路地点距离信息和前方到达道路上地点距离信息的分隔。注 2：图 262a) 表示当前道路为 S10 与 S52 重合路段，前方到洋后 8 km；前方到达 G3，通过 G3 到衢州 112 km、福州 215 km。图 262b) 表示当前道路为 G15，前方到南通 25 km；前方到达 G25，通过 G25 到扬州 92 km、南京 115 km。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图262"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条从第 129 页开始，第 130 页续完；注 1、注 2 一并照录。图262 属于路40，未单独抽图。",
+    "task": "L38",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-005",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.4",
+    "title": null,
+    "quote": "除了当前高速公路到达的地点距离信息外，还需同时指引前方到达道路上的地点距离信息时，地点距离标志见图 262。当前道路上的地点距离信息、前方到达道路上地点距离信息以横线分开，当前道路地点距离信息在上，前方到达道路上地点距离信息在下，并应给出道路编号。\n注1：图中横线表示当前道路地点距离信息和前方到达道路上地点距离信息的分隔。\n注2：图262a)表示当前道路为 S10 与 S52 重合路段，前方到洋后 8 km；前方到达 G3，通过 G3 到衢州 112 km、福州 215 km。图262b)表示当前道路为 G15，前方到南通 25 km；前方到达 G25，通过 G25 到扬州 92 km、南京 115 km。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图262"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条在第129页开始，第130页续完；注1、注2为图262的图下注。",
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L40-004",
+    "type": "clause",
+    "page": 129,
+    "printed_page": 117,
+    "clause": "9.3.6.4",
+    "title": null,
+    "quote": "除了当前高速公路到达的地点距离信息外，还需同时指引前方到达道路上的地点距离信息时，地点距离标志见图 262。当前道路上的地点距离信息、前方到达道路上地点距离信息以横线分开，当前道路地点距离信息在上，前方到达道路上地点距离信息在下，并应给出道路编号。注 1：图中横线表示当前道路地点距离信息和前方到达道路上地点距离信息的分隔。注 2：图 262a)表示当前道路为 S10 与 S52 重合路段，前方到洋后 8 km；前方到达 G3，通过 G3 到衢州 112 km、福州 215 km。图 262b)表示当前道路为 G15，前方到南通 25 km；前方到达 G25，通过 G25 到扬州 92 km、南京 115 km。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "route-shield"
+    ],
+    "signs": [
+      "路40"
+    ],
+    "refs": [
+      "图262"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款起始于第 129 页，在第 130 页续完；两条注照录在 quote 内。",
+    "task": "L40",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L38-005",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.6.5",
+    "title": null,
+    "quote": "距离的数值确定应同 8.1.9。",
+    "level": "应",
+    "topics": [
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "8.1.9"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L38",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L39-006",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.6.5",
+    "title": null,
+    "quote": "距离的数值确定应同 8.1.9。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "8.1.9"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L39",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L40-005",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.6.5",
+    "title": null,
+    "quote": "距离的数值确定应同 8.1.9。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "8.1.9"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L40",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L41-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.7",
+    "title": "出口编号标志（路41）",
+    "quote": "用以表示出口编号。该标志不单独设置，通常设置于出口预告标志、出口方向标志的顶角处，并根据出口相对位置设置在左上角或右上角。图263a)、图263b)及图263c)分别为出口在主线右侧、左侧时的出口编号标志。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路41"
+    ],
+    "refs": [
+      "图263"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L41",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L42-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "quote": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路42",
+      "路43",
+      "路44",
+      "路45",
+      "路46",
+      "路47",
+      "路48",
+      "路49",
+      "路50",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，无独立正文；下级条款为 9.3.8.1～9.3.8.3。",
+    "task": "L42",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L43-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "quote": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路42",
+      "路43",
+      "路44",
+      "路45",
+      "路46",
+      "路47",
+      "路48",
+      "路49",
+      "路50",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，无独立正文；下级条款为 9.3.8.1～9.3.8.3。",
+    "task": "L43",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L44-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": "出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）",
+    "quote": "出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路42",
+      "路43",
+      "路44",
+      "路45",
+      "路46",
+      "路47",
+      "路48",
+      "路49",
+      "路50",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，无独立正文；下级条款为 9.3.8.1～9.3.8.3。",
+    "task": "L44",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L45-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": "出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）",
+    "quote": "出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路42",
+      "路43",
+      "路44",
+      "路45",
+      "路46",
+      "路47",
+      "路48",
+      "路49",
+      "路50",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，无独立正文；下级条款为 9.3.8.1～9.3.8.3。",
+    "task": "L45",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "quote": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路42",
+      "路43",
+      "路44",
+      "路45",
+      "路46",
+      "路47",
+      "路48",
+      "路49",
+      "路50",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，无独立正文；下级条款为 9.3.8.1～9.3.8.3。",
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L47-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": "出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）",
+    "quote": "出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路42",
+      "路43",
+      "路44",
+      "路45",
+      "路46",
+      "路47",
+      "路48",
+      "路49",
+      "路50",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，无独立正文；下级条款为 9.3.8.1～9.3.8.3。",
+    "task": "L47",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L50-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "quote": "出口预告标志（路42、路44、路46、路49、路50）及出口方向标志（路43、路45、路47、路48、路51）",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路42",
+      "路43",
+      "路44",
+      "路45",
+      "路46",
+      "路47",
+      "路48",
+      "路49",
+      "路50",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条只有标题，无独立正文；下级条款为 9.3.8.1～9.3.8.3。",
+    "task": "L50",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L51-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8",
+    "title": null,
+    "quote": "出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路42",
+      "路44",
+      "路46",
+      "路49",
+      "路50",
+      "路43",
+      "路45",
+      "路47",
+      "路48",
+      "路51"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L51",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L42-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志、出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。枢纽互通式立体交叉的出口预告标志见图 266。枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条在第 132 页续完：图 267 之后接续“枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引……示例见图 269。”；起始页仍写第 130 页。",
+    "task": "L42",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L43-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志、出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。枢纽互通式立体交叉的出口预告标志见图 266。枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条在第 132 页续完：图 267 之后接续“枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引……示例见图 269。”；起始页仍写第 130 页。",
+    "task": "L43",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L44-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。枢纽互通式立体交叉的出口预告标志见图 266。枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条在第 132 页续完，续文为“枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引……示例见图 269。”；起始页仍写第 130 页。",
+    "task": "L44",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L45-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。枢纽互通式立体交叉的出口预告标志见图 266。枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条在第 132 页续完，续文为“枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引……示例见图 269。”；起始页仍写第 130 页。",
+    "task": "L45",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。枢纽互通式立体交叉的出口预告标志见图 266。枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条在第 132 页续完：图 267 之后接续“枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引……示例见图 269。”；起始页仍写第 130 页。",
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L47-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。枢纽互通式立体交叉的出口预告标志见图 266。枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "route-shield"
+    ],
+    "signs": [],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条在第 132 页续完，续文为“枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引……示例见图 269。”；起始页仍写第 130 页。",
+    "task": "L47",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L48-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。\n出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。\n一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。\n枢纽互通式立体交叉的出口预告标志见图 266。\n枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "layout",
+      "route-shield"
+    ],
+    "signs": [
+      "路48"
+    ],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "9.3.8 标题为“出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）”；标题下直接进入 9.3.8.1，无独立正文。",
+    "task": "L48",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L49-001",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。\n出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。\n一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。\n枢纽互通式立体交叉的出口预告标志见图 266。\n枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。\n枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "layout",
+      "route-shield",
+      "arrow"
+    ],
+    "signs": [
+      "路49"
+    ],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "9.3.8 标题为“出口预告标志（路 42、路 44、路 46、路 49、路 50）及出口方向标志（路 43、路 45、路 47、路 48、路 51）”；标题下直接进入 9.3.8.1，无独立正文。本条末段（主线方向信息指引）在第 132 页图 268、图 269 之前接续，无条款编号，仍属 9.3.8.1。",
+    "task": "L49",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L50-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。\n出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。\n一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。\n枢纽互通式立体交叉的出口预告标志见图 266。\n枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。\n枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "route-shield"
+    ],
+    "signs": [
+      "路50"
+    ],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条自第 130 页起，跨第 131 页图 264～图 267，末段续在第 132 页页首；末段已照录在 quote 末尾。",
+    "task": "L50",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L51-002",
+    "type": "clause",
+    "page": 130,
+    "printed_page": 118,
+    "clause": "9.3.8.1",
+    "title": null,
+    "quote": "用以预告和指引出口，在距离基准点 2 km、1 km、500 m 和基准点处应分别设置 2 km、1 km、500 m 出口预告标志，出口方向标志；并应同时附着出口编号标志。枢纽互通式立体交叉在距离基准点 3 km 处，宜增加 3 km 出口预告标志。城区互通式立体交叉间距较近时，可不设 2 km 出口预告标志。出口预告标志与出口方向标志上信息应相同，第一行为出口到达的道路编号或名称；第二行为出口后去往的地名。如果出口后去往 1 个方向，宜取 1 个地名；如果出口后去往 2 个方向，宜取 2 个地名。一般互通式立体交叉的出口预告及出口方向标志见图 264、图 265。枢纽互通式立体交叉的出口预告标志见图 266。枢纽互通式立体交叉出口匝道为单车道时，出口方向标志见图 267a)；出口匝道为 2 条车道，驾驶人沿着不同行车道方向通往不同的目的地时，出口方向标志见图 267b)、图 267c)。枢纽互通式立体交叉出口预告标志、出口方向标志处可增加主线方向信息指引，主线方向信息指引的箭头可向上，表示行车方向，也可向下对着车道，见图 268a)、图 268b)。示例见图 269。",
+    "level": "应",
+    "topics": [
+      "info",
+      "layout",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图264",
+      "图265",
+      "图266",
+      "图267",
+      "图268",
+      "图269"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条起始于第 130 页，末段（主线方向信息指引）在第 132 页续完；page 仍写起始页。",
+    "task": "L51",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L42-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L42",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L43-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L43",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L44-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L44",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L45-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L45",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L47-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow"
+    ],
+    "signs": [],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L47",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L48-002",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "arrow",
+      "color",
+      "layout",
+      "info"
+    ],
+    "signs": [
+      "路48"
+    ],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L48",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L49-002",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "arrow",
+      "color",
+      "layout",
+      "info"
+    ],
+    "signs": [
+      "路49"
+    ],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L49",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L50-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow"
+    ],
+    "signs": [
+      "路50"
+    ],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L50",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L51-003",
+    "type": "clause",
+    "page": 132,
+    "printed_page": 120,
+    "clause": "9.3.8.2",
+    "title": null,
+    "quote": "直出车道是从主线连续行驶不变车道将直接驶出高速公路的主线车道。有直出车道的互通式立体交叉出口预告标志、出口方向标志的箭头部分应采用黄底黑箭头。见图 270。示例见附录 I。",
+    "level": "应",
+    "topics": [
+      "color",
+      "arrow",
+      "layout"
+    ],
+    "signs": [],
+    "refs": [
+      "图270",
+      "附录I"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L51",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L42-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L42",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L43-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L43",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L44-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L44",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L45-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L45",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L46-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L46",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L47-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L47",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L48-003",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "info",
+      "layout"
+    ],
+    "signs": [
+      "路48"
+    ],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L48",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L49-003",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "info",
+      "layout"
+    ],
+    "signs": [
+      "路49"
+    ],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L49",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L50-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [
+      "路50"
+    ],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L50",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L51-004",
+    "type": "clause",
+    "page": 133,
+    "printed_page": 121,
+    "clause": "9.3.8.3",
+    "title": null,
+    "quote": "出口预告及出口方向标志不应采用复杂图形。道路分岔，枢纽互通式立体交叉双出口，枢纽互通式立体交叉的出口匝道为 2 条车道时，出口预告及出口方向标志可采用图 271 所示的图形及版面。双出口枢纽互通式立体交叉的出口预告标志采用图形时，宜省略主线信息，设置示例见图 272。",
+    "level": "不应",
+    "topics": [
+      "shape",
+      "layout",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "图271",
+      "图272"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L51",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L52-001",
+    "type": "clause",
+    "page": 138,
+    "printed_page": 126,
+    "clause": "9.3.9",
+    "title": "300 m、200 m、100 m 出口预告标志（路 52）",
+    "quote": "用以预告距离出口 300 m、200 m、100 m，有条件时设置在距枢纽互通式立体交叉的基准点 300 m、200 m、100 m 处，见图 274。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路52"
+    ],
+    "refs": [
+      "图274"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条在本页结束；第 139 页的 9.3.10、9.3.11 属于其他标志，未抽取。",
+    "task": "L52",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L53-001",
+    "type": "clause",
+    "page": 139,
+    "printed_page": 127,
+    "clause": "9.3.10",
+    "title": "出口标志（路53）",
+    "quote": "用以指引高速公路或城市快速路出口，设置在高速公路或城市快速路驶出匝道的分流鼻端部。见图 275。",
+    "level": "信息",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路53"
+    ],
+    "refs": [
+      "图275"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本页其后为 9.3.11（路54），不属本任务。",
+    "task": "L53",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L54-001",
+    "type": "clause",
+    "page": 139,
+    "printed_page": 127,
+    "clause": "9.3.11",
+    "title": "下一出口预告标志（路54）",
+    "quote": "当互通式立体交叉间距大于 8 km 时，可设置下一出口预告标志，预告下一出口的信息和距离，见图 276。如果设置该标志，应设在 500 m 出口预告标志的下方。汉字字高可减小，数字字高宜不变。示例见图 277。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "size",
+      "info",
+      "char-height"
+    ],
+    "signs": [
+      "路54"
+    ],
+    "refs": [
+      "图276",
+      "图277"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "9.3.11 正文全部在第 139 页；第 140 页起为 9.4 其他标志条款。",
+    "task": "L54",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L55-001",
+    "type": "clause",
+    "page": 140,
+    "printed_page": 128,
+    "clause": "9.4.1",
+    "title": "起点标志（路 55、路 56）",
+    "quote": "设在高速公路或城市快速路的起点，见图 278。无编号的高速公路或城市快速路起点标志见图 279。",
+    "level": "信息",
+    "topics": [
+      "placement",
+      "route-shield"
+    ],
+    "signs": [
+      "路55",
+      "路56"
+    ],
+    "refs": [
+      "图278",
+      "图279"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款同时提到路55与路56；本任务只抽路55的图278，图279属路56任务。",
+    "task": "L55",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L56-001",
+    "type": "clause",
+    "page": 140,
+    "printed_page": 128,
+    "clause": "9.4.1",
+    "title": "起点标志（路 55、路 56）",
+    "quote": "设在高速公路或城市快速路的起点，见图 278。无编号的高速公路或城市快速路起点标志见图 279。",
+    "level": "信息",
+    "topics": [
+      "placement",
+      "route-shield"
+    ],
+    "signs": [
+      "路55",
+      "路56"
+    ],
+    "refs": [
+      "图278",
+      "图279"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款同时提到路55与路56；本任务只抽路56的图279，图278属路55任务。",
+    "task": "L56",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L57-001",
+    "type": "clause",
+    "page": 140,
+    "printed_page": 128,
+    "clause": "9.4.2",
+    "title": "终点预告标志（路 57、路 58）",
+    "quote": "用以预告高速公路或城市快速路终点，见图 280。设在距离高速公路或城市快速路终点前 2 km、1 km、500 m处，无编号的高速公路或城市快速路终点预告见图 281。与其他高速公路或城市快速路相接时，可不设置终点预告标志。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路57",
+      "路58"
+    ],
+    "refs": [
+      "图280",
+      "图281"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款同时提及路58，按归属规则整条照录；路58的图281在第141页，不属本任务。",
+    "task": "L57",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L58-001",
+    "type": "clause",
+    "page": 140,
+    "printed_page": 128,
+    "clause": "9.4.2",
+    "title": "终点预告标志（路 57、路 58）",
+    "quote": "用以预告高速公路或城市快速路终点，见图 280。设在距离高速公路或城市快速路终点前 2 km、1 km、500 m处，无编号的高速公路或城市快速路终点预告见图 281。与其他高速公路或城市快速路相接时，可不设置终点预告标志。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路57",
+      "路58"
+    ],
+    "refs": [
+      "图280",
+      "图281"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款同时提到路57与路58，按归属规则整条照录；路57的图280属其他任务，路58的图281在第141页。",
+    "task": "L58",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L59-001",
+    "type": "clause",
+    "page": 141,
+    "printed_page": 129,
+    "clause": "9.4.3",
+    "title": "终点标志（路 59、路 60）",
+    "quote": "用以指示高速公路或城市快速路终点，见图 282。设在高速公路或城市快速路终点处。无编号的高速公路或城市快速路终点标志见图 283。与其他高速公路或城市快速路相接时，可不设置终点标志。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "route-shield",
+      "info"
+    ],
+    "signs": [
+      "路59",
+      "路60"
+    ],
+    "refs": [
+      "图282",
+      "图283"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款同时提到路59与路60，照录全文；本任务只抽路59的图282，图283（无编号终点）属路60任务。",
+    "task": "L59",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L60-001",
+    "type": "clause",
+    "page": 141,
+    "printed_page": 129,
+    "clause": "9.4.3",
+    "title": "终点标志（路 59、路 60）",
+    "quote": "用以指示高速公路或城市快速路终点，见图 282。设在高速公路或城市快速路终点处。无编号的高速公路或城市快速路终点标志见图 283。与其他高速公路或城市快速路相接时，可不设置终点标志。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路59",
+      "路60"
+    ],
+    "refs": [
+      "图282",
+      "图283"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款在第 141 页完整结束；第 142 页为 9.4.4、9.4.5 等其他标志条款。",
+    "task": "L60",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L61-001",
+    "type": "clause",
+    "page": 142,
+    "printed_page": 130,
+    "clause": "9.4.4",
+    "title": "交通信息标志（路 61）",
+    "quote": "用以指示收听高速公路或城市快速路交通信息广播的频率，见图 284。可在适当地点设置，根据需要可重复设置。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路61"
+    ],
+    "refs": [
+      "图284"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L61",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L62-001",
+    "type": "clause",
+    "page": 142,
+    "printed_page": 130,
+    "clause": "9.4.5",
+    "title": "里程牌（路 62、路 63）和百米牌（路 64）",
+    "quote": "里程牌（路 62、路 63）和百米牌（路 64）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路62",
+      "路63",
+      "路64"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L62",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L63-001",
+    "type": "clause",
+    "page": 142,
+    "printed_page": 130,
+    "clause": "9.4.5",
+    "title": "里程牌（路62、路63）和百米牌（路64）",
+    "quote": "里程牌（路62、路63）和百米牌（路64）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路62",
+      "路63",
+      "路64"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L63",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L64-001",
+    "type": "clause",
+    "page": 142,
+    "printed_page": 130,
+    "clause": "9.4.5",
+    "title": "里程牌（路 62、路 63）和百米牌（路 64）",
+    "quote": "里程牌（路 62、路 63）和百米牌（路 64）",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路62",
+      "路63",
+      "路64"
+    ],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本页只有标题行，未印正文；9.4.5.1 讲的是里程牌（路62、路63），属其他任务。",
+    "task": "L64",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L62-002",
+    "type": "clause",
+    "page": 142,
+    "printed_page": 130,
+    "clause": "9.4.5.1",
+    "title": "里程牌",
+    "quote": "用以指示高速公路或城市快速路的里程、公路编号或名称，形状如图 285 所示，尺寸一般为 70 cm×48 cm，绿底白字。一般以单柱式设置于高速公路两侧或中央分隔带内。无编号的高速公路或城市快速路的里程牌见图 286。",
+    "level": "信息",
+    "topics": [
+      "size",
+      "shape",
+      "color",
+      "placement"
+    ],
+    "signs": [
+      "路62",
+      "路63"
+    ],
+    "refs": [
+      "图285",
+      "图286"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L62",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L63-002",
+    "type": "clause",
+    "page": 142,
+    "printed_page": 130,
+    "clause": "9.4.5.1",
+    "title": "里程牌",
+    "quote": "用以指示高速公路或城市快速路的里程、公路编号或名称，形状如图 285 所示，尺寸一般为 70 cm×48 cm，绿底白字。一般以单柱式设置于高速公路两侧或中央分隔带内。无编号的高速公路或城市快速路的里程牌见图 286。",
+    "level": "信息",
+    "topics": [
+      "size",
+      "shape",
+      "color",
+      "placement"
+    ],
+    "signs": [
+      "路62",
+      "路63"
+    ],
+    "refs": [
+      "图285",
+      "图286"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L63",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L62-004",
+    "type": "clause",
+    "page": 143,
+    "printed_page": 131,
+    "clause": "9.4.5.2",
+    "title": "百米牌",
+    "quote": "设在高速公路或城市快速路两侧各里程牌之间，每隔 100 m 设一块。见图 287，圆形，直径一般为 10 cm～15 cm，绿底白字，百米数字字高 5 cm～7.5 cm，公里数字字高 1.8 cm～2.5 cm。百米牌宜附设于两侧的柱式轮廓标上，也可附设在护栏等设施上。",
+    "level": "宜",
+    "topics": [
+      "size",
+      "color",
+      "char-height",
+      "placement"
+    ],
+    "signs": [
+      "路64"
+    ],
+    "refs": [
+      "图287"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L62",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L63-004",
+    "type": "clause",
+    "page": 143,
+    "printed_page": 131,
+    "clause": "9.4.5.2",
+    "title": "百米牌",
+    "quote": "设在高速公路或城市快速路两侧各里程牌之间，每隔 100 m 设一块。见图 287，圆形，直径一般为 10 cm～15 cm，绿底白字，百米数字字高 5 cm～7.5 cm，公里数字字高 1.8 cm～2.5 cm。百米牌宜附设于两侧的柱式轮廓标上，也可附设在护栏等设施上。",
+    "level": "宜",
+    "topics": [
+      "size",
+      "color",
+      "char-height",
+      "placement"
+    ],
+    "signs": [
+      "路64"
+    ],
+    "refs": [
+      "图287"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L63",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L64-002",
+    "type": "clause",
+    "page": 143,
+    "printed_page": 131,
+    "clause": "9.4.5.2",
+    "title": "百米牌",
+    "quote": "设在高速公路或城市快速路两侧各里程牌之间，每隔 100 m 设一块。见图 287，圆形，直径一般为 10 cm～15 cm，绿底白字，百米数字字高 5 cm～7.5 cm，公里数字字高 1.8 cm～2.5 cm。百米牌宜附设于两侧的柱式轮廓标上，也可附设在护栏等设施上。",
+    "level": "宜",
+    "topics": [
+      "size",
+      "color",
+      "char-height",
+      "placement"
+    ],
+    "signs": [
+      "路64"
+    ],
+    "refs": [
+      "图287"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L64",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L65-001",
+    "type": "clause",
+    "page": 143,
+    "printed_page": 131,
+    "clause": "9.4.6",
+    "title": "停车领卡标志（路65）",
+    "quote": "用以提示停车领卡，见图 288。设在进入高速公路收费站前适当位置。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路65"
+    ],
+    "refs": [
+      "图288"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L65",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L66-001",
+    "type": "clause",
+    "page": 144,
+    "printed_page": 132,
+    "clause": "9.4.7",
+    "title": "特殊天气建议速度标志（路 66）",
+    "quote": "用以提醒驾驶人在雨、雪、雾等特殊天气下，以建议速度行驶，见图 289。和白色半圆状车距确认线配合使用，示例见图 290。图 289a)表示在特殊天气下，仅能看到前方一个半圆状车距线时，建议车速为 50 km/h；图 289b)表示在特殊天气下，仅能看到前方两个半圆状车距线时，建议车速为 60 km/h，标志中的建议速度数值仅为示例。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路66"
+    ],
+    "refs": [
+      "图289",
+      "图290"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L66",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L67-001",
+    "type": "clause",
+    "page": 145,
+    "printed_page": 133,
+    "clause": "9.5.1",
+    "title": "紧急电话标志（路 67、路 68）",
+    "quote": "用以指示高速公路紧急电话的位置，可单独设置也可设在紧急电话的立柱上或电话箱上。图 291 为指示紧急电话位置的标志；图 292 用以指示距出事点最近紧急电话的方向及距离，设在高速公路沿线各紧急电话之间相应位置。标志上指示的距离可根据具体情况改变。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路67",
+      "路68"
+    ],
+    "refs": [
+      "图291",
+      "图292"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L67",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L68-001",
+    "type": "clause",
+    "page": 145,
+    "printed_page": 133,
+    "clause": "9.5.1",
+    "title": "紧急电话标志（路 67、路 68）",
+    "quote": "用以指示高速公路紧急电话的位置，可单独设置也可设在紧急电话的立柱上或电话箱上。图 291 为指示紧急电话位置的标志；图 292 用以指示距出事点最近紧急电话的方向及距离，设在高速公路沿线各紧急电话之间相应位置。标志上指示的距离可根据具体情况改变。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路67",
+      "路68"
+    ],
+    "refs": [
+      "图291",
+      "图292"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本条同时讲路67与路68，按要求照录全文。路67 的图291 与 E.234 属其他任务。",
+    "task": "L68",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L69-001",
+    "type": "clause",
+    "page": 146,
+    "printed_page": 134,
+    "clause": "9.5.2",
+    "title": "救援电话标志（路 69）",
+    "quote": "用以指示救援电话号码，见图293。未设置紧急电话的高速公路上应设置救援电话标志。\n注：电话号码为示例。",
+    "level": "应",
+    "topics": [
+      "info"
+    ],
+    "signs": [
+      "路69"
+    ],
+    "refs": [
+      "图293"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L69",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L70-001",
+    "type": "clause",
+    "page": 146,
+    "printed_page": 134,
+    "clause": "9.5.3",
+    "title": "收费站预告及收费站标志（路70）",
+    "quote": "用以指示前方收费站。根据需要，可在距收费广场渐变段起点 2 km、1 km、500 m 及渐变段起点处对应设置收费站预告标志与收费站标志，见图 294。收费站预告及收费站标志设置时，可配合设置限速标志。",
+    "level": "可",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路70"
+    ],
+    "refs": [
+      "图294"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本页还有 9.5.2（路69）、图291～293 和 9.5.4 开头，均属其他任务，未抄录。",
+    "task": "L70",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L71-001",
+    "type": "clause",
+    "page": 146,
+    "printed_page": 134,
+    "clause": "9.5.4",
+    "title": "电子不停车收费(ETC)车道指引标志(路 71)",
+    "quote": "用以指明电子不停车收费车道，设在收费广场渐变段起点前 300 m 处，标志版面中宜指示收费车道数量，当车道数量超过 5 时，以 5 车道表示，黄色箭头表示 ETC 车辆的行驶方向。图 295 表示单向 4 个收费车道时的电子不停车收费(ETC)车道指引标志。",
+    "level": "宜",
+    "topics": [
+      "placement",
+      "info",
+      "arrow",
+      "layout"
+    ],
+    "signs": [
+      "路71"
+    ],
+    "refs": [
+      "图295"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款在第 146 页起始，第 147 页续完；record 的 page 写起始页。",
+    "task": "L71",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L72-001",
+    "type": "clause",
+    "page": 147,
+    "printed_page": 135,
+    "clause": "9.5.5",
+    "title": "电子不停车收费(ETC)车道、人工收费车道、绿色通道标志(路 72、路 73、路 74)",
+    "quote": "用以指明电子不停车收费(ETC)车道、人工收费车道、绿色通道，附着于收费大棚收费车道上方。图 296a)表示电子不停车收费(ETC)车道，图 296b)表示人工收费车道，图 296c)表示绿色通道。当一条收费车道既用作人工收费车道，又用作绿色通道时，示例见图 297a)；当一条收费车道既用作人工收费车道，又用作绿色通道，又用作电子不停车收费(ETC)车道时，示例见图 297b)。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路72",
+      "路73",
+      "路74"
+    ],
+    "refs": [
+      "图296a)",
+      "图296b)",
+      "图296c)",
+      "图297a)",
+      "图297b)"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款同时规定路72、路73、路74三个标志，按原文完整照录；本任务只抽取路72的图。",
+    "task": "L72",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L73-001",
+    "type": "clause",
+    "page": 147,
+    "printed_page": 135,
+    "clause": "9.5.5",
+    "title": "电子不停车收费(ETC)车道、人工收费车道、绿色通道标志(路 72、路 73、路 74)",
+    "quote": "用以指明电子不停车收费(ETC)车道、人工收费车道、绿色通道，附着于收费大棚收费车道上方。图 296a)表示电子不停车收费(ETC)车道，图 296b)表示人工收费车道，图 296c)表示绿色通道。当一条收费车道既用作人工收费车道，又用作绿色通道时，示例见图 297a)；当一条收费车道既用作人工收费车道，又用作绿色通道，又用作电子不停车收费(ETC)车道时，示例见图 297b)。",
+    "level": "信息",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路72",
+      "路73",
+      "路74"
+    ],
+    "refs": [
+      "图296a)",
+      "图296b)",
+      "图296c)",
+      "图297a)",
+      "图297b)"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条整条在本页完结，第 148 页起为 9.5.6 服务区预告标志（路75），与本任务无关。条文同时讲述路72、路73、路74，全文照录。",
+    "task": "L73",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L74-001",
+    "type": "clause",
+    "page": 147,
+    "printed_page": 135,
+    "clause": "9.5.5",
+    "title": "电子不停车收费(ETC)车道、人工收费车道、绿色通道标志(路 72、路 73、路 74)",
+    "quote": "用以指明电子不停车收费(ETC)车道、人工收费车道、绿色通道，附着于收费大棚收费车道上方。图 296a)表示电子不停车收费(ETC)车道，图 296b)表示人工收费车道，图 296c)表示绿色通道。当一条收费车道既用作人工收费车道，又用作绿色通道时，示例见图 297a)；当一条收费车道既用作人工收费车道，又用作绿色通道，又用作电子不停车收费(ETC)车道时，示例见图 297b)。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路72",
+      "路73",
+      "路74"
+    ],
+    "refs": [
+      "图296a)",
+      "图296b)",
+      "图296c)",
+      "图297a)",
+      "图297b)"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "条款同时规定路72、路73、路74三个标志，按原文完整照录；本任务只抽取路74的图。",
+    "task": "L74",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L75-001",
+    "type": "clause",
+    "page": 148,
+    "printed_page": 136,
+    "clause": "9.5.6",
+    "title": "服务区预告标志",
+    "quote": "9.5.6 服务区预告标志（路75）\n用以预告服务区的位置，分别设在距基准点 2 km、1 km、基准点及服务区入口处。图 298a)、图 298b)、图 298c)、图 298d)、图 298e)、图 298f) 为服务区 2 km、1 km、基准点处预告标志，其中图 298a)、图 298b)、图 298c) 为一般服务区预告标志，图 298d)、图 298e)、图 298f) 为能够提供住宿的服务区预告标志。图 298g)、图 298h) 为设置在服务区入口处的标志。如有需要，可在距服务区 500 m 或路段适当位置增设一块预告标志。当服务区间距大于 25 km 时，可在距最近的服务区前 3 km 处设置连续预告下两个或三个服务区的预告标志。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路75"
+    ],
+    "refs": [
+      "图298"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本页条款下半为 9.5.7 停车区预告标志（路76），不属本任务。",
+    "task": "L75",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L76-001",
+    "type": "clause",
+    "page": 148,
+    "printed_page": 136,
+    "clause": "9.5.7",
+    "title": "停车区预告标志",
+    "quote": "9.5.7 停车区预告标志（路76）\n用以预告停车区的位置，见图 299。分别设在距基准点 1 km 处、基准点及停车区入口附近。如有需要，可在距基准点 500 m 或路段适当位置增设一块预告标志。",
+    "level": "可",
+    "topics": [
+      "placement",
+      "info"
+    ],
+    "signs": [
+      "路76"
+    ],
+    "refs": [
+      "图299"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L76",
+    "task_kind": "sign"
+  },
+  {
+    "id": "L77-001",
+    "type": "clause",
+    "page": 149,
+    "printed_page": 137,
+    "clause": "9.5.8",
+    "title": "爬坡车道标志（路77）",
+    "quote": "用以指示前方最右侧车道是大型重载车辆爬坡专用的车道。图 300a)设在爬坡车道渐变段起点前 200 m 处；图 300b)设在爬坡车道渐变段起点附近；图 300c)设在较长爬坡车道中间适当位置，如爬坡车道很长，可在适当位置加设一块；图 300d)设在爬坡车道结束前适当位置。示例见图 301。",
+    "level": "信息",
+    "topics": [
+      "info",
+      "placement"
+    ],
+    "signs": [
+      "路77"
+    ],
+    "refs": [
+      "图300",
+      "图301"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "该条款在第 149 页写完，第 150 页起为第 10 章旅游区标志。",
+    "task": "L77",
+    "task_kind": "sign"
+  },
+  {
+    "id": "T26-001",
+    "type": "clause",
+    "page": 158,
+    "printed_page": 146,
+    "clause": "A",
+    "title": "交通标志专用名词中英文对照",
+    "quote": "交通标志专用名词中英文对照见表 A.1。",
+    "level": "信息",
+    "topics": [
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "表A.1"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "附录 A 为资料性附录，正文只有这一句。",
+    "task": "T26",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-001",
+    "type": "clause",
+    "page": 179,
+    "printed_page": 167,
+    "clause": "C.1.1.1",
+    "title": "一般规定",
+    "quote": "国家高速公路命名编号标志应由“国家高速”、编号和中文简称三部分组成。形状为长方形，颜色为绿底、白字、白边框、绿色衬边，其中“国家高速”为红底、白字。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "color",
+      "shape"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-002",
+    "type": "clause",
+    "page": 179,
+    "printed_page": 167,
+    "clause": "C.1.1.2.1",
+    "title": "字高及版面尺寸",
+    "quote": "设置于国家高速公路的起点时，“国家高速”字高为 50 cm，字母标识符（G）和阿拉伯数字编号字高应相等，宜为 70 cm，中文简称字高宜为 60 cm。版面规格为 330 cm×300 cm，见图 C.1 示例。起点处的国家高速公路命名编号标志宜和高速公路起点图形标志并列设置。见图 C.2 示例。",
+    "level": "应",
+    "topics": [
+      "char-height",
+      "size",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图C.1",
+      "图C.2"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-007",
+    "type": "clause",
+    "page": 179,
+    "printed_page": 167,
+    "clause": "C.1.1.2.2",
+    "title": "字高及版面尺寸",
+    "quote": "设置于沿线各互通式立体交叉入口后适当位置时，“国家高速”字高宜为 10 cm，字母标识符（G）和阿拉伯数字编号字高应相等，宜为 45 cm，中文简称字高一般采用 20 cm。国家高速公路编号为 1 位～2 位数时，版面规格为 125 cm×120 cm；国家高速公路编号为 4 位数时，版面规格为 170 cm×120 cm。当中文简称的文字数目大于 4 时，其高度可根据版面总宽度采用 10 cm～20 cm 的宽度。见图 C.3 示例。",
+    "level": "宜",
+    "topics": [
+      "char-height",
+      "size",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [
+      "图C.3"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-026",
+    "type": "clause",
+    "page": 180,
+    "printed_page": 168,
+    "clause": "C.1.2.1",
+    "title": "一般规定",
+    "quote": "国家高速公路编号标志应作为指路标志的路线信息，出现在指路标志版面中。国家高速公路编号标志由“国家高速”和编号两部分组成。形状为长方形，颜色为绿底、白字、白边框，其中“国家高速”为红底、白字。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "color",
+      "shape",
+      "placement"
+    ],
+    "signs": [],
+    "refs": [],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-027",
+    "type": "clause",
+    "page": 180,
+    "printed_page": 168,
+    "clause": "C.1.2.2",
+    "title": "字高及版面尺寸",
+    "quote": "国家高速公路编号标志的字高和版面的规定按表 C.1 选取。见图 C.4 示例。",
+    "level": "信息",
+    "topics": [
+      "char-height",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "表C.1",
+      "图C.4"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-022",
+    "type": "clause",
+    "page": 181,
+    "printed_page": 169,
+    "clause": "C.2.1",
+    "title": "省级高速公路命名编号标志",
+    "quote": "省级高速公路的命名编号标志应由“X 高速”、编号和中文简称三部分组成，其中“X”为所在省、自治区或直辖市的简称。形状为长方形，颜色为绿底、白字、白边框、绿色衬边，其中“X 高速”为黄底、黑字。见图 C.5。设置位置、版面规格同国家高速公路命名编号标志。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "color",
+      "shape",
+      "placement",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "图C.5"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T20-024",
+    "type": "clause",
+    "page": 181,
+    "printed_page": 169,
+    "clause": "C.2.2",
+    "title": "省级高速公路编号标志",
+    "quote": "省级高速公路编号标志应由“X 高速”、编号两部分组成，其中“X”为所在省、自治区或直辖市的简称。形状为长方形，颜色为绿底、白字、白边框，其中“X 高速”为黄底、黑字。见图 C.6。版面规格同国家高速公路编号标志。",
+    "level": "应",
+    "topics": [
+      "layout",
+      "color",
+      "shape",
+      "size"
+    ],
+    "signs": [],
+    "refs": [
+      "图C.6"
+    ],
+    "confidence": "high",
+    "uncertain": [],
+    "task": "T20",
+    "task_kind": "text"
+  },
+  {
+    "id": "T04-001",
+    "type": "clause",
+    "page": 372,
+    "printed_page": 360,
+    "clause": "前言",
+    "title": null,
+    "quote": "一、将前言主要技术变化中的第 4 条“荧光粉红色”改为“荧光火红色”。修改后的前言主要技术变化中的第 4 条为：——增加了荧光火红色作为交通事故管理区的警告标志底色（见 4.3.1）；",
+    "level": "信息",
+    "topics": [
+      "color",
+      "info"
+    ],
+    "signs": [],
+    "refs": [
+      "4.3.1"
+    ],
+    "amendment": "第1号修改单",
+    "confidence": "high",
+    "uncertain": [],
+    "notes": "本页页首原文：GB 5768.2—2022《道路交通标志和标线 第 2 部分：道路交通标志》国家标准第 1 号修改单；本修改单经国家市场监督管理总局（国家标准化管理委员会）于 2025 年 6 月 30 日批准，自 2026 年 1 月 1 日起实施。",
+    "task": "T04",
+    "task_kind": "text"
+  }
+]

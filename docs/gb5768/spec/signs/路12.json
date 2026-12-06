@@ -1,0 +1,505 @@
+{
+  "code": "路12",
+  "name": "地点识别",
+  "clause": "8.4.3",
+  "usage": {
+    "id": "L12-017",
+    "type": "usage",
+    "page": 111,
+    "printed_page": 99,
+    "sign_code": "路12",
+    "fit": "none",
+    "template": null,
+    "proposed_workspace": null,
+    "reason": "地点识别标志版面为蓝底白边框（圆角矩形或方形）中央一个图形符号，符号按 8.4.3 应选用 GB 5768.1 规定的固定图形（急救十字、飞机、加油机、充电桩、地铁车头等），几乎没有可编辑的文字或编号牌；现有模板均以文字、编号牌或箭头为内容，没有以固定图形符号为主体的模板。图218 仅另加一个白底向右箭头辅助标志。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L12",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L12-001",
+      "type": "clause",
+      "page": 111,
+      "printed_page": 99,
+      "clause": "8.4.3",
+      "title": "地点识别标志（路 12）",
+      "quote": "为道路使用者提供各种重要场所的识别和指向，设在所识别场所前适当位置。地点识别标志中的图形符号应选用 GB 5768.1 中所规定的图形。图 217a)为急救站识别标志；图 217b)为飞机场识别标志，机头方向同通往飞机场的道路出口方向；图 217c)表示某一方向上有多个重要场所的地点识别标志；图 217d)为加油站识别标志；图 217e)为电动汽车充电站识别标志；图 217f)为地铁识别标志。地点识别标志可与辅助标志配合使用，示例见图 218；也可用于指路标志中。",
+      "level": "应",
+      "topics": [
+        "symbol",
+        "info",
+        "placement"
+      ],
+      "signs": [
+        "路12"
+      ],
+      "refs": [
+        "GB 5768.1",
+        "图217",
+        "图218"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "条款在本页写全；图217、图218 均在本页及第 112 页。段落另起一行处在此拼为一个字符串。",
+      "task": "L12",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L12-002",
+      "type": "figure",
+      "page": 111,
+      "printed_page": 99,
+      "number": "图217",
+      "sub": "a",
+      "caption": "地点识别（路 12）",
+      "signs": [
+        "路12"
+      ],
+      "description": "蓝底白色圆角矩形标志，双线白边框；上部一个红色十字，下部为白色抽象图形符号（三条横线与交叉斜线组成的急救站图形）。无文字、无箭头、无编号牌、无方位框。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "按 8.4.3 为急救站识别标志。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-003",
+      "type": "figure",
+      "page": 111,
+      "printed_page": 99,
+      "number": "图217",
+      "sub": "b",
+      "caption": "地点识别（路 12）",
+      "signs": [
+        "路12"
+      ],
+      "description": "蓝底白色圆角矩形标志，双线白边框；中央一个白色飞机图形，机头朝右上方。无文字、无箭头、无编号牌。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "按 8.4.3 为飞机场识别标志，机头方向同通往飞机场的道路出口方向。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-004",
+      "type": "figure",
+      "page": 111,
+      "printed_page": 99,
+      "number": "图217",
+      "sub": "c",
+      "caption": "地点识别（路 12）",
+      "signs": [
+        "路12"
+      ],
+      "description": "蓝底白色圆角矩形横长方形标志，双线白边框；左侧一辆白色小汽车正面图形，车顶上方有喷淋头和水滴（洗车图形），右侧一个白色加油机图形（带油枪和软管）。无文字、无箭头、无编号牌。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "按 8.4.3 表示某一方向上有多个重要场所的地点识别标志。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-005",
+      "type": "figure",
+      "page": 111,
+      "printed_page": 99,
+      "number": "图217",
+      "sub": "d",
+      "caption": "地点识别（路 12）",
+      "signs": [
+        "路12"
+      ],
+      "description": "蓝底圆角矩形标志，双线白边框；版面中央一个白色方形衬底，衬底内一个黑色加油机图形（带油枪）。无文字、无箭头、无编号牌。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "按 8.4.3 为加油站识别标志。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-006",
+      "type": "figure",
+      "page": 111,
+      "printed_page": 99,
+      "number": "图217",
+      "sub": "e",
+      "caption": "地点识别（路 12）",
+      "signs": [
+        "路12"
+      ],
+      "description": "蓝底圆角矩形标志，双线白边框；版面中央一个白色方形衬底，衬底内一个黑色电动汽车充电桩图形，桩体上有闪电符号，右侧挂充电插头，插头下接一条 U 形软线。无文字、无箭头、无编号牌。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "按 8.4.3 为电动汽车充电站识别标志。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-007",
+      "type": "figure",
+      "page": 111,
+      "printed_page": 99,
+      "number": "图217",
+      "sub": "f",
+      "caption": "地点识别（路 12）",
+      "signs": [
+        "路12"
+      ],
+      "description": "蓝底圆角矩形标志，双线白边框；版面中央一个白色方形衬底，衬底内一个黑色地铁列车车头正面图形（拱形车顶、两个圆形车灯、下方两条斜线），外套拱形轮廓。无文字、无箭头、无编号牌。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "按 8.4.3 为地铁识别标志。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-008",
+      "type": "figure",
+      "page": 112,
+      "printed_page": 100,
+      "number": "图218",
+      "sub": "a",
+      "caption": "地点识别标志加辅助标志示例",
+      "signs": [
+        "路12"
+      ],
+      "description": "上方为蓝底白色圆角矩形标志（双线白边框），上部红色十字、下部白色急救站图形符号；下方紧接一个白底黑框的横向辅助标志，中央一个黑色向右箭头，箭头杆为实心。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-009",
+      "type": "figure",
+      "page": 112,
+      "printed_page": 100,
+      "number": "图218",
+      "sub": "b",
+      "caption": "地点识别标志加辅助标志示例",
+      "signs": [
+        "路12"
+      ],
+      "description": "上方为蓝底白色圆角矩形标志（双线白边框），中央白色飞机图形、机头朝右上；下方紧接一个白底黑框的横向辅助标志，中央一个黑色向右箭头。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-010",
+      "type": "figure",
+      "page": 112,
+      "printed_page": 100,
+      "number": "图218",
+      "sub": "c",
+      "caption": "地点识别标志加辅助标志示例",
+      "signs": [
+        "路12"
+      ],
+      "description": "上方为蓝底白色圆角矩形标志（双线白边框），中央一辆白色小汽车位于白色渡船图形上、船下有水波纹；下方紧接一个白底黑框的横向辅助标志，中央一个黑色向右箭头。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "图218 c) 为 8.4.3 中“地点识别标志可与辅助标志配合使用”的示例。",
+      "task": "L12",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L12-011",
+      "type": "drawing",
+      "page": 279,
+      "printed_page": 267,
+      "figure": "E.176",
+      "sub": "a",
+      "caption": "对应路 12 的制作图例",
+      "sign_codes": [
+        "路12"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "80",
+        "(60)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": "80, (60)",
+        "height": "80, (60)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "80, (60)",
+          "where": "版面左侧竖直尺寸线，跨整个方格网"
+        },
+        {
+          "label": "方格边长",
+          "value": "4, (3)",
+          "where": "版面右下角水平尺寸线，跨一个方格"
+        }
+      ],
+      "elements": [
+        "正方形方格网制作图，网中央上部一个十字图形，下部为三条横线与交叉斜线组成的急救站图形符号",
+        "方格网内三层同心圆角矩形轮廓（外框、内框、白色衬框），四角圆角未标注半径；中间有一对竖向点划线",
+        "图上无文字、无箭头、无编号牌、无方位框、无分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面右上注明“单位为厘米”。左侧与右下两处尺寸线各只有一个线段（两个箭头），故记入 dims；左标注未给出横向总长，方格网为正方形，width 与 height 同取该标注。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-012",
+      "type": "drawing",
+      "page": 279,
+      "printed_page": 267,
+      "figure": "E.176",
+      "sub": "b",
+      "caption": "对应路 12 的制作图例",
+      "sign_codes": [
+        "路12"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "80",
+        "(60)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": "80, (60)",
+        "height": "80, (60)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "80, (60)",
+          "where": "版面左侧竖直尺寸线，跨整个方格网"
+        },
+        {
+          "label": "方格边长",
+          "value": "4, (3)",
+          "where": "版面右下角水平尺寸线，跨一个方格"
+        }
+      ],
+      "elements": [
+        "正方形方格网制作图，网中央一个飞机图形，机头朝右上方",
+        "方格网内三层同心圆角矩形轮廓，四角圆角未标注半径",
+        "图上无文字、无箭头、无编号牌、无方位框、无分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面右上注明“单位为厘米”。两处尺寸线各只有一个线段，记入 dims。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-013",
+      "type": "drawing",
+      "page": 280,
+      "printed_page": 268,
+      "figure": "E.176",
+      "sub": "c",
+      "caption": "对应路 12 的制作图例（续）",
+      "sign_codes": [
+        "路12"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "80",
+        "(60)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": "80, (60)",
+        "height": "80, (60)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "80, (60)",
+          "where": "版面左侧竖直尺寸线，跨整个方格网"
+        },
+        {
+          "label": "方格边长",
+          "value": "4, (3)",
+          "where": "版面右下角水平尺寸线，跨一个方格"
+        }
+      ],
+      "elements": [
+        "方格网制作图，左侧一辆小汽车正面图形、车顶上方有喷淋头和水滴（洗车图形），右侧一个加油机图形（带油枪和软管）",
+        "方格网内三层同心圆角矩形轮廓，四角圆角未标注半径",
+        "图上无文字、无箭头、无编号牌、无方位框、无分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "表示某一方向上有多个重要场所的地点识别标志；页面右上注明“单位为厘米”。两处尺寸线各只有一个线段，记入 dims。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-014",
+      "type": "drawing",
+      "page": 280,
+      "printed_page": 268,
+      "figure": "E.176",
+      "sub": "d",
+      "caption": "对应路 12 的制作图例（续）",
+      "sign_codes": [
+        "路12"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "100",
+        "(80)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": "100, (80)",
+        "height": "100, (80)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "100, (80)",
+          "where": "版面左侧竖直尺寸线，跨整个方格网"
+        },
+        {
+          "label": "方格边长",
+          "value": "5, (4)",
+          "where": "版面右下角水平尺寸线，跨一个方格"
+        }
+      ],
+      "elements": [
+        "正方形方格网制作图，网中央一个加油机图形（带油枪），外套一个方框（白色衬底）",
+        "方格网内三层同心圆角矩形轮廓，四角圆角未标注半径",
+        "图上无文字、无箭头、无编号牌、无方位框、无分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面右上注明“单位为厘米”。两处尺寸线各只有一个线段，记入 dims。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-015",
+      "type": "drawing",
+      "page": 281,
+      "printed_page": 269,
+      "figure": "E.176",
+      "sub": "e",
+      "caption": "对应路 12 的制作图例（续）",
+      "sign_codes": [
+        "路12"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "100",
+        "(80)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": "100, (80)",
+        "height": "100, (80)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "100, (80)",
+          "where": "版面左侧竖直尺寸线，跨整个方格网"
+        },
+        {
+          "label": "方格边长",
+          "value": "5, (4)",
+          "where": "版面右下角水平尺寸线，跨一个方格"
+        }
+      ],
+      "elements": [
+        "正方形方格网制作图，网中央一个电动汽车充电桩图形：桩体上有闪电符号，右侧挂充电插头，插头下接一条 U 形软线",
+        "方格网内三层同心圆角矩形轮廓，四角圆角未标注半径；中间有一对竖向点划线",
+        "图上无文字、无箭头、无编号牌、无方位框、无分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面右上注明“单位为厘米”。两处尺寸线各只有一个线段，记入 dims。",
+      "task": "L12",
+      "task_kind": "sign"
+    },
+    {
+      "id": "L12-016",
+      "type": "drawing",
+      "page": 281,
+      "printed_page": 269,
+      "figure": "E.176",
+      "sub": "f",
+      "caption": "对应路 12 的制作图例（续）",
+      "sign_codes": [
+        "路12"
+      ],
+      "unit": "cm",
+      "size_variants": [
+        "100",
+        "(80)"
+      ],
+      "outline": {
+        "shape": "rect",
+        "width": "100, (80)",
+        "height": "100, (80)",
+        "corner_radius": null
+      },
+      "chains": [],
+      "dims": [
+        {
+          "label": "标志边长（方格网总高）",
+          "value": "100, (80)",
+          "where": "版面左侧竖直尺寸线，跨整个方格网"
+        },
+        {
+          "label": "方格边长",
+          "value": "5, (4)",
+          "where": "版面右下角水平尺寸线，跨一个方格"
+        }
+      ],
+      "elements": [
+        "正方形方格网制作图，网中央一个地铁列车车头正面图形（拱形车顶、两个圆形车灯、下方两条斜线），外套拱形轮廓",
+        "方格网内三层同心圆角矩形轮廓，四角圆角未标注半径",
+        "图上无文字、无箭头、无编号牌、无方位框、无分隔线"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "页面右上注明“单位为厘米”。两处尺寸线各只有一个线段，记入 dims。",
+      "task": "L12",
+      "task_kind": "sign"
+    }
+  ]
+}

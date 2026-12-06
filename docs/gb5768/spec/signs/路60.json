@@ -1,0 +1,155 @@
+{
+  "code": "路60",
+  "name": "无编号的高速公路或城市快速路终点",
+  "clause": "9.4.3",
+  "usage": {
+    "id": "L60-004",
+    "type": "usage",
+    "page": 141,
+    "printed_page": 129,
+    "sign_code": "路60",
+    "fit": "partial",
+    "template": "urban-expressway-road-name",
+    "proposed_workspace": null,
+    "reason": "路60 上半部为无编号高速公路/城市快速路的路名文字，与 urban-expressway-road-name 的路名行版式相近，可用其画出该部分；但其下半部为固定的高速公路图形加红色斜杠终点符号，并有一条横向分隔线，现有模板缺少这些元素，无法完整画出本标志。",
+    "confidence": "high",
+    "uncertain": [],
+    "task": "L60",
+    "task_kind": "sign"
+  },
+  "clauses": [
+    {
+      "id": "L59-001",
+      "type": "clause",
+      "page": 141,
+      "printed_page": 129,
+      "clause": "9.4.3",
+      "title": "终点标志（路 59、路 60）",
+      "quote": "用以指示高速公路或城市快速路终点，见图 282。设在高速公路或城市快速路终点处。无编号的高速公路或城市快速路终点标志见图 283。与其他高速公路或城市快速路相接时，可不设置终点标志。",
+      "level": "可",
+      "topics": [
+        "placement",
+        "route-shield",
+        "info"
+      ],
+      "signs": [
+        "路59",
+        "路60"
+      ],
+      "refs": [
+        "图282",
+        "图283"
+      ],
+      "confidence": "high",
+      "uncertain": [],
+      "notes": "条款同时提到路59与路60，照录全文；本任务只抽路59的图282，图283（无编号终点）属路60任务。",
+      "task": "L59",
+      "task_kind": "sign"
+    }
+  ],
+  "figures": [
+    {
+      "id": "L60-002",
+      "type": "figure",
+      "page": 141,
+      "printed_page": 129,
+      "number": "图283",
+      "sub": null,
+      "caption": "无编号的高速公路或城市快速路终点（路60）",
+      "signs": [
+        "路60"
+      ],
+      "description": "单个矩形圆角标志版面。上半部白底，居中一行绿色汉字“水官高速”；下半部绿底，中央为白色高速公路/立交桥图形符号（竖向渐宽道路与横向桥面，桥面两端各有一个小缺口），一条红色粗斜杠从左下到右上压在图形符号上。上下两部分之间有一条水平分隔线，外缘为绿色圆角边框。图中无尺寸标注。",
+      "dims": [],
+      "confidence": "high",
+      "uncertain": [],
+      "task": "L60",
+      "task_kind": "sign"
+    }
+  ],
+  "drawings": [
+    {
+      "id": "L60-003",
+      "type": "drawing",
+      "page": 324,
+      "printed_page": 312,
+      "figure": "E.227",
+      "sub": null,
+      "caption": "对应路60的制作图例",
+      "sign_codes": [
+        "路60"
+      ],
+      "unit": "h",
+      "size_variants": null,
+      "outline": {
+        "shape": "rect",
+        "width": "5.5h",
+        "height": "6h",
+        "corner_radius": null
+      },
+      "chains": [
+        {
+          "side": "top",
+          "total": null,
+          "values": [
+            "0.1h",
+            "0.5h",
+            "1h",
+            "0.1h",
+            "1h",
+            "0.1h",
+            "1h",
+            "0.1h",
+            "1h",
+            "0.5h",
+            "0.1h"
+          ],
+          "note": "上方从左至右：衬边、白边框、四个字格（各 1h，字格间距 0.1h）、右白边框、衬边。各段之和 5.5h，即版面总宽；本链外侧无单独总长标注，总长标在下方。"
+        },
+        {
+          "side": "left",
+          "total": null,
+          "values": [
+            "0.6h",
+            "1h",
+            "0.5h",
+            "0.4h",
+            "3h",
+            "0.6h"
+          ],
+          "sum_note": "原图六段之和为 6.1h，与右侧总长 6h 不符（多 0.1h）。已用 zoom 放大逐段核对，数字照抄未改。",
+          "note": "左侧从上到下：上缘到字格行 0.6h、字格行高 1h、字格行下方 0.5h、分隔区域 0.4h、主图形区 3h、下缘到外框 0.6h。"
+        },
+        {
+          "side": "bottom",
+          "total": "5.5h",
+          "values": [
+            "0.2h",
+            "1.4h",
+            "2.7h",
+            "1.3h"
+          ],
+          "sum_note": "原图四段之和为 5.6h，与标注的总长 5.5h 不符（多 0.1h）。已用 zoom 放大逐段核对，数字照抄未改。",
+          "note": "下方四段尺寸线，外侧另有一条总长 5.5h 的标注线。"
+        }
+      ],
+      "dims": [],
+      "elements": [
+        "矩形版面，四角圆角（未标注半径），本图为黑白制作图，未上色",
+        "上面一行四个汉字字格（各 1h×1h，间距 0.1h）",
+        "字格行与主体图形之间有横向分隔区域",
+        "主体区域为高速公路/立交桥图形符号：竖向渐宽道路与横向桥面，桥面两端各有一个小缺口",
+        "一条从左下到右上的斜杠压在高速公路图形符号上（图 E.227 中为双线空心带）"
+      ],
+      "colors": null,
+      "confidence": "high",
+      "uncertain": [
+        "左侧竖向链六段之和 6.1h 与右侧总长 6h 不符，已按原图照抄并用 sum_note 说明",
+        "下方横向链四段之和 5.6h 与总长 5.5h 不符，已按原图照抄并用 sum_note 说明"
+      ],
+      "notes": "同页上方图 E.226（对应路59）不属于本任务，未抽。",
+      "task": "L60",
+      "task_kind": "sign"
+    }
+  ]
+}
