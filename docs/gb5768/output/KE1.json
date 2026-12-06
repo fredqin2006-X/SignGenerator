@@ -88,8 +88,8 @@
     {
       "page": 288,
       "kind": "mixed",
-      "summary": "E.187 续 b；E.188 对应路25制作图例",
-      "record_ids": ["KE1-022", "KE1-023"]
+      "summary": "E.187 续 b；E.188 对应路25制作图例；补录路24图例",
+      "record_ids": ["KE1-022", "KE1-023", "KE1-025"]
     },
     {
       "page": 289,
@@ -441,6 +441,21 @@
       "confidence": "high",
       "uncertain": [],
       "notes": "a～c 在第 289 页，第 290、291 页均为“续”（d、e、f）；E.190、E.191、E.192 起于上下文页 291，不属本任务。"
+    },
+    {
+      "id": "KE1-025",
+      "type": "drawing_entry",
+      "page": 288,
+      "printed_page": 276,
+      "figure": "E.187",
+      "subs": ["b"],
+      "caption": "对应路24的制作图例",
+      "sign_codes": ["路24"],
+      "pages": [288],
+      "unit": "h",
+      "confidence": "medium",
+      "uncertain": ["第 288 页 E.187 b 分图的图题印作“对应路23的制作图例（续）”，未单独印出“对应路24”字样；该分图以 h 标注（0.74h）。"],
+      "notes": "补录路24（绕行）的制作图例编目：E.187 的 b 分图位于第 288 页，单位为 h。"
     }
   ]
 }
