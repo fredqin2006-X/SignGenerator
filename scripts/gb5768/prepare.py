@@ -10,10 +10,11 @@
         以 400 dpi 渲染到 docs/gb5768/pages/zoom/，用于看清小字。
 
 输出到 docs/gb5768/pages/<任务ID>/（已加入 .gitignore）：
-    MANIFEST.md     本任务的页面清单、归属页/上下文页、印刷页码
-    pNNN.png        整页图（text/index 任务 170 dpi，drawing 任务 150 dpi）
-    pNNN_top.png    drawing 任务：上半页 240 dpi（与下半页有 10% 重叠）
-    pNNN_bot.png    drawing 任务：下半页 240 dpi
+    MANIFEST.md     本任务的页面清单、每页的角色、印刷页码
+    pNNN.png        整页图（170 dpi；制作图例页 150 dpi）
+    pNNN_top.png    制作图例页（drawing 任务的全部页、sign 任务中角色为“制作图例”的页）：
+                    上半页 240 dpi（与下半页有 10% 重叠）
+    pNNN_bot.png    同上，下半页 240 dpi
     pNNN.txt        PDF 文本层。只有汉字可信，数字/字母/标点是乱码，数值一律以图片为准。
 
 依赖：PyMuPDF（pip install pymupdf）。
@@ -64,17 +65,33 @@ def printed(cfg, page):
     return p if p >= 1 else None
 
 
+ROLE_NAMES = {"clause": "条款", "figure": "正文示例图", "drawing": "制作图例"}
+
+
+def task_page_plan(cfg, task, page_count):
+    """返回 [(页码, 角色说明, 是否渲染高清半页)]。"""
+    roles = task.get("page_roles") or {}
+    if task.get("page_set"):
+        plan = []
+        for page in task["page_set"]:
+            kinds = roles.get(str(page), [])
+            label = "、".join(ROLE_NAMES.get(k, k) for k in kinds) or "归属页"
+            plan.append((page, f"归属页：{label}", "drawing" in kinds))
+        return plan
+    a, b = task["pages"]
+    last = min(b + cfg["context_pages_after"], page_count)
+    drawing = task["kind"] == "drawing"
+    return [(page, "归属页" if page <= b else "上下文页（只用于读完跨页内容，不要新起记录）", drawing)
+            for page in range(a, last + 1)]
+
+
 def render_task(doc, cfg, task, force):
     pymupdf = sys.modules["pymupdf"]
-    a, b = task["pages"]
-    extra = cfg["context_pages_after"]
-    last = min(b + extra, doc.page_count)
     out = os.path.join(PAGES, task["id"])
     os.makedirs(out, exist_ok=True)
-    drawing = task["kind"] == "drawing"
+    plan = task_page_plan(cfg, task, doc.page_count)
     rows = []
-    for page in range(a, last + 1):
-        role = "归属页" if page <= b else "上下文页（只用于读完跨页内容，不要新起记录）"
+    for page, role, drawing in plan:
         pg = doc[page - 1]
         files = [f"p{page:03d}.png"]
         full = os.path.join(out, files[0])
@@ -100,14 +117,18 @@ def render_task(doc, cfg, task, force):
         rows.append(f"| {page} | {pp if pp else '-'} | {role} | {', '.join(files)} |")
 
     owns = "、".join(task["owns"])
+    own = [p for p, role, _ in plan if role.startswith("归属页")]
+    ctx = [p for p, role, _ in plan if not role.startswith("归属页")]
     manifest = [
         f"# {task['id']} {task['title']}",
         "",
         f"- 类型（kind）：`{task['kind']}`　优先级：P{task['priority']}",
-        f"- 归属页：PDF {a}–{b}；上下文页：PDF {b + 1}–{last}",
+        f"- 归属页：PDF {', '.join(map(str, own))}；上下文页：{', '.join(map(str, ctx)) or '无'}",
         f"- 归属范围（owns）：{owns}",
         f"- 输出文件：`docs/gb5768/output/{task['id']}.json`",
     ]
+    if task.get("signs"):
+        manifest.append(f"- 本任务的标志：{'、'.join(task['signs'])}")
     if task.get("note"):
         manifest.append(f"- 特别说明：{task['note']}")
     manifest += [
@@ -122,7 +143,7 @@ def render_task(doc, cfg, task, force):
     ]
     with open(os.path.join(out, "MANIFEST.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(manifest))
-    print(f"{task['id']}: PDF {a}-{last} -> {os.path.relpath(out, ROOT)}")
+    print(f"{task['id']}: PDF {', '.join(str(p) for p, _, _ in plan)} -> {os.path.relpath(out, ROOT)}")
 
 
 def zoom(doc, page, box):

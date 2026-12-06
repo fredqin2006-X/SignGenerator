@@ -198,3 +198,74 @@ chains 的规则：
 | code | 括号里的编号，如 `路64`、`警1-1`；没有编号写 `null` |
 | clause | 条款号，如 `9.4.5` |
 | figure | 图号照抄，如 `图287`、`图271c`、`图119a)和b)` 写成 `图119a,b` |
+
+## drawing_entry：附录 E 编目（kind = catalog-drawing）
+
+每个制作图例一条，只编目，不抄尺寸。
+
+```json
+{"id": "KE1-012", "type": "drawing_entry", "page": 277, "printed_page": 265,
+ "figure": "E.172", "subs": [], "caption": "对应路6、路9、路10的制作图例",
+ "sign_codes": ["路6", "路9", "路10"], "pages": [277], "unit": "h",
+ "confidence": "high", "uncertain": []}
+```
+
+| 字段 | 说明 |
+| --- | --- |
+| figure | 图号，如 `E.172` |
+| subs | 分图字母，如 `["a","b","c","d"]`；没有分图写 `[]`。跨页的分图也要算上 |
+| caption | 照抄图题（不含“（续）”） |
+| sign_codes | 图题里的全部标志编号；图题是“箭头的制作图例”“对应地名信息的制作图例”这类没有编号的，写 `[]` |
+| pages | 这个图例出现的**全部** PDF 页，升序：第一页 = page，带“（续）”的后续页都要列上 |
+| unit | `h` / `a` / `cm` / `mm`，看图上标注的单位 |
+
+## clause_entry、figure_entry：正文编目（kind = catalog-body）
+
+每个编号条款的标题一条 clause_entry，每个图一条 figure_entry。
+
+```json
+{"id": "KB1-031", "type": "clause_entry", "page": 112, "printed_page": 100,
+ "clause": "8.5.1", "title": "停车场（区）标志",
+ "confidence": "high", "uncertain": []}
+{"id": "KB2-044", "type": "figure_entry", "page": 132, "printed_page": 120,
+ "number": "图254", "subs": ["a", "b", "c"], "caption": "地点、方向标志",
+ "sign_codes": ["路33", "路34", "路35"], "confidence": "high", "uncertain": []}
+```
+
+| 字段 | 说明 |
+| --- | --- |
+| clause | 条款号。**所有层级**都要记：8.5、8.5.1、8.5.1.1……只要是独立成行的编号标题或编号段落 |
+| title | 条款号后面的标题文字；没有标题（直接是正文）写 `null` |
+| number | 图号，如 `图254`，分图字母写进 subs |
+| caption | 照抄图题，不含“（续）” |
+| sign_codes | 图题、分图题括号里的标志编号，如“地点、方向（路33）”；没有写 `[]` |
+
+一个图跨两页（第二页图题带“（续）”）时，**两页各写一条** figure_entry，number 相同。
+
+## usage：用途判断（kind = sign）
+
+sign 任务里每个标志恰好一条，判断它和本项目模板（`docs/gb5768/templates.json`）的关系。
+
+```json
+{"id": "L01-020", "type": "usage", "page": 106, "printed_page": 94,
+ "sign_code": "路1", "fit": "exact", "template": "intersection-guidance",
+ "proposed_workspace": null,
+ "reason": "交叉路口图形式指路标志，版面与 intersection-guidance 相同：中心路名、三个方向、方位框",
+ "confidence": "high", "uncertain": []}
+```
+
+| 字段 | 说明 |
+| --- | --- |
+| sign_code | 本任务中的一个标志编号 |
+| fit | `exact` 现有模板就是这个标志；`partial` 现有模板能画出它的一部分版式，或只差少量元素；`new` 没有对应模板，但版面规则明确、适合新增模板；`none` 不适合做成模板（如图形固定、几乎没有可编辑内容） |
+| template | fit 为 exact / partial 时填 templates.json 里的 id；new / none 写 `null` |
+| proposed_workspace | fit 为 new 时填建议放入的工作区：`道路名称标识` / `交叉路口` / `地点距离标识` / `立交枢纽指引` / `出入口指引` / `自由模式` / `新工作区`；其他情况写 `null` |
+| reason | 一两句话说明判断依据：对比标准版面和模板说明，指出相同点和缺少的元素 |
+
+page 填这个标志条款所在的页。
+
+## sign 任务中的其他记录
+
+- clause：只写本任务 owns 里的条款（含下级条款），**完整照录**。条款同时讲了别的标志也照录全文。
+- figure：正文示例图，`signs` 必填，写明属于本任务哪个标志，如 `["路33"]`；一个分图一条。
+- drawing：制作图例页上与本任务标志对应的**全部**图例和分图，规则与上文 drawing 相同。每个标志至少要有一条 drawing 的 sign_codes 包含它。

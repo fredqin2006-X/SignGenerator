@@ -1,7 +1,7 @@
 """校验小模型写出的提取结果（docs/gb5768/output/<任务ID>.json）。
 
 用法（在项目根目录运行）：
-    python scripts/gb5768/check.py T30      校验单个任务，打印全部错误和警告
+    python scripts/gb5768/check.py T02      校验单个任务，打印全部错误和警告
     python scripts/gb5768/check.py --all    校验全部已有输出，并打印进度总表
 
 退出码：有 ERROR 时为 1。ERROR 必须修掉；WARNING 需要确认无误或在记录里说明。
@@ -22,7 +22,12 @@ RECORD_TYPES = {
     "text": {"clause", "table", "figure"},
     "index": {"sign"},
     "drawing": {"drawing", "figure"},
+    "catalog-drawing": {"drawing_entry"},
+    "catalog-body": {"clause_entry", "figure_entry"},
+    "sign": {"clause", "figure", "drawing", "usage"},
 }
+FITS = {"exact", "partial", "new", "none"}
+WORKSPACES = {"道路名称标识", "交叉路口", "地点距离标识", "立交枢纽指引", "出入口指引", "自由模式", "新工作区"}
 PAGE_KINDS = {"text", "table", "figure", "drawing", "mixed", "blank", "continuation", "glyphs",
               "index"}
 CONFIDENCE = {"high", "medium", "low"}
@@ -34,6 +39,7 @@ SIDES = {"top", "bottom", "left", "right", "inner-h", "inner-v"}
 SIGN_CODE = re.compile(r"^(禁|示|警|路|旅|辅|告)\d+(-\d+)?$")
 CLAUSE_NO = re.compile(r"^((\d+|[A-J])(\.\d+)*|前言|引言)$")
 FIGURE_NO = re.compile(r"^(图|表)\s?([A-J]\.)?\d+[a-z]?$")
+BODY_FIGURE_NO = re.compile(r"^图\d+$")
 DRAWING_NO = re.compile(r"^E\.\d+$")
 NUM = re.compile(r"^\(?(\d+(?:\.\d+)?)\)?\s*(h|cm|mm)?$")
 
@@ -54,6 +60,25 @@ class Report:
 def load_cfg():
     with open(os.path.join(WF, "tasks.json"), encoding="utf-8") as f:
         return json.load(f)
+
+
+def load_template_ids():
+    with open(os.path.join(WF, "templates.json"), encoding="utf-8") as f:
+        return {t["id"] for t in json.load(f)["templates"]}
+
+
+def owned_pages(task):
+    """归属页列表：sign 任务用 page_set，其余用连续的 pages 范围。"""
+    if task.get("page_set"):
+        return list(task["page_set"])
+    a, b = task["pages"]
+    return list(range(a, b + 1))
+
+
+def page_label(task):
+    if task.get("page_set"):
+        return ",".join(map(str, task["page_set"]))
+    return f"{task['pages'][0]}–{task['pages'][1]}"
 
 
 def owned_clause(clause, owns):
@@ -124,13 +149,11 @@ def check_record(rec, task, cfg, rep, ids):
         rep.err(where, f"type 必须是 {sorted(allowed)} 之一（本任务 kind={task['kind']}）")
         return
 
-    a, b = task["pages"]
-    last = b + cfg["context_pages_after"]
+    owned = owned_pages(task)
     page = rec.get("page")
-    if not isinstance(page, int) or not (a <= page <= last):
-        rep.err(where, f"page 必须是 {a}–{last} 之间的整数（记录起始的 PDF 页码）")
-    elif page > b:
-        rep.err(where, f"page {page} 是上下文页：记录必须起始于归属页 {a}–{b}")
+    if not isinstance(page, int) or page not in owned:
+        rep.err(where, f"page 必须是归属页（{page_label(task)}）中的一页：记录起始的 PDF 页码，"
+                       "不能是上下文页")
     pp = rec.get("printed_page")
     if isinstance(page, int) and pp is not None and page > cfg["printed_page_offset"]:
         if pp != page - cfg["printed_page_offset"]:
@@ -150,7 +173,7 @@ def check_record(rec, task, cfg, rep, ids):
             c = str(rec["clause"])
             if not CLAUSE_NO.match(c):
                 rep.err(where, f"clause “{c}” 格式不对，应为 4.6.5 / C.2.1 这样的条款号")
-            elif task["kind"] == "text" and not owned_clause(c, task["owns"]):
+            elif task["kind"] in ("text", "sign") and not owned_clause(c, task["owns"]):
                 rep.err(where, f"条款 {c} 不属于本任务（owns={task['owns']}），请删除")
             if rec["level"] not in LEVELS:
                 rep.err(where, f"level 必须是 {sorted(LEVELS)} 之一")
@@ -173,6 +196,10 @@ def check_record(rec, task, cfg, rep, ids):
         if need(rec, rep, where, ["number", "caption", "description"]):
             if not FIGURE_NO.match(str(rec["number"])):
                 rep.err(where, "figure.number 应为 “图205” / “图271c” / “图H.1” 这样的格式")
+        if task["kind"] == "sign":
+            codes = rec.get("signs") or []
+            if not codes or any(c not in task.get("signs", []) for c in codes):
+                rep.err(where, f"sign 任务的 figure 必须在 signs 里写明属于哪个标志：{task.get('signs')}")
     elif rtype == "drawing":
         if need(rec, rep, where, ["figure", "caption", "unit"]):
             if not DRAWING_NO.match(str(rec["figure"])):
@@ -209,6 +236,56 @@ def check_record(rec, task, cfg, rep, ids):
         for code in rec.get("sign_codes") or []:
             if not SIGN_CODE.match(code):
                 rep.warn(where, f"sign_codes 中 “{code}” 不像标志编号（如 路3、禁39、警1-1）")
+    elif rtype == "drawing_entry":
+        if need(rec, rep, where, ["figure", "caption", "pages", "unit"]):
+            if not DRAWING_NO.match(str(rec["figure"])):
+                rep.err(where, "figure 应为 “E.169” 这样的格式")
+            if rec["unit"] not in UNITS:
+                rep.err(where, f"unit 必须是 {sorted(UNITS)} 之一")
+            pages = rec["pages"]
+            last = max(owned_pages(task)) + cfg["context_pages_after"]
+            if not isinstance(pages, list) or not all(isinstance(x, int) for x in pages):
+                rep.err(where, "pages 必须是整数数组：这个图例出现的全部 PDF 页（含带“续”的页）")
+            elif pages != sorted(set(pages)) or pages[0] != page or pages[-1] > last:
+                rep.err(where, f"pages 必须从 page 开始、升序不重复，最多延续到上下文页 {last}")
+        if not isinstance(rec.get("subs"), list):
+            rep.err(where, "subs 必须是数组：分图字母如 [\"a\",\"b\"]，没有分图写 []")
+        if not isinstance(rec.get("sign_codes"), list):
+            rep.err(where, "sign_codes 必须是数组：图题里的标志编号，没有写 []")
+        else:
+            for code in rec["sign_codes"]:
+                if not SIGN_CODE.match(code):
+                    rep.err(where, f"sign_codes 中 “{code}” 格式不对，应为 路3 这样的编号")
+    elif rtype == "clause_entry":
+        if need(rec, rep, where, ["clause"]):
+            c = str(rec["clause"])
+            if not CLAUSE_NO.match(c):
+                rep.err(where, f"clause “{c}” 格式不对，应为 8.5.10 这样的条款号")
+            elif not owned_clause(c, task["owns"]):
+                rep.err(where, f"条款 {c} 不属于本任务（owns={task['owns']}）")
+    elif rtype == "figure_entry":
+        if need(rec, rep, where, ["number", "caption"]):
+            if not BODY_FIGURE_NO.match(str(rec["number"])):
+                rep.err(where, "figure_entry.number 应为 “图254” 这样的格式，分图字母写进 subs")
+        if not isinstance(rec.get("subs"), list):
+            rep.err(where, "subs 必须是数组：分图字母，没有分图写 []")
+        if not isinstance(rec.get("sign_codes"), list):
+            rep.err(where, "sign_codes 必须是数组：图题和分图题里的标志编号，没有写 []")
+    elif rtype == "usage":
+        if need(rec, rep, where, ["sign_code", "fit", "reason"]):
+            if rec["sign_code"] not in task.get("signs", []):
+                rep.err(where, f"sign_code 必须是本任务的标志之一：{task.get('signs')}")
+            fit = rec["fit"]
+            tpl = rec.get("template")
+            if fit not in FITS:
+                rep.err(where, f"fit 必须是 {sorted(FITS)} 之一")
+            elif fit in ("exact", "partial"):
+                if tpl not in load_template_ids():
+                    rep.err(where, "fit 为 exact / partial 时，template 必须是 templates.json 里的 id")
+            elif tpl is not None:
+                rep.err(where, "fit 为 new / none 时，template 写 null")
+            if fit == "new" and rec.get("proposed_workspace") not in WORKSPACES:
+                rep.err(where, f"fit 为 new 时，proposed_workspace 必须是 {sorted(WORKSPACES)} 之一")
     elif rtype == "sign":
         if need(rec, rep, where, ["name"]):
             code = rec.get("code")
@@ -243,7 +320,7 @@ def check_task(task, cfg):
         rep.err("文件", "page_log 必须是数组")
         log = []
 
-    a, b = task["pages"]
+    owned = owned_pages(task)
     seen = {}
     for i, entry in enumerate(log):
         w = f"page_log[{i}]"
@@ -259,7 +336,7 @@ def check_task(task, cfg):
             rep.err(w, f"kind 必须是 {sorted(PAGE_KINDS)} 之一")
         if not entry.get("summary"):
             rep.err(w, "summary 不能为空（一句话说明这页有什么）")
-    missing = [p for p in range(a, b + 1) if p not in seen]
+    missing = [p for p in owned if p not in seen]
     if missing:
         rep.err("page_log", f"缺少归属页 {missing}：每个归属页都要写一条，空白页也要写")
 
@@ -274,16 +351,30 @@ def check_task(task, cfg):
         for rid in entry.get("record_ids") or []:
             if rid not in ids:
                 rep.warn(f"page_log[{p}]", f"record_ids 引用了不存在的记录 {rid}")
-        if a <= p <= b and entry.get("kind") not in ("blank", "continuation", "glyphs") \
+        if p in owned and entry.get("kind") not in ("blank", "continuation", "glyphs") \
                 and not entry.get("record_ids"):
             rep.warn(f"page_log[{p}]", "该页有内容但没有关联任何记录，确认是否漏抽")
     if not records:
         rep.err("records", "没有任何记录")
+    if task["kind"] == "sign":
+        check_sign_coverage(task, records, rep)
     return rep, records
 
 
+def check_sign_coverage(task, records, rep):
+    """sign 任务：每个标志恰好一条 usage，至少一条引用它的 drawing。"""
+    recs = [r for r in records if isinstance(r, dict)]
+    for code in task.get("signs", []):
+        usages = [r for r in recs if r.get("type") == "usage" and r.get("sign_code") == code]
+        if len(usages) != 1:
+            rep.err(code, f"{code} 需要恰好一条 usage 记录（现有 {len(usages)} 条）")
+        drawings = [r for r in recs if r.get("type") == "drawing" and code in (r.get("sign_codes") or [])]
+        if not drawings and code not in task.get("missing_drawings", []):
+            rep.err(code, f"没有任何 drawing 记录的 sign_codes 包含 {code}：制作图例页上对应的图例都要提取")
+
+
 def check_examples(cfg, by_id):
-    """样例文件只有 records（没有 page_log），按记录 id 前缀找到对应任务逐条校验。"""
+    """样例文件只有 records（没有 page_log），记录 id 以 EX- 开头，按 sign 任务的规则逐条校验。"""
     folder = os.path.join(WF, "examples")
     bad = 0
     for name in sorted(os.listdir(folder)):
@@ -292,12 +383,11 @@ def check_examples(cfg, by_id):
         with open(os.path.join(folder, name), encoding="utf-8") as f:
             data = json.load(f)
         for rec in data.get("records", []):
-            task = by_id.get(str(rec.get("id", "")).split("-")[0])
             rep = Report(name)
-            if task is None:
-                rep.err(rec.get("id", "?"), "id 前缀不是已知任务")
-            else:
-                check_record(rec, task, cfg, rep, set())
+            page = rec.get("page") if isinstance(rec.get("page"), int) else 0
+            task = {"id": "EX", "kind": "sign", "pages": [page, page], "page_set": [page],
+                    "owns": ["*"], "signs": rec.get("sign_codes") or []}
+            check_record(rec, task, cfg, rep, set())
             for line in rep.errors + rep.warnings:
                 print(f"{name}: {line}")
             bad += bool(rep.errors)
@@ -338,7 +428,9 @@ def main():
     totals = {"todo": 0, "pass": 0, "fail": 0}
     for t in cfg["tasks"]:
         res = check_task(t, cfg)
-        pages = f"{t['pages'][0]}–{t['pages'][1]}"
+        pages = page_label(t)
+        if len(pages) > 15:
+            pages = pages[:13] + "…"
         if res is None:
             totals["todo"] += 1
             print(f"| {t['id']} | {t['priority']} | {pages} | 待做 | | | | |")
