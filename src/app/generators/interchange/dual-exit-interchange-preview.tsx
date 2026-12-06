@@ -1,174 +1,59 @@
-import dualExitInterchangePreviewTemplate from '@/generators/template/双出口枢纽式互通立体交叉的出口预告.svg'
 import type {
   Sign,
 } from '@/lib/types'
 
 import {
-  useFont,
-} from '../../fonts/FontContext'
+  Board, Distance, GbArrow, GbSvg, Han, distanceWidth, hanWidth, useGbFonts,
+} from '../../gb/kit'
 import {
-  cleanExitDistance, cleanExitRoute, cleanExitText, routeSignWidth,
+  cleanExitDistance,
 } from '../generator'
 import {
-  RawSvg,
-} from '../raw-svg'
-import {
-  RouteSignNode,
-} from '../sign/route-sign'
-import {
-  useSignColors,
-} from '../sign-colors'
-import {
-  escapeXml, OutlinedText,
-} from '../svg-text'
-
-const TEMPLATE_WIDTH = 583.96
-const TEMPLATE_HEIGHT = 449.52
-const ROUTE_SIGN_HEIGHT = 118
-const ROUTE_SIGN_X = 210
-const DESTINATION_X = 386
-const DESTINATION_RIGHT = 548
-const DESTINATION_MIN_WIDTH = 80
-const ROUTE_DESTINATION_GAP = 14
-const ROUTE_SIGN_MAX_WIDTH
-  = DESTINATION_RIGHT - ROUTE_SIGN_X - ROUTE_DESTINATION_GAP - DESTINATION_MIN_WIDTH
-const FIRST_ROW_Y = 47
-const SECOND_ROW_Y = 193
-const DESTINATION_TEXT_OPTIONS = {
-  scaleMode: 'reference' as const,
-  referenceText: '永州广州玉林',
-  maxGap: 16,
-  minGap: 14,
-}
-
-function rowLayout(preferredRouteWidth: number) {
-  const routeWidth = Math.min(preferredRouteWidth, ROUTE_SIGN_MAX_WIDTH)
-  const startX = Math.max(
-    DESTINATION_X,
-    ROUTE_SIGN_X + routeWidth + ROUTE_DESTINATION_GAP,
-  )
-  return {
-    routeWidth,
-    destinationX: startX,
-    destinationWidth: DESTINATION_RIGHT - startX,
-  }
-}
+  CurvedBranch, EXIT_PLAQUE_SPACE, ExitPlaque, LegacyShield,
+  PLACE_GAP, SHIELD_HEIGHT, measureRoute,
+} from './_gb-shared'
 
 export function DualExitInterchangePreviewSign({
   sign,
 }: { sign: Sign }) {
-  const {
-    text: WHITE,
-  } = useSignColors()
-  const fontChinese = useFont('a')
-  const fontLatin = useFont('b')
-  const firstRoute = cleanExitRoute(sign.leftRoute, 'G55', sign.leftRouteKind)
-  const secondRoute = cleanExitRoute(sign.rightRoute, 'G55', sign.rightRouteKind)
-  const firstDestination = cleanExitText(sign.exitName, '永州', 4)
-  const secondDestination = cleanExitText(sign.exitDestination, '广州', 4)
-  const distance = cleanExitDistance(sign.exitDistance || '3')
-  const firstRowLayout = rowLayout(
-    routeSignWidth(firstRoute, ROUTE_SIGN_HEIGHT, sign.leftRouteKind),
-  )
-  const secondRowLayout = rowLayout(
-    routeSignWidth(secondRoute, ROUTE_SIGN_HEIGHT, sign.rightRouteKind),
-  )
-  const label = escapeXml(
-    `${firstRoute} ${firstDestination} ${secondRoute} ${secondDestination} ${distance}km`,
-  )
+  const fonts = useGbFonts()
+  const first = measureRoute(sign, 'left', 'G55')
+  const second = measureRoute(sign, 'right', 'G55')
+  const firstName = sign.exitName.trim() || '永州'
+  const secondName = sign.exitDestination.trim() || '广州'
+  const number = sign.exitNumber || '360'
+  const distance = cleanExitDistance(sign.exitDistance || '3').trim()
 
-  return (
-    <RawSvg
-      template={dualExitInterchangePreviewTemplate}
-      label={`${label} 双出口枢纽式互通立体交叉出口预告标志`}
-      width={TEMPLATE_WIDTH}
-      height={TEMPLATE_HEIGHT}
-    >
-      <g data-generated="dual-exit-interchange-preview">
-        <g data-row="first">
-          <RouteSignNode
-            code={firstRoute}
-            kind={sign.leftRouteKind}
-            provinceLabel={sign.leftRouteProvinceLabel}
-            threeDigitDescend={sign.leftRouteThreeDigitDescend}
-            fontChinese={fontChinese}
-            fontLatin={fontLatin}
-            x={ROUTE_SIGN_X}
-            y={FIRST_ROW_Y}
-            width={firstRowLayout.routeWidth}
-            height={ROUTE_SIGN_HEIGHT}
-          />
-          <g data-part="destination">
-            <OutlinedText
-              font={fontChinese}
-              text={firstDestination}
-              startX={firstRowLayout.destinationX}
-              startY={FIRST_ROW_Y + 27.5}
-              width={firstRowLayout.destinationWidth}
-              height={71.5}
-              fill={WHITE}
-              options={DESTINATION_TEXT_OPTIONS}
-            />
-          </g>
-        </g>
-        <g data-row="second">
-          <RouteSignNode
-            code={secondRoute}
-            kind={sign.rightRouteKind}
-            provinceLabel={sign.rightRouteProvinceLabel}
-            threeDigitDescend={sign.rightRouteThreeDigitDescend}
-            fontChinese={fontChinese}
-            fontLatin={fontLatin}
-            x={ROUTE_SIGN_X}
-            y={SECOND_ROW_Y}
-            width={secondRowLayout.routeWidth}
-            height={ROUTE_SIGN_HEIGHT}
-          />
-          <g data-part="destination">
-            <OutlinedText
-              font={fontChinese}
-              text={secondDestination}
-              startX={secondRowLayout.destinationX}
-              startY={SECOND_ROW_Y + 27.5}
-              width={secondRowLayout.destinationWidth}
-              height={71.5}
-              fill={WHITE}
-              options={DESTINATION_TEXT_OPTIONS}
-            />
-          </g>
-        </g>
-        <OutlinedText
-          font={fontChinese}
-          text={distance}
-          startX={280}
-          startY={343}
-          width={48}
-          height={57}
-          fill={WHITE}
-          options={{
-            maxGap: 4,
-            minGap: 0,
-          }}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text="k"
-          startX={331}
-          startY={364}
-          width={35}
-          height={35}
-          fill={WHITE}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text="m"
-          startX={377}
-          startY={373}
-          width={27}
-          height={27}
-          fill={WHITE}
-        />
-      </g>
-    </RawSvg>
-  )
+  // E.217：箭头盒宽 2.2h、高 5h，与编号牌间隔 0.3h。
+  const y = EXIT_PLAQUE_SPACE
+  const height = 0.6 + 5 + 0.6 + 0.2
+  const shieldX = 0.6 + 2.2 + 0.3
+  const shieldY = y + 0.7
+  const secondShieldY = shieldY + SHIELD_HEIGHT + 0.4
+  const nameX = shieldX + Math.max(first.width, second.width) + 0.3
+  const distanceCenter = shieldX + Math.max(first.width, second.width) / 2 + 0.9
+  const width = Math.max(
+    nameX + Math.max(2.2, hanWidth(firstName, 1, PLACE_GAP), hanWidth(secondName, 1, PLACE_GAP)),
+    distanceCenter + distanceWidth(fonts.latin, distance, 'km') / 2,
+  ) + 0.6
+  const arrowX = 1.1
+  const arrowY = y + 0.6
+  const bottom = arrowY + 5
+
+  return <GbSvg width={width} height={height + y}
+    label={`${first.code} ${firstName} ${second.code} ${secondName} ${distance} km 双出口预告`}>
+    <ExitPlaque number={number} right={width} fonts={fonts} />
+    <Board y={y} width={width} height={height} />
+    <GbArrow x={arrowX} y={arrowY} a={1} shaft={4} />
+    <CurvedBranch x={arrowX} bottom={arrowY + 2.6}
+      tipX={2.8} tipY={arrowY + 0.91} a={0.8} />
+    <CurvedBranch x={arrowX} bottom={bottom}
+      tipX={2.8} tipY={arrowY + 2.81} a={0.8} />
+    <LegacyShield route={first} x={shieldX} y={shieldY} fonts={fonts} />
+    <LegacyShield route={second} x={shieldX} y={secondShieldY} fonts={fonts} />
+    <Han text={firstName} x={nameX} y={y + 1} gap={PLACE_GAP} font={fonts.han} />
+    <Han text={secondName} x={nameX} y={y + 3.1} gap={PLACE_GAP} font={fonts.han} />
+    <Distance value={distance} unit="km" x={distanceCenter} anchor="middle"
+      y={secondShieldY + SHIELD_HEIGHT + 0.4} font={fonts.latin} />
+  </GbSvg>
 }

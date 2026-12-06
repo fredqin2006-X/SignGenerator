@@ -3,146 +3,85 @@ import type {
 } from '@/lib/types'
 
 import {
-  useFont,
-} from '../../fonts/FontContext'
+  Board, EXPRESSWAY_SHIELD_HEIGHT, GbSvg, U, useGbFonts,
+} from '../../gb/kit'
 import {
-  cleanExitRoute,
-  cleanExitText,
-  routeSignWidth,
+  cleanEntranceArrowDirection, cleanExitRoute, routeSignWidth,
 } from '../generator'
 import {
-  RawSvg,
-} from '../raw-svg'
+  PlaceRow, SIDE_INSET, placeRowWidth,
+} from './_gb-shared'
 import {
-  RouteSignNode,
-} from '../sign/route-sign'
-import {
-  escapeXml,
-  OutlinedText,
-  textLayout,
-} from '../svg-text'
-import {
-  NUMBERED_EXIT_WIDTH,
-  NumberedExitSignNode,
+  NUMBERED_EXIT_HEIGHT, NUMBERED_EXIT_WIDTH, NumberedExitSignNode,
 } from './numbered-exit'
-import {
-  useSignColors,
-} from '../sign-colors'
 import {
   ExitDirectionArrow,
 } from './right-exit-arrow'
-
-const WIDTH = 520
-const HEIGHT = 640
-const BOARD_X = 55
-const BOARD_Y = 125
-const BOARD_WIDTH = 410
-const BOARD_HEIGHT = 470
-const ROUTE_SIGN_HEIGHT = 112
-const DESTINATION_TEXT_WIDTH = BOARD_WIDTH - 84
-const DESTINATION_TEXT_HEIGHT = 86
-
-function fitDestinationText(font: ReturnType<typeof useFont>, text: string) {
-  const glyphCount = Array.from(text).length
-  const minGap = glyphCount > 5 ? 4 : 12
-  for (let height = DESTINATION_TEXT_HEIGHT; height >= 20; height -= 1) {
-    const layout = textLayout(font, text, height, {
-      scaleMode: 'reference',
-      referenceText: '日照 济宁',
-    })
-    if (layout.usedWidth + minGap * Math.max(0, glyphCount - 1) <= DESTINATION_TEXT_WIDTH) {
-      return {
-        height,
-        minGap,
-      }
-    }
-  }
-  return {
-    height: 20,
-    minGap: 0,
-  }
-}
+import {
+  RouteSignNode,
+} from '../sign/route-sign'
 
 export function StandardExitSign({
   sign,
 }: { sign: Sign }) {
-  const {
-    plate: GREEN, text: WHITE,
-  } = useSignColors()
-  const fontChinese = useFont('a')
-  const fontLatin = useFont('b')
-  const route = cleanExitRoute(sign.rightRoute, 'G15', sign.rightRouteKind)
-  const routeWidth = Math.min(
-    routeSignWidth(route, ROUTE_SIGN_HEIGHT, sign.rightRouteKind),
-    BOARD_WIDTH - 72,
-  )
-  const destination = [
-    cleanExitText(sign.exitName, '', 4),
-    cleanExitText(sign.exitDestination, '', 4),
-  ].filter(Boolean).join(' ')
-  const destinationText = fitDestinationText(fontChinese, destination)
-  const arrowDirection = sign.entranceArrowDirection
-  const label = escapeXml(`出口 ${sign.exitNumber} ${route} ${destination}`)
-  return (
-    <RawSvg
-      template={`<svg viewBox="0 0 ${WIDTH} ${HEIGHT}" />`}
-      label={`${label} 国标出口标识`}
-      width={WIDTH}
-      height={HEIGHT}
-    >
-      <g data-generated="standard-exit-sign">
-        <NumberedExitSignNode
-          exitNumber={sign.exitNumber}
-          fontChinese={fontChinese}
-          fontLatin={fontLatin}
-          x={BOARD_X + BOARD_WIDTH - NUMBERED_EXIT_WIDTH}
-          y={20}
-        />
-        <rect x={BOARD_X} y={BOARD_Y} width={BOARD_WIDTH} height={BOARD_HEIGHT} rx="44" fill={GREEN} />
-        <rect
-          x={BOARD_X + 13}
-          y={BOARD_Y + 13}
-          width={BOARD_WIDTH - 26}
-          height={BOARD_HEIGHT - 26}
-          rx="31"
-          fill="none"
-          stroke={WHITE}
-          strokeWidth="9"
-        />
-        <RouteSignNode
-          code={route}
-          kind={sign.rightRouteKind}
-          provinceLabel={sign.rightRouteProvinceLabel}
-          threeDigitDescend={sign.rightRouteThreeDigitDescend}
-          fontChinese={fontChinese}
-          fontLatin={fontLatin}
-          x={(WIDTH - routeWidth) / 2}
-          y={BOARD_Y + 48}
-          width={routeWidth}
-          height={ROUTE_SIGN_HEIGHT}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text={destination}
-          startX={BOARD_X + 42}
-          startY={BOARD_Y + 205 + (DESTINATION_TEXT_HEIGHT - destinationText.height) / 2}
-          width={DESTINATION_TEXT_WIDTH}
-          height={destinationText.height}
-          fill={WHITE}
-          options={{
-            maxGap: 28,
-            minGap: destinationText.minGap,
-            scaleMode: 'reference',
-            referenceText: '日照 济宁',
-          }}
-        />
+  const fonts = useGbFonts()
+  const kind = sign.rightRouteKind
+  const route = kind === 'urban-road'
+    ? sign.rightRoute
+    : cleanExitRoute(sign.rightRoute, 'G15', kind)
+  const ordinary = kind.startsWith('ordinary-')
+  // E.209：普通道路编号牌高 1.5h、宽 2.8h。E.213a：高速编号牌高 100 cm。
+  const shieldHeight = ordinary ? 1.5 : EXPRESSWAY_SHIELD_HEIGHT
+  const naturalShieldWidth = routeSignWidth(route, shieldHeight, kind)
+  const shieldWidth = ordinary ? 2.8 : naturalShieldWidth
+  const direction = cleanEntranceArrowDirection(sign.entranceArrowDirection)
+  const places = [sign.exitName, sign.exitDestination].filter(Boolean)
+  const gap = 0.2
+  // E.209 / E.213a：外宽 6.2h，双地名间隔 0.6h，按内容加宽。
+  const width = Math.max(6.2, shieldWidth + 2 * SIDE_INSET,
+    placeRowWidth(places, gap) + 2 * SIDE_INSET)
+  const shieldY = 0.6
+  const placeY = shieldY + shieldHeight + 0.4
+  // E.209：链本身已含边框，合计 5.6h；E.213a 高度按竖链推定。
+  const height = placeY + 1 + 0.5 + 1 + SIDE_INSET
+  // E.207：235 × 100 cm，取主牌 h=60 cm；两牌间距按图 264 / 267 推定 0.1h。
+  const badgeHeight = 100 / 60
+  const boardY = badgeHeight + 0.1
+  const badgeViewportWidth = badgeHeight * NUMBERED_EXIT_WIDTH / NUMBERED_EXIT_HEIGHT
+  const left = direction === 'left'
+
+  return <GbSvg
+    width={width} height={boardY + height}
+    label={`出口 ${sign.exitNumber} ${route} ${places.join(' ')} 国标出口标识`}
+  >
+    <g data-generated="standard-exit-sign">
+      <NumberedExitSignNode
+        exitNumber={sign.exitNumber} x={(left ? 0 : width - badgeViewportWidth) * U} y={0}
+        width={badgeViewportWidth * U} exitLabel={left ? 'left-exit' : 'exit'}
+        fontChinese={fonts.han} fontLatin={fonts.latin}
+      />
+      <g transform={`translate(0 ${boardY * U})`}>
+        <Board width={width} height={height} />
+        {/* 将独立普通道路编号牌的固有宽高比适配到 E.209 的 2.8h × 1.5h。 */}
+        <g transform={`translate(${(width - shieldWidth) * U / 2} ${shieldY * U})`}
+        >
+          <g transform={ordinary ? `scale(${shieldWidth / naturalShieldWidth} 1)` : undefined}>
+            <RouteSignNode
+              code={route} kind={kind} provinceLabel={sign.rightRouteProvinceLabel}
+              threeDigitDescend={sign.rightRouteThreeDigitDescend}
+              width={naturalShieldWidth * U} height={shieldHeight * U}
+              fontChinese={fonts.han} fontLatin={fonts.latin}
+            />
+          </g>
+        </g>
+        {!!places.length && <PlaceRow
+          places={places} width={width} y={placeY} gap={gap} fonts={fonts}
+        />}
         <ExitDirectionArrow
-          direction={arrowDirection}
-          x={WIDTH / 2}
-          y={BOARD_Y + 365}
-          scale={1.45}
+          direction={direction} x={width * U / 2} y={(placeY + 2) * U}
+          scale={direction === 'front' ? 2 / 1.28 : 2}
         />
       </g>
-    </RawSvg>
-  )
+    </g>
+  </GbSvg>
 }

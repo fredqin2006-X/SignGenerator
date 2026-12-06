@@ -1,10 +1,10 @@
 # Road Sign Generator — User Guide
 
-English (US) · Lightweight offline edition · Updated September 6, 2026
+English (US) · Lightweight offline edition · Version 0.2.0 · Updated December 6, 2026
 
 [简体中文教程](../zh_CN/README.md)
 
-Create road-name signs, intersection and roundabout signs, destination-distance signs, interchange signs, entrance/exit signs, and custom layouts in your browser. The application includes **6 workspaces and 18 templates**, with its runtime files and fonts supplied locally.
+Create Chinese road guide signs in your browser and export them as SVG or PNG. Templates follow the construction drawings in GB 5768.2—2022: **8 categories and 65 templates**, with runtime files and fonts supplied locally.
 
 **For everyday use, double-click `一键启动.bat` in the main program folder. You do not need to rebuild the application or install development dependencies.**
 
@@ -16,7 +16,7 @@ The application interface is currently in Chinese. This guide includes the Chine
 2. [Starting and stopping the application](#2-starting-and-stopping-the-application)
 3. [Create your first sign](#3-create-your-first-sign)
 4. [Interface and common controls](#4-interface-and-common-controls)
-5. [All workspaces and templates](#5-all-workspaces-and-templates)
+5. [Template categories](#5-template-categories)
 6. [Exporting and using your files](#6-exporting-and-using-your-files)
 7. [Automatic saving, backups, and migration](#7-automatic-saving-backups-and-migration)
 8. [Start versus rebuild](#8-start-versus-rebuild)
@@ -94,156 +94,127 @@ To continue later, start the application again using the same browser, browser p
 
 ## 3. Create your first sign
 
-Example: a national expressway sign for **G15 / 沈海高速**.
+Example: a route shield for the Shenyang–Haikou Expressway, G15.
 
-1. Select **道路名称标识** (Road-name signs) at the top.
-2. Click **＋** beside the left-hand list heading.
-3. Choose **高速道路名称标识** (Expressway road-name sign).
-4. Under **高速类型** (Expressway type), select **国家高速** (National expressway).
-5. Enter `15` in **道路编号** (Road number). Enter digits only; the application handles the appropriate prefix.
-6. Enter `沈海高速` in **高速名称** (Expressway name).
-7. Check the preview and use the zoom or reset controls if needed.
-8. Click **下载 SVG** (Download SVG), then open the resulting `.svg` file from your browser's download folder.
+1. Click **新建标志** (New sign) in the top bar, or press `N`, to open the template library.
+2. Type `高速` or `路36` in the search box and click **高速公路编号牌** (expressway route shield).
+3. In the settings panel on the right, set **高速类型** (expressway type) to **国家高速** (national), enter `15` in **道路编号** (route number; digits only, the prefix is added for you), and enter `沈海高速` in **高速名称** (expressway name).
+4. The canvas in the middle updates as you type. Scroll to zoom, drag to pan, and press `F` or double-click the canvas to fit the sign to the window.
+5. Click **下载 SVG** (Download SVG) at the top right of the canvas, or press `Ctrl+S`. The small arrow next to it also offers PNG and “copy SVG code”.
 
-Workspace changes are saved automatically; there is no separate Save button. **Saving your editable workspace and downloading an SVG are separate operations.** Export important finished signs as well.
+Edits are saved automatically in the browser; there is no Save button. **Automatic saving is not the same as exporting.** Export finished signs as files, and export a JSON backup of your workspace regularly (see section 7).
+
+> Tip: route shields on intersection, distance, and exit signs are *references*. Create the shields you need first; they then appear in the selectors of other signs, and editing a shield updates every sign that uses it.
 
 ## 4. Interface and common controls
 
 | Area | Purpose |
 | --- | --- |
-| Top workspace tabs | Switch between the six sign categories |
-| Sun/moon button, 切换主题 | Switch light/dark interface themes; this does not change the sign's background color |
-| Left sign list | Add, select, reorder, edit list properties, and delete signs |
-| Center preview | Display the selected sign with zoom, reset, and download controls |
-| Right settings panel | Edit the selected template's text, numbers, directions, distances, colors, and layout |
+| Top bar | Undo/redo, **新建标志** (new sign), the `⋯` project menu (batch export, JSON import/export, shortcuts), the color palette, and light/dark interface |
+| Left: **我的标志** (My signs) | All your signs: search, filter by category, drag to reorder, rename, duplicate, delete |
+| Middle: canvas | Live preview of the selected sign; zoom, fit, background, download |
+| Right: settings | The sign's name, its GB 5768.2 reference, and every option of its template |
 
-Narrower windows rearrange the panels. Settings may move below the preview, and some panels scroll independently.
+In narrower windows the settings panel moves below the canvas. At phone width, **我的标志** moves into the list button at the left of the top bar.
 
-### Managing signs
+### Template library
 
-- **Add — 新增标志:** click `＋`, then select a template. Each workspace has its own menu.
-- **Select:** click a sign in the list to show its preview and settings.
-- **Reorder — 拖动排序:** drag the dotted handle on the left of an item before or after another item.
-- **Quick edit:** right-click a list item to edit its list-option name and color, or open the larger editing dialog. The list color is separate from the sign's background color.
-- **Delete — 删除:** click the trash icon and confirm. **取消** means Cancel. The application keeps the last sign of each template, so a template with only one remaining sign cannot be completely emptied this way.
+Click **新建标志** to open it. Categories are on the left: road names, intersections, destinations and distances, interchanges, entrances and exits, start/end and kilometer markers, service facilities, and free layout. Each template is shown as a live thumbnail with its GB reference number.
 
-### Preview controls
+Search by name, GB number (`路52` or just `52`), or purpose (e.g. `服务区` service area, `出口预告` exit advance sign). Separate several words with spaces. Press Enter to create the first result.
 
-| Action | Control |
+### My signs
+
+- **Select**: click an entry, or use `↑` / `↓`.
+- **Filter and search**: the number after each category chip is how many signs it contains. The search box matches sign names, numbers, and template types.
+- **Reorder**: drag an entry; a blue line shows where it will land.
+- **Rename**: double-click the name or press `F2`; Enter confirms, `Esc` cancels.
+- **Duplicate**: the `⋯` menu on the entry, or `Ctrl+D`.
+- **Delete**: the `⋯` menu or the `Delete` key. A notice appears at the bottom with an **撤销** (Undo) button, and `Ctrl+Z` also works. If the shield you are deleting is referenced by other signs, they are listed for you to confirm first.
+
+### Undo and redo
+
+Every edit can be undone (`Ctrl+Z`) and redone (`Ctrl+Y` or `Ctrl+Shift+Z`), up to 80 steps. Continuous typing in one field counts as a single step.
+
+### Canvas controls
+
+| Action | How |
 | --- | --- |
-| Zoom out | 缩小 — minus magnifier |
-| Zoom in | 放大 — plus magnifier |
-| Wheel zoom | Hold Ctrl and scroll with the pointer over the canvas |
-| Pan | Hold the left mouse button and drag inside the preview canvas |
-| Reset | 复位 — curved-arrow button; returns to 100% and the original position |
-| Export | 下载 SVG — download button; exports the selected sign |
+| Zoom | Mouse wheel (centered on the pointer), the `−` / `+` toolbar buttons, or the `-` / `+` keys |
+| Pan | Drag with the left or middle mouse button |
+| Fit to window | The fit button, `F`, or double-click the canvas |
+| Background | Light, dark, or checkerboard, for checking white borders and transparent areas; your choice is remembered |
+| Download | **下载 SVG**; the small arrow offers PNG (1024 / 2048 / 4096 px) and copy SVG code |
 
-Zoom ranges from 40% to 300%. Panning and preview zoom do not change the exported SVG's vector dimensions or quality.
+Zoom ranges from 25% to 1200%. It only affects the view, not the size or quality of exported files.
 
-## 5. All workspaces and templates
+### Keyboard shortcuts
 
-Settings vary by template. The following describes their main uses; the current settings panel shows the available fields, length limits, and options.
+Choose **键盘快捷键** (keyboard shortcuts) in the `⋯` menu, or press `?`, to see the full list. Single-letter shortcuts are ignored while you are typing in a field.
 
-### 5.1 Road-name signs — 道路名称标识
+## 5. Template categories
 
-Four templates:
+There are 65 templates, drawn from the construction drawings in GB 5768.2—2022 *Road traffic signs and markings — Part 2: Road traffic signs*. Dimensions are computed in units of the character height h; borders, corner radii, line spacing, and arrow shapes follow the standard, and the layout adapts to the amount of text. The top of the settings panel shows each sign's GB number, clause, and figure so you can check it against the standard.
 
-| Chinese menu label | Purpose |
+Options vary by template; the settings panel is the authority. The main templates in each category:
+
+| Category | Main templates |
 | --- | --- |
-| 高速道路名称标识 | Expressway sign: national, provincial, or Beijing–Tianjin–Hebei type; route number, road name, province abbreviation, and applicable number-layout options |
-| 城市道路名称标识 | Urban road name, visual style, and an existing route-sign reference where supported by the style |
-| 无编号快速路道路标识 | An unnumbered urban expressway name, with automatic layout adjustment for longer names |
-| 普通道路名称标识 | National, provincial, county, or township road numbers, using G, S, X, or Y prefixes respectively |
+| 道路名称 Road names | Expressway shield (路36), ordinary road shield (路5), urban road name (路6), unnumbered expressway name (路37), place name (路9), administrative boundary (路10), road-authority boundary (路11), cardinal direction (路27) |
+| 交叉路口 Intersections | Diagrammatic intersection advance sign (路1, including crossroads), roundabout (路2), stacked (路3), lane-based (路4), detour (路24) |
+| 地点与距离 Destinations and distances | Destination distance (路8), destination direction (路33–35), multiple urban exits (路39), destinations on the road ahead (路40), distance to tunnel exit (路26) |
+| 立交枢纽 Interchanges | Direction guidance, interchange exit direction (路47), road fork advance sign (路49), dual-exit interchange advance sign (路50), two-lane ramp exit direction (路51) |
+| 出入口 Entrances and exits | Entrance advance signs (路29–32), exit number (路41), exit advance signs (路42, 路44, 300/200/100 m 路52, next exit 路54), exit direction (路43, 路45), through-lane exit (路48), exit (路53) |
+| 起终点与里程 Start, end, and markers | Start (路55, 路56), end advance (路57, 路58), end (路59, 路60), kilometer posts (路28, 路62, 路63), 100 m posts (路64) |
+| 服务设施 Service facilities | Traffic information (路61), take a ticket (路65), weather speed advisory (路66), emergency and rescue telephone (路67–69), ETC and manual toll lanes, green lane (路70–74), service and parking area advance signs (路75, 路76), climbing lane (路77) |
+| 自由排版 Free layout | Combine text, shields, and arrows freely, for layouts the standard templates do not cover |
 
-Expressway number inputs accept 1–4 digits. Leave the expressway name empty for a number-only sign. Follow the displayed limits for other fields.
+Notes:
 
-Create road-name signs here first if you want to reference them in intersection, distance, entrance, or exit signs.
-
-### 5.2 Intersections — 交叉路口
-
-Two templates:
-
-**交叉路口指路标志 — Intersection direction sign:** set the crossing road name and upper-left compass direction, then add content for each direction. Each direction supports up to five rows of road-name text or existing route-sign references. Remove individual rows as needed.
-
-**环岛图形式 — Roundabout diagram:** choose square or wide layout, show or hide the compass direction, and set the approach-road class. Enable the required exits and configure their destinations, route references, and road classes. Road classes determine line thickness. Up to five exits can be enabled.
-
-### 5.3 Destination distances — 地点距离标识
-
-One template, **地点距离标识** (Destination-distance sign).
-
-Choose a green, blue, or brown background and add destination rows. Rows can use place-name text or an existing road-sign reference, with an optional English line, distance, and unit. Unneeded rows can be deleted.
-
-Enter English text yourself; the application does not automatically translate Chinese. Use the unit selector instead of combining numbers and units arbitrarily in one field.
-
-### 5.4 Interchange guidance — 立交枢纽指引
-
-Five templates:
-
-| Chinese menu label | Purpose |
-| --- | --- |
-| 分向指路标志 | Directional guidance for different routes and destinations |
-| 道路分岔预告 | Advance fork guidance with left/right routes, exit information, and distance |
-| 2车道立交枢纽出口 | Route and destination guidance for a two-lane interchange exit |
-| 双出口枢纽式互通立体交叉出口预告 | Advance guidance with upper and lower expressway/destination groups and distance |
-| 双向出口预告 | Exit number and two directional route/destination groups |
-
-Applicable selectors can reference existing road signs. Changes to a referenced road may update dependent previews; review related signs when you edit shared road information.
-
-### 5.5 Entrance and exit guidance — 出入口指引
-
-Five templates:
-
-| Chinese menu label | Purpose |
-| --- | --- |
-| 国标出口标识 | Standard exit sign with exit number, route number, destinations, and exit direction |
-| 普通道路出口 | Ordinary-road exit using road-name text or a route sign, with applicable background and direction options |
-| 无编号城市快速路出口预告 | Unnumbered urban expressway exit preview with road name, compass direction, target roads, and arrow |
-| 无编号城市快速路入口预告 | Unnumbered urban expressway entrance preview with road name, two destinations, and entrance distance |
-| 入口预告-2方向 | Two-direction entrance preview with expressway number, compass markers, direction content, entrance direction, and distance-display/unit options |
-
-Checkboxes control the visibility of some content. If a field disappears, check whether the corresponding option is disabled or a different template is selected.
-
-### 5.6 Free mode — 自由模式
-
-One template, **自由标志** (Custom sign), with multiple layout variants.
-
-- Choose a free layout, left/right exit, straight-ahead, or lane-guidance variant.
-- Choose green, blue, or brown background and adjust opacity.
-- Optionally show an exit-number panel, letter suffix, custom exit name, exit distance, and top information bar.
-- Add up to five main content rows. Copy, move, or delete rows and configure applicable dividers.
-- Add multiple elements to a row: text, road signs, or arrows. Copy elements, move them left/right, or delete them.
-- Text supports a manually entered English line and leading/trailing icons. Road elements can reference existing signs and use compass markers.
-
-Choose the layout and background first, configure exit information, then build the content rows. Disabled buttons generally indicate a count limit, a boundary position, or a requirement to keep at least one item.
+- **Shield references**: the **道路编号牌** (route shield) selectors list the shields and road-name signs in **我的标志**. Choose **不显示编号牌** to show none. New signs are pre-filled with your existing shields, which you can change.
+- **English text** must be typed manually; the program does not translate.
+- **Pictograms** such as service areas, telephones, and ETC are simplified drawings. Check them against the standard before production.
+- **Templates without a direct GB drawing** (such as 分向指路标志 direction guidance and 普通道路出口方向 ordinary-road exit) are kept and drawn by the closest rule; the settings panel shows “参照 路N” (based on 路N).
+- **Free layout**: choose the layout and background first, then the exit information, then add text, shields, or arrows row by row. A disabled button usually means a limit has been reached or at least one item must remain.
 
 ## 6. Exporting and using your files
 
-- The interface exports **SVG**, not PNG, JPEG, PDF, or a complete editable workspace project.
-- Each download exports the currently selected sign. Select and download signs individually if you need several.
-- Files go to the browser's configured download directory, which may be different from the program folder. The browser may append a number to duplicate filenames.
-- Text is converted to vector paths during generation. Viewing the finished sign normally does not require installing the traffic fonts separately. In a vector editor, these letters are generally paths rather than editable text fields.
-- Open an SVG in a browser to view it, or in software that supports SVG for further editing. Convert to another format separately when needed.
-- Preview zoom does not increase or reduce export quality; SVG is a vector format.
+| Export | Where | Notes |
+| --- | --- | --- |
+| Single SVG | **下载 SVG** at the top right of the canvas, or `Ctrl+S` | Vector file with real width and height, so it opens at the right size in vector editors |
+| Single PNG | Small arrow next to **下载 SVG** | Long side 1024 / 2048 / 4096 px, transparent background |
+| Copy SVG code | Same menu | Copies to the clipboard for pasting into SVG-capable software |
+| Batch ZIP | Top bar `⋯` → **批量导出** (batch export) | All signs, or the signs in the current category filter, one SVG each |
+
+- File names come from sign names, with illegal characters replaced; duplicates get a number. Files go to the browser's download folder.
+- Text is converted to vector outlines, so viewing the files needs no traffic fonts. In vector editors the lettering is outlines, not editable text.
+- SVG files cannot be imported back as editable signs. Use a JSON backup (section 7) to keep editable work.
 
 ## 7. Automatic saving, backups, and migration
 
 ### Where edits are saved
 
-Edits are saved in local browser storage for the **current computer, browser, browser profile, and site address**. The application has no cloud account or automatic cloud synchronization.
+Edits are saved automatically in local storage for **this computer, this browser, this browser profile, and this exact address**. There is no cloud account or sync.
 
-`http://127.0.0.1:3000` and `http://localhost:3000`, different ports, different browsers, and different browser profiles can use separate storage. Use a consistent browser and address for everyday work.
+`http://127.0.0.1:3000` and `http://localhost:3000`, different ports, Edge and Chrome, and different browser profiles each have separate storage. Use the same browser and address every day.
 
-### What can affect saved data
+If the saved data is damaged or unrecognized, a notice appears at the top of the page and **automatic saving is paused** so nothing is overwritten. Download the raw data from the notice first, then decide whether to start over.
 
-Clearing site data, resetting/deleting a browser profile, or using a private browsing session may prevent records from being retained or restored. Deleting a sign also has no general undo or recycle-bin feature.
+### JSON backup and import
 
-### Backups and moving computers
+In the top bar's `⋯` menu:
 
-1. Download important finished signs as SVG and copy them to your backup location.
-2. Copy the complete application folder to a new computer and install Node.js as described in section 1.
-3. **Copying the program folder does not transfer the old computer's browser workspace.**
-4. The current interface has no whole-workspace import/export feature and cannot import an SVG back into editable sign settings. SVG is a finished-artwork backup, not a substitute for an editable workspace backup.
-5. If you must preserve editable history on another computer, retain the old browser data and arrange a separate backup of its local application data before clearing or replacing that environment.
+- **导出为 JSON 备份** (export JSON backup): saves all signs, including shield references, to one `.json` file.
+- **导入 JSON（追加）** (import, append): adds the signs from a backup after your current list; conflicting IDs are handled automatically.
+- **导入 JSON（替换全部）** (import, replace all): replaces all current signs with the backup. You can undo it with `Ctrl+Z`.
+
+### Moving to another computer
+
+1. On the old computer, export a JSON backup, and export important signs as SVG as well.
+2. Copy the whole program folder to the new computer, install Node.js as described in section 1, and start the program.
+3. On the new computer, choose **导入 JSON（替换全部）**.
+
+**Copying the program folder does not copy the browser's records.** Always migrate with a JSON backup. Clearing site data, resetting the browser profile, or using private browsing loses the records stored in the browser.
 
 ## 8. Start versus rebuild
 
@@ -306,19 +277,19 @@ Use the local HTTP address rather than a `file://` path. Check that `out` is com
 
 ### Previous signs are missing
 
-Check the browser, profile, and exact address, as well as private-browsing mode or recently cleared site data. Having the program files does not mean the browser's editable records are also present. Return to the original environment first.
+Check the browser, profile, and exact address, as well as private-browsing mode or recently cleared site data. Having the program files does not mean the browser's editable records are also present. Return to the original environment first. A sign you just deleted can be restored with `Ctrl+Z`; if you have a JSON backup, restore it with **导入 JSON**. If a sign is merely hidden, clear the category filter and the search box in **我的标志**.
 
 ### I cannot find the downloaded file
 
-Check the browser's configured download directory and download status. Look for a `.svg` extension. If the browser reports a blocked or incomplete download, review its message and the relevant file/download settings.
+Check the browser's configured download directory and download status. Look for a `.svg`, `.png`, or `.zip` extension. If the browser reports a blocked or incomplete download, review its message and the relevant file/download settings.
 
 ### I cannot add, delete, or enter more content
 
-Check row, element, and character limits, and whether only one required template/content item remains. Controls may be hidden or disabled by the current template or checkbox settings. Follow the panel's hints.
+Check row, element, and character limits (text fields show used/maximum on the right), and whether a list is already at its minimum. Controls may be hidden or disabled by the current template or a switch. Follow the panel's hints.
 
 ### A route is missing from a reference selector
 
-Create the corresponding sign in **道路名称标识** first, then return to the other workspace and select it. Each template exposes only compatible road types.
+Create the shield first (template library, **道路名称** category), then return to the sign and select it. Each template lists only compatible shield types.
 
 ### The folder became larger after a failed rebuild
 

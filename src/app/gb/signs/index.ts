@@ -2,6 +2,9 @@ import {
   exitCountdown,
 } from './exit-countdown'
 import {
+  EXIT_SIGNS,
+} from './exits'
+import {
   FACILITY_SIGNS,
 } from './facilities'
 import {
@@ -24,6 +27,7 @@ import type {
  */
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const SPEC_SIGNS: SpecDefinition<any>[] = [
+  ...EXIT_SIGNS,
   exitCountdown,
   ...GENERAL_SIGNS,
   ...ROUTE_MARKER_SIGNS,

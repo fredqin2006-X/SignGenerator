@@ -1,204 +1,86 @@
-import roadForkPreviewTemplate from '@/generators/template/道路分岔预告.svg'
 import type {
   Sign,
 } from '@/lib/types'
 
 import {
-  useFont,
-} from '../../fonts/FontContext'
+  Board, Distance, Divider, FRAME_INSET, GbSvg, Han, U,
+  distanceWidth, hanWidth, useGbFonts,
+} from '../../gb/kit'
 import {
-  NUMBERED_EXIT_RIGHT_MARGIN,
-  NUMBERED_EXIT_WIDTH,
-  NUMBERED_EXIT_Y,
-  expandCanvasForNumberedExit,
-  NumberedExitSignNode,
-} from '../exit/numbered-exit'
-import {
-  routeSignWidth,
-  fitRoutePairWidths,
-  cleanExitText,
-  cleanExitDistance,
-  cleanExitRoute,
-  cleanDirection,
+  cleanDirection, cleanExitDistance,
 } from '../generator'
-import {
-  RawSvg,
-} from '../raw-svg'
-import {
-  RouteSignNode,
-} from '../sign/route-sign'
 import {
   useSignColors,
 } from '../sign-colors'
 import {
-  escapeXml, OutlinedText,
-} from '../svg-text'
+  DirectionBox, EXIT_PLAQUE_SPACE, ExitPlaque, ExitTurn, LegacyShield,
+  PLACE_GAP, SHIELD_HEIGHT, TWO_DIGIT_SHIELD, measureRoute,
+} from './_gb-shared'
 
-import type {
-  Font,
-} from '@pdf-lib/fontkit'
-
-const TEMPLATE_WIDTH = 1011.98513
-const TEMPLATE_HEIGHT = 371.83044
-const NUMBERED_EXIT_X = TEMPLATE_WIDTH - NUMBERED_EXIT_WIDTH - NUMBERED_EXIT_RIGHT_MARGIN
-const ROUTE_SIGN_HEIGHT = 104
-const LEFT_ROUTE_SIGN_X = 226
-const RIGHT_ROUTE_SIGN_RIGHT = 786
-const ROUTE_SIGN_Y = 38
-const DIRECTION_SIGN_SIZE = 62
-const DESTINATION_TEXT_OPTIONS = {
-  scaleMode: 'reference' as const,
-  referenceText: '清远玉林',
-  maxGap: 18,
-}
-
-const cleanExitNumber = (value: string) =>
-
-  String(value || '')
-    .replace(/\D/g, '')
-    .slice(0, 4) || '360'
-
-interface DirectionPlateProps {
-  fontChinese: Font
-  text: string
-  x: number
-  y: number
-}
-function DirectionPlate({
-  fontChinese, text, x, y,
-}: DirectionPlateProps) {
+function ForkArrow({
+  x, y,
+}: { x: number; y: number }) {
   const {
-    plate: GREEN, text: WHITE,
+    text,
   } = useSignColors()
-  return (
-    <>
-      <rect x={x} y={y} width={DIRECTION_SIGN_SIZE} height={DIRECTION_SIGN_SIZE} fill={WHITE} />
-      <OutlinedText
-        font={fontChinese}
-        text={text}
-        startX={x + 7}
-        startY={y + 8}
-        width={DIRECTION_SIGN_SIZE - 14}
-        height={46}
-        fill={GREEN}
-      />
-    </>
-  )
+  // E.216：按 2h×2.6h 外接框重画连续的 Y 形轮廓，曲率按图推定。
+  return <path
+    transform={`translate(${x * U} ${y * U}) scale(${U})`}
+    fill={text}
+    d="M-1 0h0.48l0.23 0.23h-0.32C-0.27 0.58 -0.11 0.86 0 1.16
+      C0.11 0.86 0.27 0.58 0.61 0.23H0.29L0.52 0h0.48v0.49l-0.23 0.24v-0.31
+      C0.38 0.81 0.14 1.19 0.14 1.94v0.66h-0.28v-0.66
+      C-0.14 1.19 -0.38 0.81 -0.77 0.42v0.31L-1 0.49Z"
+  />
 }
 
 export function RoadForkPreviewSign({
   sign,
 }: { sign: Sign }) {
-  const {
-    text: WHITE,
-  } = useSignColors()
-  const fontChinese = useFont('a')
-  const fontLatin = useFont('b')
-  const exitNumber = cleanExitNumber(sign.exitNumber)
-  const exitDistance = cleanExitDistance(sign.exitDistance)
-  const exitName = cleanExitText(sign.exitName, '', 6)
-  const destination = cleanExitText(sign.exitDestination, '', 6)
-  const leftRoute = cleanExitRoute(sign.leftRoute, 'G72', sign.leftRouteKind)
-  const rightRoute = cleanExitRoute(sign.rightRoute, 'G80', sign.rightRouteKind)
+  const fonts = useGbFonts()
+  const left = measureRoute(sign, 'left', 'G72')
+  const right = measureRoute(sign, 'right', 'G80')
   const leftDirection = cleanDirection(sign.leftDirection, '北')
   const rightDirection = cleanDirection(sign.rightDirection, '东')
-  const leftRouteWidth = routeSignWidth(leftRoute, ROUTE_SIGN_HEIGHT, sign.leftRouteKind)
-  const rightRouteWidth = routeSignWidth(rightRoute, ROUTE_SIGN_HEIGHT, sign.rightRouteKind)
-  const fittedRouteWidths = fitRoutePairWidths(
-    leftRouteWidth,
-    rightRouteWidth,
-    RIGHT_ROUTE_SIGN_RIGHT - LEFT_ROUTE_SIGN_X,
-  )
-  const fittedLeftRouteWidth = fittedRouteWidths.leftWidth
-  const fittedRightRouteWidth = fittedRouteWidths.rightWidth
-  const rightRouteX = RIGHT_ROUTE_SIGN_RIGHT - fittedRightRouteWidth
-  const rightDirectionX = RIGHT_ROUTE_SIGN_RIGHT + 14
-  const label = escapeXml(`${exitName} ${exitNumber} ${destination} ${exitDistance}km`)
-  const template = expandCanvasForNumberedExit(
-    roadForkPreviewTemplate.replace(/<!--rotationCenter:[\s\S]*?-->/, ''),
-    TEMPLATE_WIDTH,
-    TEMPLATE_HEIGHT,
-  )
-  return (
-    <RawSvg
-      template={template}
-      label={`${label} 道路分岔预告牌`}
-      width={TEMPLATE_WIDTH}
-      height={TEMPLATE_HEIGHT}
-    >
-      <g data-generated="road-fork-preview">
-        <NumberedExitSignNode
-          exitNumber={exitNumber}
-          fontChinese={fontChinese}
-          fontLatin={fontLatin}
-          x={NUMBERED_EXIT_X}
-          y={NUMBERED_EXIT_Y}
-        />
-        <DirectionPlate fontChinese={fontChinese} text={leftDirection} x={150} y={58} />
-        <RouteSignNode
-          code={leftRoute}
-          kind={sign.leftRouteKind}
-          provinceLabel={sign.leftRouteProvinceLabel}
-          threeDigitDescend={sign.leftRouteThreeDigitDescend}
-          fontChinese={fontChinese}
-          fontLatin={fontLatin}
-          x={LEFT_ROUTE_SIGN_X}
-          y={ROUTE_SIGN_Y}
-          width={fittedLeftRouteWidth}
-          height={ROUTE_SIGN_HEIGHT}
-        />
-        <RouteSignNode
-          code={rightRoute}
-          kind={sign.rightRouteKind}
-          provinceLabel={sign.rightRouteProvinceLabel}
-          threeDigitDescend={sign.rightRouteThreeDigitDescend}
-          fontChinese={fontChinese}
-          fontLatin={fontLatin}
-          x={rightRouteX}
-          y={ROUTE_SIGN_Y}
-          width={fittedRightRouteWidth}
-          height={ROUTE_SIGN_HEIGHT}
-        />
-        <DirectionPlate
-          fontChinese={fontChinese}
-          text={rightDirection}
-          x={rightDirectionX}
-          y={58}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text={exitName}
-          startX={169.3}
-          startY={168}
-          width={170}
-          height={58}
-          fill={WHITE}
-          options={DESTINATION_TEXT_OPTIONS}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text={destination}
-          startX={670}
-          startY={168}
-          width={175}
-          height={58}
-          fill={WHITE}
-          options={DESTINATION_TEXT_OPTIONS}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text={exitDistance}
-          startX={645}
-          startY={266}
-          width={85}
-          height={68}
-          fill={WHITE}
-          options={{
-            maxGap: 4,
-            minGap: 0,
-          }}
-        />
-      </g>
-    </RawSvg>
-  )
+  const leftName = sign.exitName.trim()
+  const rightName = sign.exitDestination.trim()
+  const number = sign.exitNumber || '360'
+  const distance = cleanExitDistance(sign.exitDistance).trim()
+
+  // E.216：总宽以印刷的 16.3h 为准，横链换算为约 16.27h。
+  // 左右列独立扩宽，保持中央 2h 分岔箭头框和两侧底部箭头尺寸。
+  const leftGrow = Math.max(0, left.width - TWO_DIGIT_SHIELD,
+    hanWidth(leftName, 1, PLACE_GAP) - 2.2)
+  const rightGrow = Math.max(0, right.width - TWO_DIGIT_SHIELD,
+    hanWidth(rightName, 1, PLACE_GAP) - 2.2,
+    distanceWidth(fonts.latin, distance, 'km') - 1.8)
+  const width = 16.3 + leftGrow + rightGrow
+  const middle = 8.15 + leftGrow
+  const leftShieldX = middle - 2.4 - left.width
+  const rightShieldX = middle + 2.4
+  const y = EXIT_PLAQUE_SPACE
+  const shieldY = y + FRAME_INSET + 0.4
+  const nameY = shieldY + SHIELD_HEIGHT + 0.4
+  const bottom = nameY + 2.7
+  const height = bottom - y + 0.6
+  const forkY = bottom - 2.6
+
+  return <GbSvg width={width} height={height + y}
+    label={`${leftName} ${rightName} 出口 ${number} ${distance} km 道路分岔预告`}>
+    <ExitPlaque number={number} right={width} fonts={fonts} />
+    <Board y={y} width={width} height={height} />
+    <Divider x1={middle} x2={middle} y1={y + FRAME_INSET} y2={shieldY + SHIELD_HEIGHT} />
+    <DirectionBox text={leftDirection} x={leftShieldX - 1.2} y={y + 0.9} fonts={fonts} />
+    <LegacyShield route={left} x={leftShieldX} y={shieldY} fonts={fonts} />
+    <LegacyShield route={right} x={rightShieldX} y={shieldY} fonts={fonts} />
+    <DirectionBox text={rightDirection} x={rightShieldX + right.width + 0.3}
+      y={y + 0.9} fonts={fonts} />
+    <Han text={leftName} x={middle - 2.9 - leftGrow / 2} y={nameY}
+      anchor="end" gap={PLACE_GAP} font={fonts.han} />
+    <Han text={rightName} x={middle + 2.6} y={nameY} gap={PLACE_GAP} font={fonts.han} />
+    <ForkArrow x={middle} y={forkY} />
+    <ExitTurn x={1.25} bottom={bottom} left />
+    <Distance value={distance} unit="km" x={middle + 2.7} y={bottom - 1} font={fonts.latin} />
+    <ExitTurn x={width - 1.4} bottom={bottom} yellow />
+  </GbSvg>
 }

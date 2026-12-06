@@ -3,310 +3,231 @@ import type {
 } from '@/lib/types'
 
 import {
-  CardinalBadge, SignFrame,
-} from './sign-frame'
-import {
-  useFont,
-} from '../../fonts/FontContext'
-import {
-  expresswaySignNaturalSize,
-} from '../sign/expressway'
-import {
-  RouteSignNode,
-} from '../sign/route-sign'
-import {
-  urbanExpresswayRoadNameNaturalSize,
-} from '../sign/urban-expressway-road-name'
+  Board, Distance, GbSvg, Poly, Rect, U, distanceWidth, findRoute, useGbFonts, type GbFonts,
+} from '../../gb/kit'
 import {
   useSignColors,
 } from '../sign-colors'
 import {
-  OutlinedText,
-} from '../svg-text'
+  CELL_GAP, CellText, ROW_GAP, Shield, cellTextWidth, measureStack,
+} from './label-stack'
+import {
+  BADGE_SIZE, CardinalBadge, FRAME_INNER,
+} from './sign-frame'
 
-import type {
-  Font,
-} from '@pdf-lib/fontkit'
+// E.167 c)：横向箭头总宽 3h，竖向总高 2h，杆宽 0.4h，下端距外缘 0.5h。
+const SIDE_REACH = 1.5
+const UP_REACH = 1.2
+const STUB = 0.8
+const SIDE_GAP = 0.3
+const SIDE_MARGIN = 0.8
+const TOP_MARGIN = FRAME_INNER + 0.4
+const BADGE_LIMIT = FRAME_INNER + BADGE_SIZE + 0.4
 
-const WIDTH = 1000
-const HEIGHT = 560
-// Character height on this board; the frame and badge are sized from it.
-const UNIT = 50
-// Upright characters are all sized against this text so that thin glyphs such
-// as “上” or “一” do not grow taller than their neighbours.
-const VERTICAL_REFERENCE = '路'
+// E.167 d)：有中心路名时，借用 45° 六边形和燕尾，杆宽及伸出量随 d)。
+const HEX_HALF_HEIGHT = 0.75
+const CENTER_CELL = 0.7
+const DISTANCE_CELL = 0.5
+const HIGHLIGHT_PAD = 0.1
 
-function HorizontalText({
-  text, x, y, width, height, font,
-}: { text: string; x: number; y: number; width: number; height: number; font: Font }) {
-  const {
-    text: WHITE,
-  } = useSignColors()
-  if (!text) { return null }
-  return <OutlinedText
-    font={font}
-    text={text}
-    startX={x}
-    startY={y}
-    width={width}
-    height={height}
-    fill={WHITE}
-    options={{
-      align: 'center', minGap: 2, maxGap: 12, scaleMode: 'reference', referenceText: '湖山路',
-    }}
-  />
-}
-
-function VerticalText({
-  text, x, y, maxHeight, font, size = 53,
-}: { text: string; x: number; y: number; maxHeight: number; font: Font; size?: number }) {
-  const {
-    text: WHITE,
-  } = useSignColors()
-  const chars = Array.from(text)
-  if (!chars.length) { return null }
-  const step = Math.min(size + 4, maxHeight / chars.length)
-  const glyphSize = Math.min(size, step - 2)
-  const top = y + (maxHeight - step * chars.length) / 2
-  return <g aria-label={text}>
-    {chars.map((char, index) => <OutlinedText
-      key={`${index}-${char}`}
-      font={font}
-      text={char}
-      startX={x}
-      startY={top + index * step}
-      width={glyphSize}
-      height={glyphSize}
-      fill={WHITE}
-      options={{
-        scaleMode: 'reference',
-        referenceText: VERTICAL_REFERENCE,
-        // Shrink every character by the same amount if any one is too wide.
-        fitTexts: chars,
-      }}
-    />)}
-  </g>
-}
-
-function SideRoads({
-  roads, x, roadSignList, fontChinese, fontLatin,
-}: {
-  roads: IntersectionItem[]; x: number; roadSignList: Sign[]
-  fontChinese: Font; fontLatin: Font
-}) {
-  const active = roads.flatMap((road) => {
-    const sign = road.type === 'road-sign'
-      ? roadSignList.find(candidate => candidate.id === road.roadSignId) : undefined
-    return road.type === 'text' && road.text.trim() || sign ? [{
-      road, sign,
-    }] : []
-  }).slice(0, 3)
-  if (!active.length) { return null }
-  const slotWidth = 160 / active.length
-  const size = Math.min(51, slotWidth - 6)
-  return <g aria-label={active.map(({
-    road, sign,
-  }) => sign?.code || road.text).join('、')}>
-    {active.map(({
-      road, sign,
-    }, index) => {
-      const slotX = x + index * slotWidth
-      if (!sign) { return <VerticalText key={road.id}
-        text={road.text} x={slotX + (slotWidth - size) / 2}
-        y={139} maxHeight={328} font={fontChinese} size={size}
-      /> }
-      // Keep the shield upright and fit its full width inside this edge lane.
-      const signHeight = Math.min(86, (slotWidth - 12) / roadSignWidth(sign, 1, fontChinese))
-      const signWidth = roadSignWidth(sign, signHeight, fontChinese)
-      const centerX = slotX + slotWidth / 2
-      const centerY = 303
-      const isUrbanExpressway = sign.template === 'urban-expressway-road-name'
-      return <g key={road.id}>
-        <RouteSignNode
-          code={isUrbanExpressway ? sign.urbanRoadName : sign.code}
-          kind={isUrbanExpressway ? 'urban-expressway' : sign.kind}
-          provinceLabel={sign.provinceLabel}
-          threeDigitDescend={sign.threeDigitDescend}
-          fontChinese={fontChinese} fontLatin={fontLatin}
-          x={centerX - signWidth / 2} y={centerY - signHeight / 2}
-          width={signWidth} height={signHeight}
-        />
-      </g>
-    })}
-  </g>
-}
-
-interface ItemArea {
-  x: number
-  y: number
-  width: number
-  height: number
-  layout: 'row' | 'column'
-}
-
-function roadSignWidth(sign: Sign, height: number, fontChinese: Font) {
-  if (sign.template === 'ordinary-road') { return height * 213.51 / 102.59 }
-  if (sign.template === 'urban-expressway-road-name') {
-    const size = urbanExpresswayRoadNameNaturalSize(fontChinese, sign.urbanRoadName)
-    return height * size.width / size.height
+function readDistance(text: string, fonts: GbFonts) {
+  const match = /^(\d+(?:\.\d+)?)(km|m|公里|米)?$/i.exec(text)
+  const value = match?.[1] ?? ''
+  const unit = (match?.[2] ?? '').toLowerCase().replace('公里', 'km').replace('米', 'm')
+  const width = value
+    ? distanceWidth(fonts.latin, value, unit, DISTANCE_CELL)
+    : cellTextWidth(text, DISTANCE_CELL)
+  return {
+    text, value, unit, width,
   }
-  const size = expresswaySignNaturalSize(sign.code)
-  return height * size.width / size.height
 }
 
-function DirectionItems({
-  items, area, roadSignList, fontChinese, fontLatin,
+function DistanceLabel({
+  label, x, y, fonts,
+}: { label: ReturnType<typeof readDistance>; x: number; y: number; fonts: GbFonts }) {
+  return label.value
+    ? <Distance value={label.value} unit={label.unit} x={x} y={y}
+      anchor="middle" size={DISTANCE_CELL} font={fonts.latin} />
+    : <CellText text={label.text} x={(x - label.width / 2) * U} y={y * U}
+      cell={DISTANCE_CELL * U} font={fonts.han} />
+}
+
+function measureItems(
+  items: (IntersectionItem | CrossroadsItem)[], roadSignList: Sign[], fonts: GbFonts,
+  vertical = false,
+) {
+  let offset = 0
+  return items.flatMap((item) => {
+    const route = item.type === 'road-sign' ? findRoute(roadSignList, item.roadSignId) : undefined
+    const text = item.text.trim()
+    if (!route && !text) { return [] }
+
+    const row = route
+      ? {
+        key: item.id, type: 'shield' as const, sign: route,
+      }
+      : {
+        key: item.id, type: 'text' as const, text,
+      }
+    const size = measureStack([row], 1, fonts.han)
+    const upright = vertical && !route
+    const pad = !route && 'highlighted' in item && item.highlighted ? HIGHLIGHT_PAD : 0
+    const labelWidth = upright ? 1 : size.width
+    const labelHeight = upright ? size.width : size.height
+    const distance = readDistance('distance' in item ? item.distance : '', fonts)
+    const width = Math.max(labelWidth + 2 * pad, distance.width)
+    const height = labelHeight + 2 * pad + (distance.text ? ROW_GAP + DISTANCE_CELL : 0)
+    const measured = {
+      item, route, text, upright, labelWidth, labelHeight, pad, width, height, distance, offset,
+    }
+    offset += (vertical ? width : height) + ROW_GAP
+    return [measured]
+  })
+}
+
+function ItemLabel({
+  label, x, y, roadSignList, fonts,
 }: {
-  items: CrossroadsItem[]
-  area: ItemArea
-  roadSignList: Sign[]
-  fontChinese: Font
-  fontLatin: Font
+  label: ReturnType<typeof measureItems>[number]; x: number; y: number
+  roadSignList: Sign[]; fonts: GbFonts
 }) {
   const {
-    text: WHITE, resolve,
+    text: ink, resolve,
   } = useSignColors()
-  // 高亮条用的是比底色稍深的那版绿色。
-  const HIGHLIGHT = resolve('green')
-  const active = items.flatMap((item) => {
-    const roadSign = item.type === 'road-sign'
-      ? roadSignList.find(sign => sign.id === item.roadSignId)
-      : undefined
-    return item.type === 'text' && item.text.trim() || roadSign
-      ? [{
-        item, roadSign,
-      }] : []
-  })
-  if (!active.length) { return null }
-
-  const columns = area.layout === 'column' ? 1 : active.length <= 3
-    ? active.length : Math.ceil(active.length / 2)
-  const rows = Math.ceil(active.length / columns)
-  const cellWidth = area.width / columns
-  const cellHeight = area.height / rows
-
-  return <g aria-label={`${active.length} 个目标道路`}>
-    {active.map(({
-      item, roadSign,
-    }, index) => {
-      const row = Math.floor(index / columns)
-      const itemsInRow = Math.min(columns, active.length - row * columns)
-      const column = index % columns
-      const x = area.x + (area.width - cellWidth * itemsInRow) / 2 + column * cellWidth + 5
-      const y = area.y + row * cellHeight + 3
-      const width = cellWidth - 10
-      const height = cellHeight - 6
-      const rowHasDistance = active.slice(row * columns, (row + 1) * columns)
-        .some(({
-          item: rowItem,
-        }) => Boolean(rowItem.distance))
-      const distanceHeight = rowHasDistance ? Math.min(28, height * 0.34) : 0
-      // Same label height for straight and turning destinations.
-      const labelHeight = Math.min(height - distanceHeight - 2, 52)
-      const labelY = y + (height - distanceHeight - labelHeight) / 2
-
-      return <g key={item.id} aria-label={roadSign?.code || item.text}>
-        {roadSign ? (() => {
-          // Match the lettering inside the route shield to the adjacent road-name glyphs.
-          // The ordinary-road code occupies 57 of its 102.59 viewBox units.
-          const codeHeightShare = roadSign.template === 'ordinary-road'
-            ? 57 / 102.59
-            : roadSign.template === 'urban-expressway-road-name' ? 150 / 360 : 450 / 1000
-          const availableSignHeight = height - (item.distance ? distanceHeight : 0) - 2
-          const signHeight = Math.min(availableSignHeight, labelHeight / codeHeightShare)
-          const renderedWidth = Math.min(width, roadSignWidth(roadSign, signHeight, fontChinese))
-          const isUrbanExpressway = roadSign.template === 'urban-expressway-road-name'
-          return <RouteSignNode
-            code={isUrbanExpressway ? roadSign.urbanRoadName : roadSign.code}
-            kind={isUrbanExpressway ? 'urban-expressway' : roadSign.kind}
-            provinceLabel={roadSign.provinceLabel}
-            threeDigitDescend={roadSign.threeDigitDescend}
-            fontChinese={fontChinese}
-            fontLatin={fontLatin}
-            x={x + (width - renderedWidth) / 2}
-            y={labelY + (labelHeight - signHeight) / 2}
-            width={renderedWidth}
-            height={signHeight}
-          />
-        })() : <>
-          {item.highlighted && <rect
-            x={x + 2} y={labelY - 2} width={width - 4} height={labelHeight + 4}
-            fill={HIGHLIGHT} stroke={WHITE} strokeWidth="2"
-          />}
-          <HorizontalText
-            text={item.text} x={x + 8} y={labelY} width={width - 16}
-            height={labelHeight} font={fontChinese}
-          />
-        </>}
-        {item.distance && <HorizontalText
-          text={item.distance} x={x} y={y + height - distanceHeight}
-          width={width} height={distanceHeight} font={fontChinese}
-        />}
-      </g>
-    })}
+  const {
+    item, route, text, upright, labelWidth, labelHeight, pad, distance,
+  } = label
+  const left = x - labelWidth / 2
+  return <g>
+    {pad > 0 && <rect
+      x={(left - pad) * U} y={(y + 0.025) * U}
+      width={(labelWidth + 2 * pad) * U} height={(labelHeight + 2 * pad - 0.05) * U}
+      fill={resolve('green')} stroke={ink} strokeWidth={0.05 * U}
+    />}
+    {route ? <Shield sign={route} roadSignList={roadSignList} x={left * U} y={y * U}
+      width={labelWidth * U} height={labelHeight * U}
+      fontChinese={fonts.han} fontLatin={fonts.latin} />
+      : (upright ? Array.from(text) : [text]).map((line, index) => <CellText
+        key={`${item.id}-${index}`} text={line} x={left * U}
+        y={(y + pad + index * (1 + CELL_GAP)) * U} cell={U} font={fonts.han}
+      />)}
+    {distance.text && <DistanceLabel label={distance} x={x}
+      y={y + labelHeight + 2 * pad + ROW_GAP} fonts={fonts} />}
   </g>
+}
+
+function Junction({
+  name, half, fonts,
+}: { name: string; half: number; fonts: GbFonts }) {
+  const {
+    text, plate,
+  } = useSignColors()
+  if (!name) {
+    // E.167 c)：原图为齐杆尖头，内凹转角半径未标，按图推定为 0.2h。
+    return <path transform={`scale(${U})`} fill={text}
+      d="M0 -1.2L.2 -1V-.4Q.2 -.2 .4 -.2H1.3L1.5 0L1.3 .2H.4Q.2 .2 .2 .4V.8H-.2
+        V.4Q-.2 .2 -.4 .2H-1.3L-1.5 0L-1.3 -.2H-.4Q-.2 -.2 -.2 -.4V-1Z" />
+  }
+
+  const hexagon = (height: number): [number, number][] => [
+    [-half, -height], [half, -height], [half + height, 0],
+    [half, height], [-half, height], [-half - height, 0],
+  ]
+  return <>
+    <Rect x={-0.18} y={0} width={0.36} height={1.3} />
+    {[[-90, half + 2.25], [0, 2.7], [90, half + 2.25]].map(([angle, reach]) => <g
+      key={angle} transform={`rotate(${angle})`}
+    >
+      <Poly points={[
+        [-0.18, 0], [-0.18, 0.68 - reach], [-0.6, 1.1 - reach], [-0.6, 0.6 - reach],
+        [0, -reach], [0.6, 0.6 - reach], [0.6, 1.1 - reach], [0.18, 0.68 - reach], [0.18, 0],
+      ]} />
+    </g>)}
+    <Poly points={hexagon(HEX_HALF_HEIGHT)} />
+    <Poly points={hexagon(HEX_HALF_HEIGHT - 0.2)} fill={plate} />
+    <CellText text={name} x={-cellTextWidth(name, CENTER_CELL) * U / 2}
+      y={-CENTER_CELL * U / 2} cell={CENTER_CELL * U} font={fonts.han} />
+  </>
 }
 
 export function CrossroadsGuidanceSign({
   sign, roadSignList,
 }: { sign: Sign; roadSignList: Sign[] }) {
+  const fonts = useGbFonts()
   const {
-    text: WHITE,
-  } = useSignColors()
-  const fontChinese = useFont('a')
-  const fontLatin = useFont('b')
-  const config = sign.crossroadsConfig
+    centerRoad, cardinalDirection, directions, leftSideRoads, rightSideRoads,
+    leftSideDistance, rightSideDistance,
+  } = sign.crossroadsConfig
+  const name = centerRoad.trim()
+  const hexHalf = cellTextWidth(name, CENTER_CELL) / 2 + 0.2
+  const sideReach = name ? hexHalf + HEX_HALF_HEIGHT + SIDE_REACH : SIDE_REACH
+  const upReach = name ? 2.7 : UP_REACH
+  const stub = name ? 1.3 : STUB
+  const top = measureItems(directions.straight, roadSignList, fonts)
+  const topHeight = top.length ? top[top.length - 1].offset + top[top.length - 1].height : 0
+  const topWidth = Math.max(0, ...top.map(label => label.width))
+  const sides = (['left', 'right'] as const).map((side, index) => {
+    const labels = measureItems(directions[side], roadSignList, fonts)
+    const roads = measureItems(index ? rightSideRoads : leftSideRoads, roadSignList, fonts, true)
+    const distance = readDistance(index ? rightSideDistance : leftSideDistance, fonts)
+    const lastRoad = roads[roads.length - 1]
+    const roadWidth = lastRoad ? lastRoad.offset + lastRoad.width : 0
+    const roadHeight = Math.max(0, ...roads.map(road => road.height))
+    const width = Math.max(0, ...labels.map(label => label.width))
+    const last = labels[labels.length - 1]
+    return {
+      labels, roads, distance, roadWidth, roadHeight, width,
+      height: last ? last.offset + last.height : 0,
+      laneWidth: Math.max(roadWidth, distance.width),
+    }
+  })
 
-  return <svg
-    xmlns="http://www.w3.org/2000/svg"
-    viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
-    role="img"
-    aria-label={`${config.centerRoad || '未命名'}十字路口图形式指路标志`}
-  >
-    <SignFrame width={WIDTH} height={HEIGHT} unit={UNIT} />
-    <CardinalBadge text={config.cardinalDirection} font={fontChinese} unit={UNIT} />
+  // E.167 c)：左右字格中线高 3.7h（印刷的“21h”按总高反推为 2.1h）。
+  // 紧凑编号牌按既有 2h 高度排入 5h 总高，推定上边留 0.3h、到箭头留 0.2h。
+  const compactShield = !name && top.length === 1 && Boolean(top[0].route)
+  const topGap = compactShield ? 0.2 : name ? 0.5 : 0.4
+  const topMargin = compactShield ? 0.3 : TOP_MARGIN
+  const axis = Math.max(
+    name ? 0 : 3.7,
+    topMargin + topHeight + (topHeight ? topGap : 0) + upReach,
+    ...sides.map((side, index) => Math.max(side.height, side.roadHeight) / 2
+      + (!index && cardinalDirection ? BADGE_LIMIT : TOP_MARGIN)),
+  )
+  const height = axis + Math.max(stub + (name ? 0.8 : 0.5),
+    ...sides.map(side => Math.max(side.height / 2, side.roadHeight / 2
+      + (side.distance.text ? ROW_GAP + DISTANCE_CELL : 0)) + SIDE_MARGIN))
+  const [cx, rightWidth] = sides.map((side, index) => Math.max(
+    topWidth / 2 + (!index && cardinalDirection ? BADGE_LIMIT : TOP_MARGIN),
+    sideReach + SIDE_GAP + side.width + (side.laneWidth ? 0.4 + side.laneWidth : 0) + SIDE_MARGIN,
+  ))
+  const width = cx + rightWidth
 
-    <DirectionItems
-      items={config.directions.straight}
-      area={{
-        x: 180, y: 30, width: 640, height: 120, layout: 'row',
-      }}
-      roadSignList={roadSignList} fontChinese={fontChinese} fontLatin={fontLatin}
-    />
-
-    <path d="M234 232 H365 Q425 232 425 177 V159 M234 379 H365 Q425 379 425 434 V460 M766 232 H635 Q575 232 575 177 V159 M766 379 H635 Q575 379 575 434 V460"
-      fill="none" stroke={WHITE} strokeWidth="9" strokeLinejoin="round" strokeLinecap="square" />
-
-    <DirectionItems
-      items={config.directions.left.slice(0, 1).map(item => ({
-        ...item, distance: '',
-      }))}
-      area={{
-        x: 238, y: 250, width: 180, height: 112, layout: 'column',
-      }}
-      roadSignList={roadSignList} fontChinese={fontChinese} fontLatin={fontLatin}
-    />
-    <DirectionItems
-      items={config.directions.right.slice(0, 1).map(item => ({
-        ...item, distance: '',
-      }))}
-      area={{
-        x: 582, y: 250, width: 180, height: 112, layout: 'column',
-      }}
-      roadSignList={roadSignList} fontChinese={fontChinese} fontLatin={fontLatin}
-    />
-    <VerticalText
-      text={config.centerRoad} x={475} y={160} maxHeight={300} font={fontChinese} size={48}
-    />
-    <SideRoads roads={config.leftSideRoads} x={45} roadSignList={roadSignList}
-      fontChinese={fontChinese} fontLatin={fontLatin} />
-    <HorizontalText
-      text={config.leftSideDistance} x={48} y={476} width={195} height={43} font={fontChinese}
-    />
-    <SideRoads roads={config.rightSideRoads} x={795} roadSignList={roadSignList}
-      fontChinese={fontChinese} fontLatin={fontLatin} />
-    <HorizontalText
-      text={config.rightSideDistance} x={782} y={476} width={185} height={43} font={fontChinese}
-    />
-  </svg>
+  // E.167 c) 无边缘道路和距离。旧字段推定放在两侧独立区内，路名竖排，牌保持直立。
+  return <GbSvg width={width} height={height} label={`${name || '未命名'}十字路口图形式指路标志`}>
+    <Board width={width} height={height} />
+    <CardinalBadge text={cardinalDirection} font={fonts.han} unit={U} />
+    <g transform={`translate(${cx * U} ${axis * U})`}>
+      <Junction name={name} half={hexHalf} fonts={fonts} />
+    </g>
+    {top.map(label => <ItemLabel key={label.item.id} label={label} x={cx}
+      y={axis - upReach - topGap - topHeight + label.offset}
+      roadSignList={roadSignList} fonts={fonts} />)}
+    {sides.map((side, index) => {
+      const direction = index ? 1 : -1
+      const start = cx + direction * (sideReach + SIDE_GAP)
+      const laneLeft = start + direction * (side.width + 0.4 + side.laneWidth / 2)
+        - side.laneWidth / 2
+      return <g key={direction}>
+        {side.labels.map(label => <ItemLabel key={label.item.id} label={label}
+          x={start + direction * label.width / 2} y={axis - side.height / 2 + label.offset}
+          roadSignList={roadSignList} fonts={fonts} />)}
+        {side.roads.map(road => <ItemLabel key={road.item.id} label={road}
+          x={laneLeft + (side.laneWidth - side.roadWidth) / 2 + road.offset + road.width / 2}
+          y={axis - road.height / 2} roadSignList={roadSignList} fonts={fonts} />)}
+        {side.distance.text && <DistanceLabel label={side.distance}
+          x={laneLeft + side.laneWidth / 2} y={axis + side.roadHeight / 2 + ROW_GAP}
+          fonts={fonts} />}
+      </g>
+    })}
+  </GbSvg>
 }

@@ -66,7 +66,7 @@ export function Inspector({
           {spec.gb.clause && <span>· {spec.gb.clause}</span>}
           {spec.gb.figure && <span>· {spec.gb.figure.replace(/^图/, '图 ')}</span>}
           {spec.gb.drawing && <span>· 制作图例 {spec.gb.drawing}</span>}
-        </> : <span>参照 {entry?.gb}</span>}
+        </> : <span>{entry?.approximate ? `参照 ${entry.gb}` : entry?.gb}</span>}
       </p>}
     </header>
     <div className="min-h-0 flex-1 overflow-y-auto px-4 py-4">

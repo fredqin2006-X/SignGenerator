@@ -50,6 +50,8 @@ export interface CatalogEntry {
   category: SpecCategory
   /** 对应的国标编号，如“路52”；没有直接对应的写最接近的条目。 */
   gb?: string
+  /** 国标没有直接对应的图例，gb 是按其规则绘制的最接近条目。 */
+  approximate?: boolean
   /** 搜索用的别名。 */
   keywords: readonly string[]
 }
@@ -89,12 +91,13 @@ const LEGACY_ENTRIES: readonly CatalogEntry[] = [
     keywords: ['地点距离', '路38', '公里'],
   },
   {
-    template: 'direction-guidance', label: '枢纽互通出口方向', category: 'interchange', gb: '路47',
-    keywords: ['分向', '枢纽', '出口方向'],
+    // 国标没有完全对应的图例，按路35（带编号、方向信息的地点、方向）的规则绘制。
+    template: 'direction-guidance', label: '分向指路标志', category: 'interchange', gb: '路35', approximate: true,
+    keywords: ['分向', '方位', '编号牌'],
   },
   {
-    template: 'dual-direction-exit-preview', label: '枢纽互通出口预告', category: 'interchange', gb: '路46',
-    keywords: ['双向', '枢纽', '出口预告'],
+    template: 'dual-direction-exit-preview', label: '枢纽出口方向（两个方向）', category: 'interchange', gb: '路47',
+    keywords: ['双向', '枢纽', '出口方向', '两个方向'],
   },
   {
     template: 'road-fork-preview', label: '道路分岔预告', category: 'interchange', gb: '路49',
@@ -109,16 +112,17 @@ const LEGACY_ENTRIES: readonly CatalogEntry[] = [
     keywords: ['两车道', '2车道', '匝道'],
   },
   {
-    template: 'standard-exit-sign', label: '一般互通出口预告（有编号）', category: 'entrance-exit', gb: '路42',
-    keywords: ['出口预告', '出口编号', '互通'],
+    template: 'standard-exit-sign', label: '出口方向（出口后道路有编号）', category: 'entrance-exit', gb: '路43',
+    keywords: ['出口方向', '出口编号', '互通', '路47', '枢纽'],
   },
   {
-    template: 'ordinary-road-exit', label: '一般互通出口方向', category: 'entrance-exit', gb: '路43',
-    keywords: ['出口方向', '普通道路出口'],
+    // 国标没有完全对应的图例，按路45（出口后道路无编号的出口方向）的规则绘制，底色可选。
+    template: 'ordinary-road-exit', label: '普通道路出口方向', category: 'entrance-exit', gb: '路45', approximate: true,
+    keywords: ['出口方向', '普通道路出口', '路名'],
   },
   {
     template: 'urban-expressway-exit-preview', label: '无编号快速路出口预告', category: 'entrance-exit', gb: '路44',
-    keywords: ['城市快速路', '出口预告', '无编号'],
+    keywords: ['城市快速路', '出口预告', '无编号', '路45'],
   },
   {
     template: 'entrance-preview-two-directions', label: '入口预告（进入后 2 个方向）', category: 'entrance-exit', gb: '路29',

@@ -1,94 +1,39 @@
-import directionGuidanceTemplate from '@/generators/template/分向指路标志.svg'
 import type {
   Sign,
 } from '@/lib/types'
 
 import {
-  useFont,
-} from '../../fonts/FontContext'
+  Board, GbSvg, useGbFonts,
+} from '../../gb/kit'
 import {
-  cleanDirection, cleanExitRoute, routeSignWidth,
+  cleanDirection,
 } from '../generator'
 import {
-  RawSvg,
-} from '../raw-svg'
-import {
-  RouteSignNode,
-} from '../sign/route-sign'
-import {
-  useSignColors,
-} from '../sign-colors'
-import {
-  escapeXml, OutlinedText,
-} from '../svg-text'
-
-const TEMPLATE_WIDTH = 200.07
-const TEMPLATE_HEIGHT = 299.75
-const ROUTE_SIGN_HEIGHT = 100
-const ROUTE_SIGN_Y = 100
+  DiagonalArrow, DirectionBox, LegacyShield, SHIELD_HEIGHT, measureRoute,
+} from './_gb-shared'
 
 export function DirectionGuidanceSign({
   sign,
 }: { sign: Sign }) {
-  const {
-    plate: GREEN,
-  } = useSignColors()
-  const fontChinese = useFont('a')
-  const fontLatin = useFont('b')
-  const leftDirection = cleanDirection(sign.leftDirection, '东')
-  const rightDirection = cleanDirection(sign.rightDirection, '西')
-  const route = cleanExitRoute(sign.leftRoute, 'G78', sign.leftRouteKind)
-  const leftRouteWidth = routeSignWidth(route, ROUTE_SIGN_HEIGHT, sign.leftRouteKind)
-  const leftRouteX = (TEMPLATE_WIDTH - leftRouteWidth) / 2
-  const label = escapeXml(`${leftDirection} ${route} ${rightDirection}`)
+  const fonts = useGbFonts()
+  const left = cleanDirection(sign.leftDirection, '东')
+  const right = cleanDirection(sign.rightDirection, '西')
+  const route = measureRoute(sign, 'left', 'G78')
+  // 无直接图例：保留旧版三行布局，借用 E.200 方位框和 E.213 斜箭头。
+  // 参照表 6 推定框内边距 0.4h；按 E.200 取箭头与方位框间隔 0.5h。
+  const width = Math.max(2.5, route.width) + 1.2
+  const middle = width / 2
+  const top = 0.6
+  const shieldY = top + 1 + 0.4
+  const bottomY = shieldY + SHIELD_HEIGHT + 0.4
+  const height = bottomY + 1 + 0.6
 
-  return (
-    <RawSvg
-      template={directionGuidanceTemplate}
-      label={`${label} 分向指路标志`}
-      width={TEMPLATE_WIDTH}
-      height={TEMPLATE_HEIGHT}
-    >
-      <g data-generated="direction-guidance">
-        <OutlinedText
-          font={fontChinese}
-          text={leftDirection}
-          startX={106}
-          startY={29.8}
-          width={58}
-          height={48}
-          fill={GREEN}
-          options={{
-            maxGap: 8,
-            minGap: 8,
-          }}
-        />
-        <RouteSignNode
-          code={route}
-          kind={sign.leftRouteKind}
-          provinceLabel={sign.leftRouteProvinceLabel}
-          threeDigitDescend={sign.leftRouteThreeDigitDescend}
-          fontChinese={fontChinese}
-          fontLatin={fontLatin}
-          x={leftRouteX}
-          y={ROUTE_SIGN_Y}
-          width={leftRouteWidth}
-          height={ROUTE_SIGN_HEIGHT}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text={rightDirection}
-          startX={38}
-          startY={225}
-          width={53}
-          height={43}
-          fill={GREEN}
-          options={{
-            maxGap: 8,
-            minGap: 8,
-          }}
-        />
-      </g>
-    </RawSvg>
-  )
+  return <GbSvg width={width} height={height} label={`${left} ${route.code} ${right} 分向指路标志`}>
+    <Board width={width} height={height} />
+    <DiagonalArrow x={middle - 0.75} y={top} left />
+    <DirectionBox text={left} x={middle + 0.25} y={top} fonts={fonts} />
+    <LegacyShield route={route} x={middle - route.width / 2} y={shieldY} fonts={fonts} />
+    <DirectionBox text={right} x={middle - 1.25} y={bottomY} fonts={fonts} />
+    <DiagonalArrow x={middle + 0.75} y={bottomY} />
+  </GbSvg>
 }

@@ -1,11 +1,9 @@
-import numberedExitTemplate from '@/generators/template/数字出口.svg'
-
+import {
+  Han, Latin, Rect, U, latinWidth,
+} from '../../gb/kit'
 import {
   useSignColors,
 } from '../sign-colors'
-import {
-  OutlinedText, textLayout,
-} from '../svg-text'
 
 import type {
   Font,
@@ -16,19 +14,6 @@ export const NUMBERED_EXIT_HEIGHT = 91.34
 export const NUMBERED_EXIT_RIGHT_MARGIN = 0
 export const NUMBERED_EXIT_TOP_SPACE = 104.34
 export const NUMBERED_EXIT_Y = -98.34
-
-const VIEW_BOX = '0 0 221.64 91.34'
-const NUMBER_MAX_HEIGHT = 38
-const NUMBER_MIN_HEIGHT = 22
-const NUMBER_BOX_X = 96
-const NUMBER_BOX_WIDTH = 108
-const NUMBER_REFERENCE = '0123456789'
-const SUFFIX_REFERENCE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ-'
-
-const baseMarkup = numberedExitTemplate
-  .replace(/<!--rotationCenter:[\s\S]*?-->/, '')
-  .replace(/^[\s\S]*?<svg[^>]*>/, '')
-  .replace(/<\/svg>[\s\S]*$/, '')
 
 interface NumberedExitSignNodeProps {
   exitNumber: string
@@ -42,172 +27,71 @@ interface NumberedExitSignNodeProps {
   exitLabel?: 'exit' | 'left-exit'
 }
 
-const cleanExitNumber = (value: string) =>
-
-  String(value || '')
-    .replace(/\D/g, '')
-    .slice(0, 4) || '360'
-
-function fittedNumberParts(font: Font, number: string, suffix: string) {
-  for (let height = NUMBER_MAX_HEIGHT; height >= NUMBER_MIN_HEIGHT; height -= 1) {
-    const numberGap = 2
-    const numberWidth = textLayout(font, number, height, {
-      scaleMode: 'reference',
-      referenceText: NUMBER_REFERENCE,
-    }).usedWidth
-      + numberGap * Math.max(0, number.length - 1)
-    const suffixHeight = suffix ? Math.max(13, Math.round(height * 0.54)) : 0
-    const suffixGap = 1
-    const suffixWidth = suffix
-      ? textLayout(font, suffix, suffixHeight, {
-        scaleMode: 'reference',
-        referenceText: SUFFIX_REFERENCE,
-      }).usedWidth
-        + suffixGap * Math.max(0, suffix.length - 1)
-      : 0
-    const contentGap = suffix ? 3 : 0
-    if (numberWidth + contentGap + suffixWidth <= NUMBER_BOX_WIDTH) {
-      return {
-        contentGap,
-        height,
-        numberGap,
-        numberWidth,
-        suffixGap,
-        suffixHeight,
-        suffixWidth,
-      }
-    }
-  }
-  const height = NUMBER_MIN_HEIGHT
-  const suffixHeight = suffix ? 13 : 0
-  return {
-    contentGap: suffix ? 2 : 0,
-    height,
-    numberGap: 1,
-    numberWidth: textLayout(font, number, height, {
-      scaleMode: 'reference',
-      referenceText: NUMBER_REFERENCE,
-    }).usedWidth
-      + Math.max(0, number.length - 1),
-    suffixGap: 0,
-    suffixHeight,
-    suffixWidth: suffix ? textLayout(font, suffix, suffixHeight, {
-      scaleMode: 'reference',
-      referenceText: SUFFIX_REFERENCE,
-    }).usedWidth : 0,
-  }
-}
-
 export function NumberedExitSignNode({
-  exitNumber,
-  exitSuffix = '',
-  fontChinese,
-  fontLatin,
-  x,
-  y,
-  width = NUMBERED_EXIT_WIDTH,
-  color,
-  exitLabel = 'exit',
+  exitNumber, exitSuffix = '', fontChinese, fontLatin, x, y, width = NUMBERED_EXIT_WIDTH,
+  color, exitLabel = 'exit',
 }: NumberedExitSignNodeProps) {
   const {
-    text: WHITE, resolve, applyTemplate,
+    resolve,
   } = useSignColors()
-  const green = resolve('green')
-  const boardColor = color ?? green
-  const suffix = String(exitSuffix || '')
-    .toUpperCase()
-    .replace(/[^A-Z-]/g, '')
-    .replace(/-{2,}/g, '-')
-    .replace(/^-/, '')
-    .slice(0, 3)
-  const number = cleanExitNumber(exitNumber)
-  const numberParts = fittedNumberParts(fontLatin, number, suffix)
-  const contentWidth = numberParts.numberWidth
-    + numberParts.contentGap
-    + numberParts.suffixWidth
-  const numberX = NUMBER_BOX_X + (NUMBER_BOX_WIDTH - contentWidth) / 2
-  const numberY = 28 + (NUMBER_MAX_HEIGHT - numberParts.height) / 2
-  const renderedHeight = width * NUMBERED_EXIT_HEIGHT / NUMBERED_EXIT_WIDTH
-  const markup = applyTemplate(baseMarkup)
-  const coloredMarkup = boardColor === green
-    ? markup
-    : markup.replace(new RegExp(green, 'gi'), boardColor)
+  const plate = color ?? resolve('green')
+  const white = resolve('white')
+  const leftExit = exitLabel === 'left-exit'
+  const number = String(exitNumber || '').replace(/\D/g, '').slice(0, 4) || '360'
+  const suffix = exitSuffix.toUpperCase().replace(/[^A-Z-]/g, '')
+    .replace(/-{2,}/g, '-').replace(/^-/, '').slice(0, 3)
 
-  return (
-    <svg x={x} y={y} width={width} height={renderedHeight} viewBox={VIEW_BOX} aria-hidden="true">
-      <g dangerouslySetInnerHTML={{
-        __html: coloredMarkup,
-      }} />
-      {exitLabel === 'left-exit' ? <>
-        <OutlinedText
-          font={fontChinese}
-          text="左"
-          startX={31}
-          startY={8}
-          width={38}
-          height={25}
-          fill={WHITE}
-        />
-        <OutlinedText
-          font={fontChinese}
-          text="出口"
-          startX={14}
-          startY={43}
-          width={72}
-          height={27}
-          fill={WHITE}
-          options={{
-            maxGap: 10,
-            minGap: 10,
-          }}
-        />
-      </> : <OutlinedText
-        font={fontChinese}
-        text="出口"
-        startX={15}
-        startY={30}
-        width={70}
-        height={30}
-        fill={WHITE}
-        options={{
-          maxGap: 12,
-          minGap: 12,
-        }}
-      />}
-      <OutlinedText
-        font={fontLatin}
-        text={number}
-        startX={numberX}
-        startY={numberY}
-        width={numberParts.numberWidth}
-        height={numberParts.height}
-        fill={boardColor}
-        options={{
-          align: 'start',
-          maxGap: numberParts.numberGap,
-          minGap: numberParts.numberGap,
-          scaleMode: 'reference',
-          referenceText: NUMBER_REFERENCE,
-        }}
-      />
-      {suffix && <OutlinedText
-        font={fontLatin}
-        text={suffix}
-        startX={numberX + numberParts.numberWidth + numberParts.contentGap}
-        startY={numberY + numberParts.height - numberParts.suffixHeight - 2}
-        width={numberParts.suffixWidth}
-        height={numberParts.suffixHeight}
-        fill={boardColor}
-        options={{
-          align: 'start',
-          maxGap: numberParts.suffixGap,
-          minGap: numberParts.suffixGap,
-          scaleMode: 'reference',
-          referenceText: SUFFIX_REFERENCE,
-        }}
-      />}
-    </svg>
-  )
+  // E.207：以 30 cm 为本牌字高；总宽取 235/300 cm，椭圆高 80 cm。
+  const cm = 1 / 30
+  const boardWidth = (suffix ? 300 : 235) * cm
+  const height = 100 * cm
+  const ovalWidth = (suffix ? 195 : 130) * cm
+  const center = 93 * cm + ovalWidth / 2
+  const digits = latinWidth(fontLatin, number, 50 * cm)
+  const suffixWidth = latinWidth(fontLatin, suffix, 30 * cm, {
+    reference: 'AB',
+  })
+  const gap = suffix ? 0.1 : 0
+  const contentWidth = digits + gap + suffixWidth
+  const fit = Math.min(1, (ovalWidth - 30 * cm) / contentWidth)
+  const start = center - contentWidth * fit / 2
+  const bottom = height / 2 + 25 * cm * fit
+
+  // 保留旧调用方预留的视框，按 E.207 等比绘制并贴齐出口侧。
+  return <svg
+    x={x} y={y} width={width} height={width * NUMBERED_EXIT_HEIGHT / NUMBERED_EXIT_WIDTH}
+    preserveAspectRatio={leftExit ? 'xMinYMin meet' : 'xMaxYMin meet'}
+    viewBox={`0 0 ${boardWidth * U} ${height * U}`} aria-hidden="true"
+  >
+    <Rect x={0} y={0} width={boardWidth} height={height} radius={0.4} fill={plate} />
+    <Rect
+      x={0.1} y={0.1} width={boardWidth - 0.2} height={height - 0.2}
+      radius={0.3} fill={white}
+    />
+    <Rect
+      x={0.2} y={0.2} width={boardWidth - 0.4} height={height - 0.4}
+      radius={0.2} fill={plate}
+    />
+    <ellipse
+      cx={center * U} cy={height * U / 2}
+      rx={ovalWidth * U / 2} ry={40 * cm * U} fill={white}
+    />
+    {leftExit && <Han
+      text="左" x={49 * cm} y={15 * cm} anchor="middle" font={fontChinese} fill={white}
+    />}
+    <Han
+      text="出口" x={49 * cm} y={(leftExit ? 55 : 35) * cm} gap={8 * cm} anchor="middle"
+      font={fontChinese} fill={white}
+    />
+    <Latin
+      text={number} x={start} y={bottom - 50 * cm * fit} size={50 * cm * fit}
+      font={fontLatin} fill={plate}
+    />
+    {suffix && <Latin
+      text={suffix} x={start + (digits + gap) * fit} y={bottom - 30 * cm * fit}
+      size={30 * cm * fit} reference="AB" font={fontLatin} fill={plate}
+    />}
+  </svg>
 }
 
 export const expandCanvasForNumberedExit = (svg: string, width: number, height: number) =>

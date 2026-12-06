@@ -1,150 +1,54 @@
-import ordinaryRoadExitTemplate from '@/generators/template/普通道路出口.svg'
 import type {
   Sign,
 } from '@/lib/types'
 
 import {
-  useFont,
-} from '../../fonts/FontContext'
+  Board, GbSvg, U, hanWidth, useGbFonts,
+} from '../../gb/kit'
 import {
-  cleanExitText,
+  cleanEntranceArrowDirection, cleanExitText, routeSignWidth,
 } from '../generator'
 import {
-  RawSvg,
-} from '../raw-svg'
-import {
-  RouteSignNode,
-} from '../sign/route-sign'
-import {
-  escapeXml,
-  OutlinedText,
-  textLayout,
-} from '../svg-text'
+  RoadNameBand, SIDE_INSET,
+} from './_gb-shared'
 import {
   ExitDirectionArrow,
 } from './right-exit-arrow'
 import {
-  useSignColors,
-} from '../sign-colors'
-
-const WIDTH = 520
-const HEIGHT = 640
-const BOARD_X = 55
-const BOARD_Y = 125
-const BOARD_WIDTH = 410
-const CONTENT_WIDTH = BOARD_WIDTH - 84
-const CONTENT_X = BOARD_X + 42
-const DESTINATION_TOP = BOARD_Y + 130
-const DESTINATION_HEIGHT = 140
-const DESTINATION_LINE_GAP = 10
-const DESTINATION_MAX_TEXT_HEIGHT = 76
-
-function destinationLines(text: string) {
-  const characters = Array.from(text)
-  if (characters.length <= 4) {return [text]}
-  const splitAt = Math.ceil(characters.length / 2)
-  return [
-    characters.slice(0, splitAt).join(''),
-    characters.slice(splitAt).join(''),
-  ]
-}
-
-function fitDestinationHeight(font: ReturnType<typeof useFont>, text: string) {
-  const lines = destinationLines(text)
-  for (let height = DESTINATION_MAX_TEXT_HEIGHT; height >= 30; height -= 1) {
-    const textFits = lines.every((line) => {
-      const layout = textLayout(font, line, height, {
-        scaleMode: 'reference',
-        referenceText: '宝杨路',
-      })
-      return layout.usedWidth + 8 * Math.max(0, layout.glyphs.length - 1) <= CONTENT_WIDTH
-    })
-    const blockHeight = lines.length * height
-      + Math.max(0, lines.length - 1) * DESTINATION_LINE_GAP
-    if (textFits && blockHeight <= DESTINATION_HEIGHT) {return height}
-  }
-  return 30
-}
-
-function DestinationLabel({
-  font,
-  text,
-}: { font: ReturnType<typeof useFont>; text: string }) {
-  const {
-    text: WHITE,
-  } = useSignColors()
-  const lines = destinationLines(text)
-  const height = fitDestinationHeight(font, text)
-  const blockHeight = lines.length * height
-    + Math.max(0, lines.length - 1) * DESTINATION_LINE_GAP
-  const startY = DESTINATION_TOP + (DESTINATION_HEIGHT - blockHeight) / 2
-  return <>
-    {lines.map((line, index) => <OutlinedText
-      key={`${line}-${index}`}
-      font={font}
-      text={line}
-      startX={CONTENT_X}
-      startY={startY + index * (height + DESTINATION_LINE_GAP)}
-      width={CONTENT_WIDTH}
-      height={height}
-      fill={WHITE}
-      options={{
-        maxGap: 20,
-        minGap: 8,
-        scaleMode: 'reference',
-        referenceText: '宝杨路',
-      }}
-    />)}
-  </>
-}
+  RouteSignNode,
+} from '../sign/route-sign'
 
 export function OrdinaryRoadExitSign({
   sign,
 }: { sign: Sign }) {
-  const {
-    resolve, applyTemplate,
-  } = useSignColors()
-  const fontChinese = useFont('a')
-  const fontLatin = useFont('b')
+  const fonts = useGbFonts()
   const textMode = sign.ordinaryExitContentMode === 'text'
-  // 模板的牌身是绿色，按设置换成蓝或绿（都取自色板）。
-  const background = resolve(sign.ordinaryExitBackground)
-  const destination = cleanExitText(sign.exitName, '宝杨路', 12)
-  const contentLabel = textMode ? destination : sign.code
-  const label = escapeXml(`${contentLabel} 普通道路出口`)
-  const template = applyTemplate(ordinaryRoadExitTemplate)
-    .replace(new RegExp(resolve('green'), 'gi'), background)
+  const urban = sign.kind === 'urban-expressway' || sign.kind === 'urban-road'
+  const code = urban ? sign.urbanRoadName : sign.code
+  const name = cleanExitText(sign.exitName, '宝杨路', 12)
+  const direction = cleanEntranceArrowDirection(sign.entranceArrowDirection)
+  // 无对应制作图例。沿用 E.211 的 6.2h × 5.6h 主牌、顶部信息区和 1h 箭头框。
+  // 编号模式保留独立编号牌，按 E.209 推定 1.5h 高；旧模板没有第二行地名。
+  const shieldHeight = 1.5
+  const shieldWidth = routeSignWidth(code, shieldHeight, sign.kind)
+  const width = Math.max(6.2, 2 * SIDE_INSET + (textMode ? hanWidth(name, 1, 0.2) : shieldWidth))
+  const height = 5.6
 
-  return (
-    <RawSvg
-      template={template}
-      label={label}
-      width={WIDTH}
-      height={HEIGHT}
-    >
-      <g data-generated="ordinary-road-exit">
-        {textMode ? <DestinationLabel
-          font={fontChinese}
-          text={destination}
-        /> : <RouteSignNode
-          code={sign.kind === 'urban-expressway' || sign.kind === 'urban-road' ? sign.urbanRoadName : sign.code}
-          kind={sign.kind}
-          provinceLabel={sign.provinceLabel}
+  return <GbSvg width={width} height={height} label={`${textMode ? name : code} 普通道路出口`}>
+    <g data-generated="ordinary-road-exit">
+      <Board width={width} height={height} />
+      {textMode ? <RoadNameBand name={name} width={width} gap={0.2} fonts={fonts} />
+        : <RouteSignNode
+          code={code} kind={sign.kind} provinceLabel={sign.provinceLabel}
           threeDigitDescend={sign.threeDigitDescend}
-          fontChinese={fontChinese}
-          fontLatin={fontLatin}
-          x={(WIDTH - 236) / 2}
-          y={BOARD_Y + 130}
-          width={236}
-          height={114}
+          x={(width - shieldWidth) * U / 2} y={0.6 * U}
+          width={shieldWidth * U} height={shieldHeight * U}
+          fontChinese={fonts.han} fontLatin={fonts.latin}
         />}
-        <ExitDirectionArrow
-          direction={sign.entranceArrowDirection}
-          x={WIDTH / 2}
-          y={BOARD_Y + 355}
-          scale={1.45}
-        />
-      </g>
-    </RawSvg>
-  )
+      <ExitDirectionArrow
+        direction={direction} x={width * U / 2} y={(height - SIDE_INSET - 0.5) * U}
+        scale={direction === 'front' ? 2 / 1.28 : 2}
+      />
+    </g>
+  </GbSvg>
 }

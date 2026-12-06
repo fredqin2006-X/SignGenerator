@@ -1,25 +1,9 @@
-import {
-  publicUrl,
-} from '../lib/public-url'
-
 import type {
   Font, Glyph,
 } from '@pdf-lib/fontkit'
 
-const FONT_URLS = {
-  han: publicUrl('/fonts/SourceHanSansSC-Bold.otf'),
-  a: publicUrl('/fonts/jtbz_A.ttf'),
-  b: publicUrl('/fonts/jtbz_B.ttf'),
-  c: publicUrl('/fonts/jtbz_C.ttf'),
-} as const
-
-export type FontKey = keyof typeof FONT_URLS
-
-const fontCache = new Map<FontKey, Promise<Font>>()
-interface FontkitModule {
-  create(buffer: Uint8Array): Font
-}
-let fontkitPromise: Promise<{ default: FontkitModule }> | undefined
+/** han：思源黑体（备用，目前没有标志使用，不在启动时加载）；a/b/c：交通标志专用字体 A/B/C 型。 */
+export type FontKey = 'han' | 'a' | 'b' | 'c'
 
 const XML_ESCAPES: Record<string, string> = {
   '<': '&lt;',
@@ -31,21 +15,6 @@ const XML_ESCAPES: Record<string, string> = {
 
 export const escapeXml = (value: string) =>
   String(value).replace(/[<>&"']/g, char => XML_ESCAPES[char])
-
-export function loadFont(kind: FontKey) {
-  const cached = fontCache.get(kind)
-  if (cached) { return cached }
-  if (!fontkitPromise) { fontkitPromise = import('@pdf-lib/fontkit') }
-  const fontPromise = Promise.all([
-    fetch(FONT_URLS[kind]).then((response) => {
-      if (!response.ok) { throw new Error(`无法加载 ${kind.toUpperCase()} 型交通标志字体`) }
-      return response.arrayBuffer()
-    }),
-    fontkitPromise,
-  ]).then(([buffer, fontkit]) => fontkit.default.create(new Uint8Array(buffer)))
-  fontCache.set(kind, fontPromise)
-  return fontPromise
-}
 
 interface GlyphItem {
   glyph: Glyph
