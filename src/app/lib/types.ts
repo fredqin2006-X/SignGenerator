@@ -22,6 +22,8 @@ export type SignTemplate =
   | 'roundabout-guidance'
   | 'destination-distance'
   | 'free-mode'
+  /** 按国标新增的模板，定义在 gb/signs/，配置存在 Sign.specConfig。 */
+  | `gb-${string}`
 export type PopoverColor = 'slate' | 'amber' | 'emerald' | 'sky' | 'rose' | 'violet'
 export type EntranceArrowDirection = 'front' | 'left' | 'right'
 export type OrdinaryExitContentMode = 'text' | 'road-code'
@@ -212,4 +214,6 @@ export interface Sign {
   roundaboutConfig: RoundaboutConfig
   destinationDistanceConfig: DestinationDistanceConfig
   freeConfig: FreeSignConfig
+  /** gb- 模板的配置，按 gb/signs/ 里的字段描述规范化；其他模板为空对象。 */
+  specConfig: Record<string, unknown>
 }

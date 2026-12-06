@@ -19,6 +19,10 @@ import type {
   Sign, SignTemplate,
 } from '@/lib/types'
 
+import {
+  specDefinition,
+} from '../gb/registry'
+
 /**
  * 一块牌面上用到的三类颜色。生成器只认这三个角色，
  * 具体色值由全局色板决定（标题栏可改）。
@@ -41,7 +45,7 @@ const FALLBACK_PALETTE = Object.fromEntries(
 ) as SignPalette
 
 /** 每种标志的底色取色板里的哪个颜色（文字和边框另按明暗决定）。 */
-const TEMPLATE_PLATE_KEYS: Record<SignTemplate, SignColorKey> = {
+const TEMPLATE_PLATE_KEYS: Partial<Record<SignTemplate, SignColorKey>> = {
   'expressway': 'green',
   'urban-road-name': 'blue',
   'urban-expressway-road-name': 'green',
@@ -76,6 +80,11 @@ function plateKeyOf(sign: Sign): SignColorKey {
   if (sign.template === 'free-mode') {return sign.freeConfig.background}
   if (sign.template === 'destination-distance') {return sign.destinationDistanceConfig.background}
   if (sign.template === 'ordinary-road-exit') {return sign.ordinaryExitBackground}
+  const spec = specDefinition(sign.template)
+  if (spec) {
+    const chosen = spec.plateField ? sign.specConfig?.[spec.plateField] : undefined
+    return typeof chosen === 'string' ? chosen as SignColorKey : spec.plate
+  }
   return TEMPLATE_PLATE_KEYS[sign.template] ?? 'blue'
 }
 
@@ -152,7 +161,7 @@ export function useTemplateColors(template: SignTemplate): SignColors {
     palette,
   } = usePalette()
   return useMemo(() => {
-    const plateKey = TEMPLATE_PLATE_KEYS[template] ?? 'blue'
+    const plateKey = TEMPLATE_PLATE_KEYS[template] ?? specDefinition(template)?.plate ?? 'blue'
     const textKey: SignColorKey = LIGHT_PLATES.includes(plateKey) ? 'black' : 'white'
     return {
       plate: palette[plateKey],

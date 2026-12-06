@@ -64,8 +64,16 @@ import {
 import {
   SignColorScope,
 } from './sign-colors'
+import {
+  specDefinition,
+} from '../gb/registry'
 
 function SignSvgContent(sign: Sign, roadSignList: Sign[] = []) {
+  const spec = specDefinition(sign.template)
+  if (spec) {
+    const Render = spec.Render
+    return <Render config={sign.specConfig} sign={sign} roadSignList={roadSignList} />
+  }
   switch (sign.template) {
     case 'intersection-guidance':
       return <IntersectionGuidanceSign sign={sign} roadSignList={roadSignList} />
@@ -132,6 +140,13 @@ export function SignSvg({
 }
 
 export function signFilename(sign: Sign) {
+  const spec = specDefinition(sign.template)
+  if (spec) {
+    const part = spec.filenamePart?.(sign.specConfig) ?? ''
+    const base = [spec.label, part, sign.name !== spec.label ? sign.name : '']
+      .filter(Boolean).join('_').replace(/[<>:"/\\|?*\s]+/g, '_')
+    return `${base || 'road-sign'}.svg`
+  }
   let code: string
   switch (sign.template) {
     case 'road-fork-preview': {

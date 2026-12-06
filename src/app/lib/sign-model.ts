@@ -2,6 +2,9 @@ import {
   isPopoverColor,
 } from './popover-options'
 import {
+  isSpecTemplate, normalizeSpecConfigFor, specDefinition,
+} from '../gb/registry'
+import {
   cleanDigits,
   cleanDirection,
   cleanEntranceArrowDirection,
@@ -250,7 +253,7 @@ export function isTemplateParam(value: string | null): value is SignTemplate {
     case 'free-mode':
       return true
     default:
-      return false
+      return isSpecTemplate(value)
   }
 }
 
@@ -512,6 +515,7 @@ export function normalizeSign(overrides: Partial<Sign> = {
       overrides.destinationDistanceConfig,
     ),
     freeConfig: normalizeFreeConfig(overrides.freeConfig),
+    specConfig: normalizeSpecConfigFor(template, overrides.specConfig),
   }
 }
 
@@ -584,7 +588,8 @@ export function defaultOptionName(sign: Pick<Sign, 'template' | 'digits' | 'kind
     case 'free-mode':
       return '自由标志'
     default:
-      return FORK_SIGN_NAME[sign.template]
+      return specDefinition(sign.template)?.label
+        ?? FORK_SIGN_NAME[sign.template as ForkTemplate] ?? '标志'
   }
 }
 

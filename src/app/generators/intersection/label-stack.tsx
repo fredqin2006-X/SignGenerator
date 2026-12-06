@@ -91,7 +91,7 @@ function shieldHeight(sign: Sign) {
   }
 }
 
-function shieldAspect(sign: Sign, font: Font) {
+export function shieldAspect(sign: Sign, font: Font) {
   switch (sign.template) {
     case 'ordinary-road':
       return 213.51 / 102.59
@@ -111,7 +111,7 @@ function shieldAspect(sign: Sign, font: Font) {
   }
 }
 
-function Shield({
+export function Shield({
   sign, roadSignList, x, y, width, height, fontChinese, fontLatin,
 }: {
   sign: Sign; roadSignList: Sign[]; x: number; y: number; width: number; height: number
