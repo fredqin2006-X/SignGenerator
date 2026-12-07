@@ -11,9 +11,9 @@ import {
 
 import {
   FONT_FILES,
-} from '../loadFontBuffers'
+} from '@/fonts/loadFontBuffers'
 
-const FONT_DIRECTORY = join(process.cwd(), 'src', 'app', 'fonts', 'files')
+const FONT_DIRECTORY = join(process.cwd(), 'src', 'fonts', 'files')
 const FONT_MIME_TYPES: Record<string, string> = {
   '.otf': 'font/otf',
   '.ttf': 'font/ttf',

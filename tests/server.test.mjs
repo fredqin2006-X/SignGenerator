@@ -84,7 +84,7 @@ test('offline server: pages, assets, exact fonts and invalid requests', async t 
       const response = await get(`/fonts/${key}`);
       assert.equal(response.status, 200);
       assert.match(response.headers['content-type'], /font\/(otf|ttf)/);
-      assert.deepEqual(response.body, await readFile(resolve(root, 'src/app/fonts/files', filename)));
+      assert.deepEqual(response.body, await readFile(resolve(root, 'src/fonts/files', filename)));
     }
   });
   await t.test('HEAD, missing assets, methods and path containment', async () => {

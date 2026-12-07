@@ -1,6 +1,6 @@
 import {
   GalleryView,
-} from './GalleryView'
+} from '@/gallery/GalleryView'
 
 import type {
   Metadata,
