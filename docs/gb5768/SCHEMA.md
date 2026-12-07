@@ -1,6 +1,6 @@
 # 输出格式
 
-每个任务输出一个文件 `docs/gb5768/output/<任务ID>.json`，UTF-8 编码，结构如下：
+`spec/` 规范库里的记录沿用下面的字段定义。提取时每个任务输出一个 `<任务ID>.json`，结构如下（原始输出和提取脚本已在 v0.2.1 之后移出仓库，需要时可从标签 `v0.2.1` 取回）：
 
 ```json
 {
@@ -9,8 +9,6 @@
   "records": [ ... ]
 }
 ```
-
-写完后运行 `python scripts/gb5768/check.py <任务ID>`，直到没有 ERROR 为止。
 
 ## page_log：逐页记录
 
@@ -244,7 +242,7 @@ chains 的规则：
 
 ## usage：用途判断（kind = sign）
 
-sign 任务里每个标志恰好一条，判断它和本项目模板（`docs/gb5768/templates.json`）的关系。
+sign 任务里每个标志恰好一条，判断它和提取当时（v0.2 之前）项目模板的关系。
 
 ```json
 {"id": "L01-020", "type": "usage", "page": 106, "printed_page": 94,

@@ -244,6 +244,7 @@ A rebuild is not a reset and does not intentionally clear browser sign records. 
 | `server.mjs` | Local server using only built-in Node.js capabilities |
 | `out` | Prebuilt offline application and fonts; required for normal use |
 | `src` | Complete application source, sign templates, and source fonts for rebuilding |
+| `docs` | GB 5768.2 extraction data used to check sign dimensions during maintenance |
 | `重新构建.bat`, `scripts` | Build, verification, and cleanup tools |
 | `tests` | Automated offline-server checks |
 | `package.json`, `pnpm-lock.yaml`, other configuration | Development dependencies and build configuration; retain for maintenance |
