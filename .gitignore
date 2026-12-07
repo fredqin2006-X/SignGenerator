@@ -46,11 +46,9 @@ next-env.d.ts
 # reference documents such as the GB 5768.2 PDF
 *.pdf
 
-# GB 5768.2 extraction: rendered page images (regenerate with scripts/gb5768/prepare.py)
-/docs/gb5768/pages/
+# Python caches
 __pycache__/
 
-# local tooling: screenshots, dev logs, extraction contact sheets
+# local tooling: screenshots (scripts/dev/screenshot.mjs), dev server log
 /.shots/
 /.dev.log
-/*-contact.jpg

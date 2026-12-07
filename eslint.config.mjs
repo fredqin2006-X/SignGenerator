@@ -27,7 +27,7 @@ const eslintConfig = defineConfig([
         "out/**",
         "build/**",
         "next-env.d.ts",
-        // 本地截图工具（含浏览器配置目录）
+        // 本地截图输出（含浏览器配置目录）
         ".shots/**",
         // 来自 SignGenerator-old
         "dist",
